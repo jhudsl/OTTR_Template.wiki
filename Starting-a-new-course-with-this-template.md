@@ -1,6 +1,5 @@
 In the upper right of the landing page for this repository, click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
 
-
 ![Where is the `Use this template` button?](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/template_button.png)
 
 Name your repository fill in a short description (If this is an ITCR course, start the repo name with `ITCR_`).
@@ -128,7 +127,7 @@ We will discuss how to get the spelling results and fix your file in a bit, but 
 
 Once this is done, you can start on the next issue guide checklist called `New Course - Set Repository Settings`.
 
-### Recommended repository settings:
+## Recommended repository settings:
 
 With your course repository set up, there are some settings recommended for development.
 
@@ -136,7 +135,7 @@ Using the issue guide checklist called `New Course - Set Repository Settings`, y
 
 ![Next issues checklist for repository settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/guides_issues_2.png)
 
-#### Set up GitHub pages
+## Set up GitHub pages
 
 Go to `Settings` > `Pages`.
 
@@ -150,7 +149,7 @@ Go to `Settings` > `Pages`.
 
 ![Enforce HTTPS](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/change_https.png)
 
-##### Set up branches
+## Set up branches
 
 Go to `Settings` > `Branches` and click `Add rule`.
 
