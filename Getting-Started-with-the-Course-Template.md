@@ -18,58 +18,7 @@ _Background information_:
 - If you aren't familiar with markdown files [this is a nice introduction](https://www.markdownguide.org/getting-started/).  
 - For information on RMarkdown files: [RStudio has their lessons here](https://rmarkdown.rstudio.com/lesson-1.html).  
 
-
 _Note all materials in this template are licensed [CC-BY](https://tldrlegal.com/license/creative-commons-attribution-(cc)) and can be repurposed freely with attribution._
-
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Creating your course](#creating-your-course)
-  - [Recommended repository settings:](#recommended-repository-settings)
-    - [Set up GitHub pages](#set-up-github-pages)
-      - [Set up branches](#set-up-branches)
-  - [Receiving automatic mechanic updates from the original template](#receiving-automatic-mechanic-updates-from-the-original-template)
-    - [How to tailor the sync PR changes:](#how-to-tailor-the-sync-pr-changes)
-  - [Set up Github secrets](#set-up-github-secrets)
-    - [Dockerhub related secrets](#dockerhub-related-secrets)
-    - [Google Slide related secrets](#google-slide-related-secrets)
-- [Setting up the Docker image](#setting-up-the-docker-image)
-  - [Starting a new Docker image](#starting-a-new-docker-image)
-  - [Adding packages to the Dockerfile](#adding-packages-to-the-dockerfile)
-    - [Template commands for adding packages to the Dockerfile](#template-commands-for-adding-packages-to-the-dockerfile)
-    - [Rebuilding the Docker image](#rebuilding-the-docker-image)
-- [Citations](#citations)
-- [Github actions](#github-actions)
-  - [About customizing render-bookdown.yml (also called `build-all`)](#about-customizing-render-bookdownyml-also-called-build-all)
-    - [For a course that will need changes to Docker image](#for-a-course-that-will-need-changes-to-docker-image)
-    - [For a course that needs linking to Google Slides](#for-a-course-that-needs-linking-to-google-slides)
-  - [Linking to Leanpub repository](#linking-to-leanpub-repository)
-  - [Style guide](#style-guide)
-  - [Spell check](#spell-check)
-  - [Google Slide Github Actions](#google-slide-github-actions)
-  - [Running spell check and styler manually](#running-spell-check-and-styler-manually)
-  - [URL Checking](#url-checking)
-  - [Adding logo](#adding-logo)
-- [Setting Up Images and Graphics](#setting-up-images-and-graphics)
-    - [Themes for non-ITCR projects:](#themes-for-non-itcr-projects)
-    - [Themes for ITCR project:](#themes-for-itcr-project)
-  - [Accessibility](#accessibility)
-- [Adding images and graphics in text](#adding-images-and-graphics-in-text)
-- [Adding videos in text](#adding-videos-in-text)
-- [Adding embedded files to text](#adding-embedded-files-to-text)
-- [Learning Objectives Formatting](#learning-objectives-formatting)
-- [Bookdown Rendering](#bookdown-rendering)
-- [Publishing to Coursera](#publishing-to-coursera)
-  - [Setting up your Coursera course](#setting-up-your-coursera-course)
-  - [Converting your files for upload to Coursera](#converting-your-files-for-upload-to-coursera)
-  - [Navigating to your course on Coursera](#navigating-to-your-course-on-coursera)
-    - [Adding new chapters to Coursera](#adding-new-chapters-to-coursera)
-    - [Adding new quizzes to Coursera](#adding-new-quizzes-to-coursera)
-      - [Converting quizzes from Leanpub format](#converting-quizzes-from-leanpub-format)
-  - [Github actions for coursera](#github-actions-for-coursera)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Creating your course
 
