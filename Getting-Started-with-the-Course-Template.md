@@ -1,17 +1,25 @@
-This template includes all of the files that you need to get started creating your course in [R Markdown](https://rmarkdown.rstudio.com/) using the [bookdown package](https://bookdown.org/).
+The purpose of this course template (and its [companion template repo](https://github.com/jhudsl/DaSL_Course_Template_Leanpub)) is to make course writing and maintenance _less painful_. 
+This template helps you: 
+ 
+- Edit and write a course in [RMarkdown files](https://rmarkdown.rstudio.com/)
+- Have your course versions tracked by Github 
+- Publish to multiple different platforms: [Leanpub](https://leanpub.com/bookstore?type=course), [Bookdown](https://bookdown.org/), [Coursera](https://www.coursera.org/). 
+- Have [robots]() do your repetitive tasks
+- Have [automagic conversion]() to the different platforms' formats
+- Course maintenance involves making changes in one place!
 
-This course template repository also has [accessory tools](#using-this-template-for-publishing-to-coursera) for publishing to [Coursera](https://www.coursera.org/) and a [companion course template repository](https://github.com/jhudsl/DaSL_Course_Template_Leanpub) for if you are interested in publishing the content on [Leanpub](https://leanpub.com/).
+To get started: 
+- Please take a look at the [code of conduct](./code_of_conduct.md).
 
-Please take a look at the [code of conduct](./code_of_conduct.md).
-
-If you encounter any problems or have ideas for improvements to this template repository or this getting started guide, please [file an issue here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/issues/new/choose)! Your feedback is very much appreciated. 
-
-_Note all materials in this template are licensed [CC-BY](https://tldrlegal.com/license/creative-commons-attribution-(cc)) and can be repurposed freely with attribution._
+- If you encounter any problems or have ideas for improvements to this template repository or this getting started guide, please [file an issue here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/issues/new/choose)! Your feedback is very much appreciated. 
 
 _Background information_:  
 - If you are not familiar with Git and Github, we recommend looking through [Happy Git and GitHub for the UseR by Jenny Bryan](https://happygitwithr.com/).  
 - If you aren't familiar with markdown files [this is a nice introduction](https://www.markdownguide.org/getting-started/).  
 - For information on RMarkdown files: [RStudio has their lessons here](https://rmarkdown.rstudio.com/lesson-1.html).  
+
+
+_Note all materials in this template are licensed [CC-BY](https://tldrlegal.com/license/creative-commons-attribution-(cc)) and can be repurposed freely with attribution._
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
