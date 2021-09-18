@@ -14,7 +14,7 @@ In summary, here's what the GitHub actions do for you (when set up):
 - Checks if Docker image changes successfully build 
 - Push changed Docker images to Dockerhub
 
-Here's a diagram to summarizeL
+Here's a diagram to summarize:
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/GHASetUp.png)
 
 These Github actions also work across repositories to support converting Bookdown content into formats ready for publishing on Coursera or Leanpub.
@@ -23,7 +23,9 @@ If you are only looking to use this template for creating a Bookdown course, thi
 
 ![Summary of publishing process](https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=ged277ddb11_3_5)
 
-## How to customize render-bookdown.yml (also called `build-all`)
+## How to customize render-bookdown.yml
+
+If you plan on doing a lot of customizing with GitHub actions or would like to become more familiar, we recommend reading [this article](https://itnext.io/getting-started-with-github-actions-fe94167dbc6d) to get your feet wet. Then [this reference guide](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions) in the GitHub actions docs is super useful. 
 
 Note that `build-all` and `docker-build-test` are not something we recommend requiring for status checks because `docker-build-test` is only run if there are changes to the Dockerfile and `build-all` is only run upon the acceptance and merging of a pull request.
 
