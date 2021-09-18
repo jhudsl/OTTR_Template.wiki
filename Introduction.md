@@ -8,4 +8,4 @@ _This template helps you_:
 - Have [automagic conversion]() to the different platforms' formats
 - Course maintenance involves making changes in one place!
 
-Go to [Getting Started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started)
+Go to [Getting Started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started) to get started! 😀 
