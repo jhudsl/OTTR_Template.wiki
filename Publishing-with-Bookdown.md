@@ -1,3 +1,5 @@
+Bookdown is published using Github pages which you can set up following these instructions. 
+
 As you modify the names of the chapters of your course and add more chapters (using the `.Rmd` files), you need to update the `_bookdown.yml` file accordingly.
 
 For example let's say that we added another chapter and named the file `03-chapter_of_course.Rmd`.
