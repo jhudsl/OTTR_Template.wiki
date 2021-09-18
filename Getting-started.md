@@ -1,9 +1,9 @@
-## A few notes before you get started: 
+## Before you get started
 - Please take a look at the [code of conduct](./code_of_conduct.md).
 
 - If you encounter any problems or have ideas for improvements to this template repository or this getting started guide, please [file an issue here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/issues/new/choose)! Your feedback is very much appreciated. 
 
-## Recommended background information:
+## Recommended background information
 - If you are not familiar with Git and Github, we recommend looking through [Happy Git and GitHub for the UseR by Jenny Bryan](https://happygitwithr.com/).  
 
 - If you aren't familiar with markdown files [this is a nice introduction](https://www.markdownguide.org/getting-started/).  
