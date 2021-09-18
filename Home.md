@@ -8,3 +8,5 @@ _This template helps you_:
   - [Coursera](https://www.coursera.org/)
 - Have [Github action robots](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots) do your repetitive tasks
 - Have [automagic conversion](https://github.com/jhudsl/leanbuild) to the different platforms' formats
+
+Go to [Getting Started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started) to get started! 😀 
