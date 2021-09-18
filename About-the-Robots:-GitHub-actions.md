@@ -2,32 +2,34 @@ Here's a summary of the Github actions set up in this repository.
 
 Note: if you are not a part of jhudsl organization, you will need to set follow these instructions to set up your GitHub secrets before these actions will work. 
 
+In summary, here's what the GitHub actions do for you (when set up): 
+- Re-render bookdown
+- Re convert files for Coursera
+- Spell check 
+- Fix code styling 
+- Checks for broken URLs
+- Copy over Leanpub-needed files to the Leanpub repository
+- Re-render Leanpub files (on the other repository)
+- Refresh Google Slide images
+- Checks if Docker image changes successfully build 
+- Push changed Docker images to Dockerhub
+
+Here's a diagram to summarizeL
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/GHASetUp.png)
 
 These Github actions also work across repositories to support converting Bookdown content into formats ready for publishing on Coursera or Leanpub.
 
 If you are only looking to use this template for creating a Bookdown course, this diagram is not as pertinent.
+
 ![Summary of publishing process](https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=ged277ddb11_3_5)
 
-
-## About customizing render-bookdown.yml (also called `build-all`)
+## How to customize render-bookdown.yml (also called `build-all`)
 
 Note that `build-all` and `docker-build-test` are not something we recommend requiring for status checks because `docker-build-test` is only run if there are changes to the Dockerfile and `build-all` is only run upon the acceptance and merging of a pull request.
 
 However for simplicity purposes there are two sections this Github action that can you keep off if you won't be making changes to the Docker image or you won't be wanting it to sync to Google Slides automatically.
 
-## Running spell check and styler manually
-
-If you are using the [Docker container](#setting-up-docker-image), or otherwise have the `spelling` and `styler` package installed, you can run spell check and styling locally on all Rmds by running this:
-
-```
-Rscript scripts/spell-check.R
-```
-
-The spell check results file will be saved to a file called `spell_check_results.tsv`.
-This file should not be pushed to the GitHub repository (it is in the gitignore so this shouldn't happen).
-
-### URL Checking
+## URL Checking
 
 [GitHub actions](#github-actions) runs a check on all the URLs upon creating a pull request to the `main` branch.
 If it fails, you'll need to go the `Actions` tab of this repository, then find the GitHub `check_urls` job for the last commit you just pushed.
