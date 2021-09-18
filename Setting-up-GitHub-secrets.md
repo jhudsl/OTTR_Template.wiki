@@ -1,5 +1,3 @@
-## Set up Github secrets
-
 The Github actions that this repository uses needs four Github secrets set up.
 
 It's important that these are set up and named exactly what they are below in order for Github actions to work correctly.
