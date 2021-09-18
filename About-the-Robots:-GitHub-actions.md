@@ -29,13 +29,6 @@ Note that `build-all` and `docker-build-test` are not something we recommend req
 
 However for simplicity purposes there are two sections this Github action that can you keep off if you won't be making changes to the Docker image or you won't be wanting it to sync to Google Slides automatically.
 
-## URL Checking
-
-[GitHub actions](#github-actions) runs a check on all the URLs upon creating a pull request to the `main` branch.
-If it fails, you'll need to go the `Actions` tab of this repository, then find the GitHub `check_urls` job for the last commit you just pushed.
-Click on `check_urls` and the specific step of `Check URLs` to see a print out of the URLs tested.
-
-If the URL checker is failing on something that isn't really a URL or doesn't need to be checked, open up the GitHub actions file: `.github/workflows/url-checker.yml` and add the imposter URL on to the `exclude-urls:` argument with a comma in between.
 ## For a course that will need changes to Docker image
 
 If you know for sure that the course you are working on will never require Docker updates -- this may be the case if the course doesn't any interactive code as a part of the material, you can delete the Docker updating chunk or keep it commented out.
@@ -54,7 +47,7 @@ However, if you will need to make any change to the Docker image specific to the
 
 This will require you to set up the [Github secrets for Google Slides](#google-slide-related-secrets).
 
-## Linking to Leanpub repository
+## For a course that needs to publish to the Leanpub repository
 
 `transfer-rendered-files.yml` is a Github action that will copy over the output `docs/` files rendered by Bookdown to a parallel `Leanpub` repository.
 
@@ -100,6 +93,14 @@ If it's a 'word' the spell check should recognize, you'll need to add this to th
 Go to the `resources/dictionary.txt` file.
 Open the file and add the new 'word' to its appropriate place (the words are in alphabetical order).
 Then commit the changes to `resources/dictionary.txt` to your branch and this should make the spell check status check pass.
+
+## URL Checking
+
+[GitHub actions](#github-actions) runs a check on all the URLs upon creating a pull request to the `main` branch.
+If it fails, you'll need to go the `Actions` tab of this repository, then find the GitHub `check_urls` job for the last commit you just pushed.
+Click on `check_urls` and the specific step of `Check URLs` to see a print out of the URLs tested.
+
+If the URL checker is failing on something that isn't really a URL or doesn't need to be checked, open up the GitHub actions file: `.github/workflows/url-checker.yml` and add the imposter URL on to the `exclude-urls:` argument with a comma in between.
 
 ## Google Slide Github Actions
 
