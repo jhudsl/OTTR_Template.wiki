@@ -38,7 +38,7 @@ If you know for sure that the course you are working on will never require Docke
 However, if you will need to make any change to the Docker image specific to the course you are working on, in the file `.github/render-bookdown.yml` you should uncomment the
 `###### START OF DOCKER UPDATE CHUNK` up to the part that says `###### END OF DOCKER UPDATE CHUNK`.
 
-This will require you to set up the [Github secrets for Docker](#dockerhub-related-secrets).
+This will require you to set up the [Github secrets for Docker](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets#dockerhub-related-secrets).
 
 ### For a course that needs linking to Google Slides
 
