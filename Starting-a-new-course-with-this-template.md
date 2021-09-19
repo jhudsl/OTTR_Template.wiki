@@ -173,6 +173,6 @@ Submit a pull request if you haven't already done so, to enable you to do the ne
 _Use automatic spell and URL checks_:  
 After the first pull request, a couple of checks will automatically happen and then appear here in settings.
 Then, you can require these checks to pass before merging pull requests by returning here and selecting them - they are `url_check` and `style-n-check` they will check that the urls work and that the code is styled using the `stylr` package and that the spelling is correct using the spelling package respectively.
-See the [Github Actions section](#github-actions) for more details on these.
+See the [Github Actions page](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for more details on these.
 
 After setting up these new branch items, click `Create` and `Save changes`.
