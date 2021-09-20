@@ -1,4 +1,6 @@
-Here's a standard workflow for adding new content to your course. If you are new to git, its recommended you go through [Happy Git and GitHub for the useR](https://happygitwithr.com/). This is not meant to be a complete guide to git but just a summary of the steps you would need to take to add changes to a course.
+Here's a standard workflow for adding new content to your course. If you are new to git, its recommended you go through [Happy Git and GitHub for the useR](https://happygitwithr.com/). This is not meant to be a complete guide to git but just a summary of the steps you would need to take to add changes to a course. 
+
+Also if you do not do so already, it's recommended you use a git client to help you manage your branches more easily. [GitKraken](https://www.gitkraken.com/) is one such git client that is handy for this. 
 
 ## Starting up a new set of changes
 1. [Git clone](https://git-scm.com/docs/git-clone) the repo you are working on. 
