@@ -1,31 +1,38 @@
 Here's a standard workflow for adding new content to your course. If you are new to git, its recommended you go through [Happy Git and GitHub for the useR](https://happygitwithr.com/). This is not meant to be a complete guide to git but just a summary of the steps you would need to take to add changes to a course. 
 
 Also if you do not do so already, it's recommended you use a git client to help you manage your branches more easily. [GitKraken](https://www.gitkraken.com/) is one such git client that is handy for this. 
+_Note_: The commands in these steps all for running in Terminal/Command Prompt.
+
+1. [git clone](https://git-scm.com/docs/git-clone) the repo you are working on if you don't have it locally yet. 
 
 ## Starting up a new set of changes
-1. [Git clone](https://git-scm.com/docs/git-clone) the repo you are working on. 
-2. In Terminal/Command Prompt change your directory to be that git repository directory on your computer
-`git checkout -b “name-of-new-branch”`.
+2. Change your directory to be that git repository directory on your computer
+[`git checkout -b “name-of-new-branch”`](https://git-scm.com/docs/git-checkout).
 3. Start up the Docker image:
-`docker run -it -v $PWD:/home/rstudio -e PASSWORD=CHOOSE_PASSWORD -p 8787:8787 jhudsl/course_template`
+[`docker run -it -v $PWD:/home/rstudio -e PASSWORD=CHOOSE_PASSWORD -p 8787:8787 jhudsl/course_template`](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Using-Docker)
 4. Navigate to `localhost:8787` on  your browser (your username is Rstudio and password is whatever you set it to be in the previous step).
 
 ## Editing content 
-5. In the RStudio window you just opened, copy the `02-chapter_of_course.Rmd` course and use that as a guide to add a new chapter. 
+5. In the RStudio window you just opened, copy the [`02-chapter_of_course.Rmd`](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/02-chapter_of_course.Rmd) course and use that as a guide to add a new chapter. 
 6. Make your edits. 
-7. As you’ve made enough edits and want to save them run `git add filepath`.
-8. Now git commit -m “Add a pertinent message here” to add your edits to your branch. 
-9. When you are ready to push changes to be online, run git push. 
+7. As you’ve made enough edits and want to save them run [`git add filepath`](https://git-scm.com/docs/git-add).
+8. Now [`git commit -m “Add a pertinent message here”`](https://git-scm.com/docs/git-commit) to add your edits to your branch. 
+9. When you are ready to push changes to be online, run [`git push`](https://git-scm.com/docs/git-push). 
 10. Repeat 6-10 as needed until you are happy with your changes and think they are ready for review. Keep in mind incremental changes can sometimes be a better strategy. 
 
 ## Filing a PR
-11. Now go to your GitHub repository’s website and click on `Pull Requests`.
-12. If you pushed your changes recently you will see a prompt to create a pull request as a yellow banner. Click `Create Pull Request`. 
-13. The pull request will be autopopulated with the template -- fill out the pull request prompts and check off the checklist marks by placing an `x` between the brackets of the items you have completed. 
-14. Look at the `files changed` tab. Does it show the changes you expected? If not, then continue to make edits following steps 6 - 10 as needed. 
-15. When you think it is ready for review, click on `Reviewer` on the right side and choose an appropriate person to review your changes. 
+11. Now go to your GitHub repository’s website and click on [Pull Requests](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
+12. If you pushed your changes recently you will see a prompt to create a pull request as a yellow banner. Click on `Create Pull Request`. 
+13. The pull request will be auto-populated with the template -- fill out the pull request prompts and check off the checklist marks by placing an `x` between the brackets of the items you have completed. 
+14. Look at the [`files changed`](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests) tab. Does it show the changes you expected? If not, then continue to make edits following steps 6 - 10 as needed. 
+15. When you think it is ready for review, [request a reviewer](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review) by clicking on `Reviewer` on the right side and choose an appropriate person to review your changes. Suggested reading on [code review](https://slack.engineering/on-empathy-pull-requests/). 
 
 ## Merging your PR
 16. When you receive feedback, repeat steps 6 - 10 to make edits and incorporate the feedback, all the while communicating with your reviewer through comments on the pull request. 
 17. If any of the checks have failed, click on `Details` and try to investigate why.
+ - For failed spell checks follow the [instructions here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots#style-guide). 
+ - For failed URL checks follow the [instructions here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots#url-checking). 
 18. If the checks have passed, and the reviewer thinks it's ready, use the down arrow next to the `merge` button to choose `squash and merge`. 
+19. [Close the issues](https://github.blog/2013-05-14-closing-issues-via-pull-requests/) that your changes were addressing. File a new issues during any step to keep track of what you need to do next! Start with step 2 all over again.
+
+Congrats! You did it!
