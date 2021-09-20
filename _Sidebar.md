@@ -15,6 +15,6 @@
 - [Publishing on Leanpub](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-on-Coursera)
 
 ## Automation info and set up
-- [GitHub Actions](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots)
+- [GitHub actions](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots)
 - [Receiving template updates](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Receiving-template-updates)
 - [GitHub secrets](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets)
