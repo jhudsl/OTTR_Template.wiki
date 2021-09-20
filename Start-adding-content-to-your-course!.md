@@ -5,10 +5,11 @@ Also if you do not do so already, it's recommended you use a git client to help 
 You may also find this [git cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet) helpful. 
 _Note_: The commands in these steps all for running in Terminal/Command Prompt.
 
+## To get going with a new course
 1. [git clone](https://git-scm.com/docs/git-clone) the repo you are working on if you don't have it locally yet. 
-2. If you are looking at a particular existing issue you want to address, [assign yourself to it](https://docs.github.com/en/issues/tracking-your-work-with-issues/assigning-issues-and-pull-requests-to-other-github-users) so that others know not to be working on it. If there is no existing issue for the changes that need to be made you may want to consider making one so others know not to address that themselves if they have the same idea. 
 
 ## Starting up a new set of changes
+2. If you are looking at a particular existing issue you want to address, [assign yourself to it](https://docs.github.com/en/issues/tracking-your-work-with-issues/assigning-issues-and-pull-requests-to-other-github-users) so that others know not to be working on it. If there is no existing issue for the changes that need to be made you may want to consider making one so others know not to address that themselves if they have the same idea. 
 3. Change your directory to be that git repository directory on your computer
 [`git checkout -b “name-of-new-branch”`](https://git-scm.com/docs/git-checkout).
 4. Start up the Docker image:
