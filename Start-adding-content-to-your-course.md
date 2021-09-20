@@ -13,7 +13,7 @@ _Note_: The commands in these steps all for running in Terminal/Command Prompt.
 3. Change your directory to be that git repository directory on your computer
 [`git checkout -b “name-of-new-branch”`](https://git-scm.com/docs/git-checkout).
 4. Start up the Docker image:
-[`docker run -it -v $PWD:/home/rstudio -e PASSWORD=CHOOSE_PASSWORD -p 8787:8787 jhudsl/course_template`](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Using-Docker)
+[`docker run -it -v $PWD:/home/rstudio -e PASSWORD=CHOOSE_PASSWORD -p 8787:8787 jhudsl/course_template`](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Using-Docker) But replace `CHOOSE_PASSWORD` with a password of your choosing. 
 5. Navigate to `localhost:8787` on  your browser (your username is Rstudio and password is whatever you set it to be in the previous step).
 
 ## Editing content 
