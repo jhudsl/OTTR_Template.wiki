@@ -12,7 +12,7 @@
 ## Platform specific set up
 - [Publishing with Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown)
 - [Publishing to Leanpub](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-to-Leanpub)
-- [Publishing on Leanpub](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-on-Coursera)
+- [Publishing on Coursera](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-on-Coursera)
 
 ## Automation info and set up
 - [GitHub actions](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots)
