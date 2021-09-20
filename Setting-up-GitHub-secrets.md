@@ -1,4 +1,4 @@
-The Github actions that this repository uses needs four Github secrets set up.
+The Github actions that this repository uses needs four Github secrets set up if you are not a part of the `jhudsl` organization.
 
 It's important that these are set up and named exactly what they are below in order for Github actions to work correctly.
 
