@@ -91,16 +91,7 @@ After you merge these changes in the `main` branch you will be able to easily co
 _Note that any content changes to non-quiz material needs to be done your course's Bookdown repository!
 Do NOT change them here, in your Leanpub repository, otherwise your Bookdown course will not be updated._
 
-### Receiving automatic mechanic updates from the original template
-
-* Note that the Leanpub teamplte repository has separate updates and needs to be set up separately with the sync GitHub actions.
-When updates are made to files that aren't specific to the course content but instead run checks and other processes in the original repository, PRs are filed automatically to any downstream repositories made from the Leanpubd template.
-
-To enroll in these automatic update PRs, the new course's repository name will need to be added to [this file in the original template](https://github.com/jhudsl/DaSL_Course_Template_Leanpub/blob/main/.github/sync.yml) where it says `#NEW REPO HERE#`.
-File a pull request to make this change.
-If the your new course doesn't need some of the functionality of these files or you find the automatic you can feel free to use [this guide](https://github.com/marketplace/actions/repo-file-sync-action#sync-the-same-files-to-multiple-repositories) to tailor which files you want updates for.
-
-### Setting up quizzes
+## Setting up quizzes
 
 See and copy this [template quiz](https://github.com/jhudsl/DaSL_Course_Template_Leanpub/blob/main/quizzes/quiz_ch1.md) to get started.
 All quizzes need to be written in the Markua format. Refer to their [documentation](https://leanpub.com/markua/read#leanpub-auto-quizzes-and-exercises) (but note that it is sometimes vague or out of date).
@@ -130,7 +121,7 @@ You can also run this command manually if you wish.
 
 If you encounter issues with the leanbuild package, please file an issue on its [Github repository](https://github.com/jhudsl/leanbuild/issues).
 
-### Hosting your course on Leanpub  
+## Hosting your course on Leanpub  
 
 To host your course on Leanpub follow these steps:  
 
@@ -173,7 +164,7 @@ If you do not wish to publish to Coursera and prefer this do not run, you may de
 
  Additionally, the Leanpub companion repository has a [Leanpub -> Coursera quiz conversion script](https://github.com/jhudsl/DaSL_Course_Template_Leanpub/blob/main/scripts/coursera_quiz_conversion.R) if you choose to create quizzes and publish on both Leanpub and Coursera.
 
-### Setting up this repository checklist:
+## Setting up the _Leanpub repository checklist:
 
 - [ ] Repository is created and set to `private`.
  - [ ] `main` branch has been set up:
@@ -187,7 +178,7 @@ If you do not wish to publish to Coursera and prefer this do not run, you may de
 
 - [ ] This repo has been enrolled in [automatic updates from the original template](#receiving-automatic-mechanic-updates-from-the-original-template).
 
-### Linking the _Bookdown repository to the _Leanpub repository
+## Linking the _Bookdown repository to the _Leanpub repository
 
 `transfer-rendered-files.yml` is a Github action that will copy over the output `docs/` files rendered by Bookdown to a parallel `Leanpub` repository and it lives in the _Bookdown repository. 
 
