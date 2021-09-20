@@ -1,0 +1,4 @@
+- [Home](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki)
+- [Getting Started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started)
+- [Set up your repository](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Starting-a-new-course-with-this-template)
+- [Start adding content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-adding-content-to-your-course)
