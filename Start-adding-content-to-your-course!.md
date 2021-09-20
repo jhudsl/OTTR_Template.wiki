@@ -5,7 +5,7 @@ Also if you do not do so already, it's recommended you use a git client to help 
 You may also find this [git cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet) helpful. 
 _Note_: The commands in these steps all for running in Terminal/Command Prompt.
 
-## To get going with a new course
+## Getting going with a new course (you only have to do this once)
 1. [git clone](https://git-scm.com/docs/git-clone) the repo you are working on if you don't have it locally yet. 
 
 ## Starting up a new set of changes
