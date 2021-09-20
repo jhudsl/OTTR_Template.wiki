@@ -22,47 +22,6 @@ These Github actions also work across repositories to support converting Bookdow
 If you are only looking to use this template for creating a Bookdown course, this diagram is not as pertinent.
 
 ![Summary of publishing process](https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=ged277ddb11_3_5)
-
-## How to customize render-bookdown.yml
-
-If you plan on doing a lot of customizing with GitHub actions or would like to become more familiar, we recommend reading [this article](https://itnext.io/getting-started-with-github-actions-fe94167dbc6d) to get your feet wet. Then [this reference guide](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions) in the GitHub actions docs is super useful. 
-
-Note that `build-all` and `docker-build-test` are not something we recommend requiring for status checks because `docker-build-test` is only run if there are changes to the Dockerfile and `build-all` is only run upon the acceptance and merging of a pull request.
-
-However for simplicity purposes there are two sections this Github action that can you keep off if you won't be making changes to the Docker image or you won't be wanting it to sync to Google Slides automatically.
-
-### For a course that needs linking to Google Slides
-
-If you know for sure that the course you are working on does not need Google Slide automatic updating, you can delete the Google Slide updating chunk or keep it commented out.
-
-However, if you will need to make any change to the Docker image specific to the course you are working on, in the file `.github/render-bookdown.yml` you should uncomment the
-`###### START OF GOOGLE SLIDE UPDATE CHUNK` up to the part that says `###### END OF GOOGLE SLIDE UPDATE CHUNK`.
-
-This will require you to set up the [Github secrets for Google Slides](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets#google-slide-related-secrets).
-
-### For a course that needs to publish to the Leanpub repository
-
-`transfer-rendered-files.yml` is a Github action that will copy over the output `docs/` files rendered by Bookdown to a parallel `Leanpub` repository.
-
-Once `build-all` is run, the `docs/` folder where the rendered files are place are copied over to the Leanpub repository and filed as a pull request.
-
-There are two edits to `.github/workflow/transfer-rendered-files.yml` that need to be done to turn on the automatic copying of files between these repos:  
-
-1) Change line 28 to the repository name you would like the `docs/` files to be transferred to.
-```
-repository: jhudsl/Course_Template_Leanpub
-```
-
-2) Uncomment lines 13-18 in this file:
-```
-# Only run after the render finishes running
-#workflow_run:
-#  workflows: [ "Build, Render, and Push" ]
-#  branches: [ main ]
-#  types:
-#    - completed
-```
-
 ## Style guide
 
 Github actions will run the [`styler` package to all style R in all Rmds](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/style-and-sp-check.yml) whenever a pull request to the `main` branch is filed.
@@ -95,15 +54,36 @@ Click on `check_urls` and the specific step of `Check URLs` to see a print out o
 
 If the URL checker is failing on something that isn't really a URL or doesn't need to be checked, open up the GitHub actions file: `.github/workflows/url-checker.yml` and add the imposter URL on to the `exclude-urls:` argument with a comma in between.
 
-## Google Slide Github Actions
+## Customize render-bookdown.yml
 
-There are two actions ran in `render-bookdown.yml` that attempt to keep Google Slides updated:
-Note that the steps in [Google Slide related Secrets](#google-slide-related-secrets) need to be followed in order for these to properly run.
+If you plan on doing a lot of customizing with GitHub actions or would like to become more familiar, we recommend reading [this article](https://itnext.io/getting-started-with-github-actions-fe94167dbc6d) to get your feet wet. Then [this reference guide](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions) in the GitHub actions docs is super useful. 
 
-1) `google_slides_image_linker.R` makes sure any code output images are updated after bookdown is re-rendered.
-2) `google_slide_png_downloader.R` downloads all the slides from the linked Google slide set as PNGs to `resources/gs_slides`.
+Note that `build-all` and `docker-build-test` are not something we recommend requiring for status checks because `docker-build-test` is only run if there are changes to the Dockerfile and `build-all` is only run upon the acceptance and merging of a pull request.
 
-Note that for the Google Slides actions to run you need to set up the [Google Slides Github actions in the `render-bookdown.yml` file](#for-a-course-that-will-need-changes-to-docker-image) and its [related secrets](#google-slide-related-secrets).
+However for simplicity purposes there are two sections this Github action that can you keep off if you won't be making changes to the Docker image or you won't be wanting it to sync to Google Slides automatically.
+
+### For a course that needs to publish to the Leanpub repository
+
+`transfer-rendered-files.yml` is a Github action that will copy over the output `docs/` files rendered by Bookdown to a parallel `Leanpub` repository.
+
+Once `build-all` is run, the `docs/` folder where the rendered files are place are copied over to the Leanpub repository and filed as a pull request.
+
+There are two edits to `.github/workflow/transfer-rendered-files.yml` that need to be done to turn on the automatic copying of files between these repos:  
+
+1) Change line 28 to the repository name you would like the `docs/` files to be transferred to.
+```
+repository: jhudsl/Course_Template_Leanpub
+```
+
+2) Uncomment lines 13-18 in this file:
+```
+# Only run after the render finishes running
+#workflow_run:
+#  workflows: [ "Build, Render, and Push" ]
+#  branches: [ main ]
+#  types:
+#    - completed
+```
 
 ## Github actions for Coursera
 
