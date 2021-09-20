@@ -17,8 +17,9 @@ _Note_: The commands in these steps all for running in Terminal/Command Prompt.
 5. Navigate to `localhost:8787` on  your browser (your username is Rstudio and password is whatever you set it to be in the previous step).
 
 ## Editing content 
-6. In the RStudio window you just opened, copy the [`02-chapter_of_course.Rmd`](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/02-chapter_of_course.Rmd) course and use that as a guide to add a new chapter. 
+6. In the RStudio window you just opened, copy the [`02-chapter_of_course.Rmd`](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/02-chapter_of_course.Rmd) course and use that as a guide to [add a new chapter](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown). 
 7. Make your edits. If your edits involve images, graphics, or videos, make sure you follow the set up in [adding images and graphics in text](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-images-and-graphics#adding-images-and-graphics-in-text)
+8. To preview how your [edits look in Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown), you can run bookdown::serve_book().
 8. As you’ve made enough edits and want to save them run [`git add filepath`](https://git-scm.com/docs/git-add).
 9. Now [`git commit -m “Add a pertinent message here”`](https://git-scm.com/docs/git-commit) to add your edits to your branch. 
 10. When you are ready to push changes to be online, run [`git push`](https://git-scm.com/docs/git-push). 
