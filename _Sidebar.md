@@ -1,4 +1,20 @@
 - [Home](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki)
-- [Getting Started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started)
+
+## Getting started
+- [Getting started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started)
 - [Set up your repository](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Starting-a-new-course-with-this-template)
 - [Start adding content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-adding-content-to-your-course)
+- [Setting up images and videos](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-images-and-graphics)
+- [About citations](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Citations)
+- [About Docker](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Using-Docker)
+- [Customizing style](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Customizing-style)
+
+## Platform specific set up
+- [Publishing with Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown)
+- [Publishing to Leanpub](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-to-Leanpub)
+- [Publishing on Leanpub](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-on-Coursera)
+
+## Automation info and set up
+- [GitHub Actions](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots)
+- [Receiving template updates](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Receiving-template-updates)
+- [GitHub secrets](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets)
