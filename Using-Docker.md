@@ -141,6 +141,15 @@ _Name: `GH_PAT`_:
 For `value`: Create a personal access token [following these instructions](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token#creating-a-token). Underneath `Select scopes`, check both `repo` and `workflow`.
 Then copy the PAT and save as the value.
 
+## For a course that will need changes to Docker image
+
+If you know for sure that the course you are working on will never require Docker updates -- this may be the case if the course doesn't any interactive code as a part of the material, you can delete the Docker updating chunk or keep it commented out.
+
+However, if you will need to make any change to the Docker image specific to the course you are working on, in the file `.github/render-bookdown.yml` you should uncomment the
+`###### START OF DOCKER UPDATE CHUNK` up to the part that says `###### END OF DOCKER UPDATE CHUNK`.
+
+This will require you to set up the [Github secrets for Docker](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets#dockerhub-related-secrets) (see next section). 
+
 ## Dockerhub related secrets
 
 Note these are not required if [Docker update Github actions are not turned on](#about-customizing-render-bookdownyml-also-called-build-all).
@@ -150,5 +159,5 @@ _Name: `DOCKERHUB_USERNAME`_:
 For `value`: put your login username for https://hub.docker.com/
 
 _Name: `DOCKERHUB_TOKEN`_:   
-For `value`: put a access token for Dockerhub.
+For `value`: put an access token for Dockerhub.
 You can create this by following [these instructions](https://docs.docker.com/docker-hub/access-tokens/#create-an-access-token).
