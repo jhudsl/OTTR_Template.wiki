@@ -1,9 +1,12 @@
 Here's a standard workflow for adding new content to your course. If you are new to git, its recommended you go through [Happy Git and GitHub for the useR](https://happygitwithr.com/). This is not meant to be a complete guide to git but just a summary of the steps you would need to take to add changes to a course. 
 
-Also if you do not do so already, it's recommended you use a git client to help you manage your branches more easily. [GitKraken](https://www.gitkraken.com/) is one such git client that is handy for this. 
+Also if you do not do so already, it's recommended you use a git client to help you manage your branches more easily. 
+[GitKraken](https://www.gitkraken.com/) is one such git client that is handy for this. 
+You may also find this [git cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet) helpful. 
 _Note_: The commands in these steps all for running in Terminal/Command Prompt.
 
 1. [git clone](https://git-scm.com/docs/git-clone) the repo you are working on if you don't have it locally yet. 
+2. If you are looking at a particular existing issue you want to address, [assign yourself to it](https://docs.github.com/en/issues/tracking-your-work-with-issues/assigning-issues-and-pull-requests-to-other-github-users) so that others know not to be working on it. 
 
 ## Starting up a new set of changes
 2. Change your directory to be that git repository directory on your computer
