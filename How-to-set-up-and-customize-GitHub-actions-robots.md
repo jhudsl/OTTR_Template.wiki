@@ -22,15 +22,11 @@ These Github actions also work across repositories to support converting Bookdow
 If you are only looking to use this template for creating a Bookdown course, this diagram is not as pertinent.
 
 ![Summary of publishing process](https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=ged277ddb11_3_5)
-## Style guide
-
-Github actions will run the [`styler` package to all style R in all Rmds](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/style-and-sp-check.yml) whenever a pull request to the `main` branch is filed.
-Style changes will automatically be committed back to your branch.
 
 ## Spell check
 
 Github actions will automatically [run a spell check on all Rmds](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/style-and-sp-check.yml) whenever a pull request to the `main` branch is filed.
-Depending on your preference, you may find it easier to [spell check manually on your local computer](#running-spell-check-and-styler-manually) before pushing to Github.
+Depending on your preference, you may find it easier to spell check manually on your local computer before pushing to Github.
 
 It will fail if there are more than 2 spelling errors and you'll need to resolve those before being able to merge your pull request.
 
@@ -46,15 +42,20 @@ Go to the `resources/dictionary.txt` file.
 Open the file and add the new 'word' to its appropriate place (the words are in alphabetical order).
 Then commit the changes to `resources/dictionary.txt` to your branch and this should make the spell check status check pass.
 
+## Code styling
+
+Github actions will run the [`styler` package to all style R in all Rmds](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/style-and-sp-check.yml) whenever a pull request to the `main` branch is filed.
+Style changes will automatically be committed back to your branch.
+
 ## URL Checking
 
-[GitHub actions](#github-actions) runs a check on all the URLs upon creating a pull request to the `main` branch.
+GitHub actions runs a check on all the URLs upon creating a pull request to the `main` branch.
 If it fails, you'll need to go the `Actions` tab of this repository, then find the GitHub `check_urls` job for the last commit you just pushed.
 Click on `check_urls` and the specific step of `Check URLs` to see a print out of the URLs tested.
 
 If the URL checker is failing on something that isn't really a URL or doesn't need to be checked, open up the GitHub actions file: `.github/workflows/url-checker.yml` and add the imposter URL on to the `exclude-urls:` argument with a comma in between.
 
-## Customize render-bookdown.yml
+## Customizing render-bookdown.yml
 
 If you plan on doing a lot of customizing with GitHub actions or would like to become more familiar, we recommend reading [this article](https://itnext.io/getting-started-with-github-actions-fe94167dbc6d) to get your feet wet. Then [this reference guide](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions) in the GitHub actions docs is super useful. 
 
@@ -62,13 +63,13 @@ Note that `build-all` and `docker-build-test` are not something we recommend req
 
 However for simplicity purposes there are two sections this Github action that can you keep off if you won't be making changes to the Docker image or you won't be wanting it to sync to Google Slides automatically.
 
-### For a course that needs to publish to the Leanpub repository
+## For a course that needs to publish to the Leanpub repository
 
 `transfer-rendered-files.yml` is a Github action that will copy over the output `docs/` files rendered by Bookdown to a parallel `Leanpub` repository.
 
 Once `build-all` is run, the `docs/` folder where the rendered files are place are copied over to the Leanpub repository and filed as a pull request.
 
-There are two edits to `.github/workflow/transfer-rendered-files.yml` that need to be done to turn on the automatic copying of files between these repos:  
+There are two edits to [`.github/workflow/transfer-rendered-files.yml`](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/transfer-rendered-files.yml) that need to be done to turn on the automatic copying of files between these repos:  
 
 1) Change line 28 to the repository name you would like the `docs/` files to be transferred to.
 ```
@@ -85,7 +86,7 @@ repository: jhudsl/Course_Template_Leanpub
 #    - completed
 ```
 
-## Github actions for Coursera
+## For a course that needs to publish to Coursera
 
 The [render-bookdown.yml](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/render-bookdown.yml) github action the chapter content for Coursera by using this command within the docker image:
 ```
