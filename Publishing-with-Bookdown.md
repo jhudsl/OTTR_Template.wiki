@@ -1,8 +1,8 @@
-Bookdown is published using Github pages which you can set up [following these instructions](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Starting-a-new-course-with-this-template#set-up-github-pages). 
+Bookdown is published using Github pages which you can set up [following the set up repository instructions](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Starting-a-new-course-with-this-template#set-up-github-pages). 
 
 As you modify the names of the chapters of your course and add more chapters (using the `.Rmd` files), you need to update the `_bookdown.yml` file accordingly.
 
-For example let's say that we added another chapter and named the file `03-chapter_of_course.Rmd`.
+For example let's say that we added another chapter and named the file `03-new_chapter_of_course.Rmd`.
 We would update our `_bookdown.yml` to look like this:
 
 ```yaml
@@ -12,7 +12,7 @@ repo: https://github.com/jhudsl/DaSL_Course_Template_Bookdown/ ##Make sure you u
 rmd_files: ["index.Rmd",  
             "01-intro.Rmd",   
             "02-chapter_of_course.Rmd",   
-            "03-chapter_of_course.Rmd",  ##Only this is new!
+            "03-new_chapter_of_course.Rmd",  ##Only this is new!
             "about.Rmd"]  
 new_session: yes  
 delete_merged_file: true  
