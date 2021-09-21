@@ -177,4 +177,4 @@ See the [Github Actions page](https://github.com/jhudsl/DaSL_Course_Template_Boo
 
 After setting up these new branch items, click `Create` and `Save changes`.
 
-Now you are ready to start filing changes to your course. [Follow this summary](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-adding-content-to-your-course!) to help you get going. 
+Now you are ready to start filing changes to your course. [Follow this summary](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-adding-content-to-your-course) to help you get going. 
