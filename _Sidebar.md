@@ -7,7 +7,6 @@
 - [Setting up images and videos](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-images-and-graphics)
 - [About citations](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Citations)
 - [About Docker](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Using-Docker)
-- [Customizing style](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Customizing-style)
 
 ## Platform specific set up
 - [Publishing with Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown)
@@ -19,4 +18,6 @@
 - [Receiving template updates](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Receiving-template-updates)
 - [GitHub secrets](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets)
 
+## Finishing touches
+- [Customizing style](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Customizing-style)
 - [How to write the Credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits)
