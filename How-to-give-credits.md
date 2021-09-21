@@ -14,3 +14,6 @@ Example Table:
 |Rey Skywalker|Lead Content Instructor, Packages |Rey is a Blank in the Blank at the Blank.|
 |Han Solo|Content Editor, Funder|Han is a Blank in the Blank at the Blank.|
 |Darth Vader|Videography Editor|Darth is a Blank at the Blank.|
+
+
+If you are a part of Johns Hopkins your should put Ira Gooding as a `Content Publisher`. 
