@@ -20,4 +20,4 @@
 
 ## Finishing touches
 - [Customizing style](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Customizing-style)
-- [How to write the Credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits)
+- [How to write the credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits)
