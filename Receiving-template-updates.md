@@ -10,6 +10,9 @@ Each file that is updated in a sync PR is updated in its own commit.
 
 ## How to tailor the sync PR changes:  
  
+Upon a new release, a PR is automatically filed to any repositories that are added to the sync.yml file
+Carefully review the latest [release notes](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Release-Notes) and the `Files changed` tab of the sync PR. 
+ 
 - If you don't want the changes from a particular file, you can always [revert that particular commit](https://git-scm.com/docs/git-revert) before merging the sync PR.    
 If you will not want any updates on this file in the future, you may want to remove a file from being synced in your repo [by reconfiguring the sync file](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/sync.yml).
 
