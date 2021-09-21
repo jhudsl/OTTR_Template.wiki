@@ -18,3 +18,5 @@
 - [GitHub actions](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots)
 - [Receiving template updates](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Receiving-template-updates)
 - [GitHub secrets](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets)
+
+- [How to write the Credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits)
