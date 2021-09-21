@@ -1,40 +1,40 @@
 In the upper right of the landing page for this repository, click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
 
-![Where is the `Use this template` button?](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/template_button.png)
+![Where is the `Use this template` button?](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/template_button.png)
 
 Name your repository fill in a short description (If this is an ITCR course, start the repo name with `ITCR_`).
 
-![Creating new course repository](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/creating_new_course_repo.png)
+![Creating new course repository](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/creating_new_course_repo.png)
 
 Now if you go to `Issues` you will see issues filed that you can follow to set up the new course!
 
-![Issues to Guide you through creating the course](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/guides_issues.png)
+![Issues to Guide you through creating the course](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/guides_issues.png)
 
 We then recommend that set up a project with RStudio and connect this with your repository on GitHub.
 
 <details> <summary> Click here to see more about creating new projects in RStudio and setting them up with Git version control. </summary>
 
 First, to create a new project in RStudio, select File > New Project.
-![Make a new project](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/new_project.png)
+![Make a new project](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/new_project.png)
 
 Select a directory for your course to live. We suggest a new directory.
 
-![Select a directory for your new project](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/select_directory.png)
+![Select a directory for your new project](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/select_directory.png)
 
 Select `New Project` for project type.
 
-![Select project type](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/project_type.png)
+![Select project type](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/project_type.png)
 
 If creating a new directory for your project, name the new directory and decide where it should be.
 
-![New Project Directory](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/project_directory.png)
+![New Project Directory](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/project_directory.png)
 
 
 Go back to your new GitHub repository for the course you are creating and click on the green button on the right corner of the landing page to clone the repository.
 
 This will pop up a window that looks like this:
 
-![Clone the GitHub repo to work on the files on your local machine](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/clone.png)
+![Clone the GitHub repo to work on the files on your local machine](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/clone.png)
 
 Click the button that looks like a clip board to copy the location of your repository on GitHub.
 
@@ -48,7 +48,7 @@ Finally type: `git pull origin main` and you should see the files on GitHub popu
 
 This will give you a message like this:
 
-![cloning messages](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/messages.png)
+![cloning messages](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/messages.png)
 
 Next make a new git branch in the terminal in RStudio by typing the following and replacing `branch_name` with something that makes sense for you like `update_about`: `git checkout -b branch_name`
 
@@ -58,7 +58,7 @@ Now you are ready to start making changes to files for the next section!
 
 Start with the issue called `New Course - Templates to Edit`.
 
-![Templates to Edit Guide Checklist](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/templates_to_edit.png)
+![Templates to Edit Guide Checklist](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/templates_to_edit.png)
 
 _If you are creating an ITCR course:_
 
@@ -80,7 +80,7 @@ There are `{}` in these files to get you started filling out information and sho
 
 To make changes to files, you can open them in Rstudio by clicking on the file name from the file pane (lower right corner).
 
-![Open File in RStudio](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/file_pane.png)
+![Open File in RStudio](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/file_pane.png)
 
 After editing a file, make sure you save it.
 
@@ -102,17 +102,17 @@ You will get a message about your branch the first time - you can do what git su
 
 Click on the green button that says `Compare & pull request`.
 
-![New pull request possible](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/pull_request.png)
+![New pull request possible](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pull_request.png)
 
 Then fill out the prompt with the information about your pull request. Don't worry if some of the later sections are unclear, we will get to more of that in a bit.
 
-![Submitting pull request](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/pull_request2.png)
+![Submitting pull request](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pull_request2.png)
 
 When you are done click the `Create pull request` button!
 
 The first time you shouldn't have any conflicts with the main branch, thus you should see something like this:
 
-![Pull request output](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/pull_request3.png)
+![Pull request output](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pull_request3.png)
 
 If everything looks good, you can press the `Merge pull request` button.
 </details>
@@ -120,7 +120,7 @@ If everything looks good, you can press the `Merge pull request` button.
 
 It is likely that you might see something like this with your pull requests which will happen if you have too many new words not in the dictionary:
 
-![Spelling check fails](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/spell_check_fails.png)
+![Spelling check fails](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/spell_check_fails.png)
 
 We will discuss how to get the spelling results and fix your file in a bit, but for now you can press the merge pull request button.
 
@@ -133,31 +133,31 @@ With your course repository set up, there are some settings recommended for deve
 
 Using the issue guide checklist called `New Course - Set Repository Settings`, you can walk through the steps for setting up your repository as we would recommend.
 
-![Next issues checklist for repository settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/guides_issues_2.png)
+![Next issues checklist for repository settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/guides_issues_2.png)
 
 ## Set up GitHub pages
 
 Go to `Settings` > `Pages`.
 
-![Find pages settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/pages_settings.png)
+![Find pages settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pages_settings.png)
 
-![Change pages settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/change_pages_settings.png)
+![Change pages settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/change_pages_settings.png)
 
 - Under `Source`, pick the drop down menu and pick `main` and `/docs`.  
 - Then click `Save`.  
 - Lastly, check the box that says `Enforce HTTPS` at the bottom of this page.   
 
-![Enforce HTTPS](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/change_https.png)
+![Enforce HTTPS](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/change_https.png)
 
 ## Set up branches
 
 Go to `Settings` > `Branches` and click `Add rule`.
 
-![Add branch rule](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/branches.png)
+![Add branch rule](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/branches.png)
 
 For `Branch name pattern`, put `main`.
 
-![Put main for branch name pattern](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/main.png)
+![Put main for branch name pattern](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/main.png)
 
 _Protect the main branch_:  
 Then check the box that says `Require pull request reviews before merging`.
@@ -166,7 +166,7 @@ _Make sure branches are updated_:
 - Check the box that says `Require status checks to pass before merging`.
 - Underneath this also check the box that says `Require branches to be up to date before merging`.
 
-![Branch settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/branch_settings.png)
+![Branch settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/branch_settings.png)
 
 Submit a pull request if you haven't already done so, to enable you to do the next step of establishing the branch settings.
 
