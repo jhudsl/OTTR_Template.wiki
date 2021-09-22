@@ -14,3 +14,11 @@ If it's a 'word' the spell check should recognize, you'll need to add this to th
 Go to the `resources/dictionary.txt` file.
 Open the file and add the new 'word' to its appropriate place (the words are in alphabetical order).
 Then commit the changes to `resources/dictionary.txt` to your branch and this should make the spell check status check pass.
+
+## Running locally
+
+You can run spell check locally by calling the script from the top of the repository (your main git repository directory) in bash:
+
+```
+Rscript scripts/spell-check.R
+```
