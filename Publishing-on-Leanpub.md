@@ -50,43 +50,11 @@ After setting up these new branch items, click `Create` and `Save changes`.
 
 ## Linking to your _Bookdown Github repository
 
-In order to link your _Leanpub and _Bookdown repositories (so you only have to edit material in one place), you will need to do a little set up with a Github action in your course's _Bookdown repository.
+In order to link your _Leanpub and _Bookdown repositories (so you only have to edit material in one place), you need to name your GitHub repository with an identical name to your _Bookdown repository except end it in _Leanpub. So for example, if your Bookdown repository is called: `Cool_Course` or `Cool_Course_Bookdown`; it's Leanpub repository **must** be called `Cool_Course_Leanpub`.
 
-In your _Bookdown repository, navigate to your github actions files, located in the `.gihub/workflows/` folder and open your `transfer-rendered-files.yml` file to edit.
+In your _Bookdown repository, navigate to your github actions files, located in the `.gihub/workflows/` folder and open your [`transfer-rendered-files.yml`](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/transfer-rendered-files.yml)
 
-It will look like [this](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/transfer-rendered-files.yml)
-
-In this file, you will see:
-```
-jobs:
-  file-bookdown-pr:
-    # The type of runner that the job will run on
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout code from Leanpub repo
-        uses: actions/checkout@v2
-        with:
-          repository: jhudsl/DaSL_Course_Template_Leanpub
-```
-
-Change the `repository:` line to have the name of this new Leanpub repository.
-Note if you haven't set a [GH_PAT git secret](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/getting_started.md#set-up-github-secrets) and you are not a part of `jhudsl` organization, you will need to set that by following the instructions linked in the _Bookdown repository's getting_started.md.
-
-Optionally/Recommended -- if you would like to have PRs filed _automatically_ when you make changes to your _Bookdown repository, you will need to uncomment this section at the top of the file:
-
-```
-  workflow_dispatch:
-  # Only run after the render finishes running
-  # workflow_run:
-  #  workflows: [ "Build, Render, and Push" ]
-  #  branches: [ main ]
-  #  types:
-  #    - completed
-```
-If you choose not to have this run automatically you will need to [manually trigger this workflow](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow) when you want your files to be copied from the Bookdown repository to the Leanpub repository.
-
-After you merge these changes in the `main` branch you will be able to easily copy over the Leanpub-needed files from your Bookdown repository as you make content updates/changes/adds.
+Note if you haven't set a [GH_PAT git secret](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets) and you are not a part of `jhudsl` organization, you will need to set that by following the instructions linked in the _Bookdown repository's getting_started.md.
 
 _Note that any content changes to non-quiz material needs to be done your course's Bookdown repository!
 Do NOT change them here, in your Leanpub repository, otherwise your Bookdown course will not be updated._
