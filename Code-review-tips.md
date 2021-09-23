@@ -1,1 +1,33 @@
-Coming soon!!
+
+
+To quote [Parker 2017](https://peerj.com/preprints/3210v1/):
+ 
+> Code review will not guarantee an accurate analysis, but it’s one of the most reliable ways of establishing one that is more accurate than before.
+
+### The mechanics of code review: 
+
+1. A problem is identified 
+2. An [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) is filed that describes that problem 
+3. A writer files a [pull request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) that contains changes that addresses the problem
+4. A reviewer [reviews the changes](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews) on that pull request
+5. The reviewer reviews and recommends edits to those changes or accepts them as is. 
+6. The writer incorporates those changes as best they can. 
+7. (Steps 4-6) with comments between the are repeated until the reviewer and writer accept the changes. 
+8. Changes are added to the code base. 
+9. A new problem is identified (and the whole cycle starts again). 
+
+That's the workflow, but how do you get the most out of code review, both as the reviewer and writer? 
+Here's some tips about getting the most out of code review: 
+
+TODO: Add more details to this.
+1. Overcommunicate rather than undercommunicate 
+2. Accept reviews with a helpful frame of mind -- it's perfectly okay to be wrong!
+3. Give reviews loaded with empathy and positivity
+
+### Recommended reading:  
+
+- [Writing proper GitHub issues](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f)
+- [On Empathy and Pull Requests](https://slack.engineering/on-empathy-pull-requests/) 
+- [Best practices for Code Review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/)
+- [Writing Great Scientific Code](http://alexanderganderson.github.io/code/2016/10/12/coding_tips.html)
+- [Six Commandments for Writing Good Code](https://www.toptal.com/software/six-commandments-of-good-code)
