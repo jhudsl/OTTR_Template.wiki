@@ -1,4 +1,5 @@
 
+Everybody benefits from code review: The reviewer, the reviewee and whoever comes to look at the reviewed code later! 
 
 To quote [Parker 2017](https://peerj.com/preprints/3210v1/):
  
@@ -10,22 +11,33 @@ To quote [Parker 2017](https://peerj.com/preprints/3210v1/):
 2. An [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) is filed that describes that problem 
 3. A writer files a [pull request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) that contains changes that addresses the problem
 4. A reviewer [reviews the changes](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews) on that pull request
-5. The reviewer reviews and recommends edits to those changes or accepts them as is. 
-6. The writer incorporates those changes as best they can. 
+5. The reviewer [reviews and recommends edits](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request) to those changes or accepts them as is. 
+6. The writer [incorporates those changes](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/incorporating-feedback-in-your-pull-request) as best they can. 
 7. (Steps 4-6) with comments between the are repeated until the reviewer and writer accept the changes. 
-8. Changes are added to the code base. 
+8. Changes are added to the code base by merging the pull request.
 9. A new problem is identified (and the whole cycle starts again). 
 
 That's the workflow, but how do you get the most out of code review, both as the reviewer and writer? 
 Here's some tips about getting the most out of code review: 
 
-TODO: Add more details to this.
-1. Overcommunicate rather than undercommunicate 
-2. Accept reviews with a helpful frame of mind -- it's perfectly okay to be wrong!
-3. Give reviews loaded with empathy and positivity
+- Overcommunicate rather than undercommunicate 
+- 
+-
+
+### Tips for the writer
+- Put context around the changes you are proposing, linking any relevant issues, prior pull requests, or relevant code/media.
+- Review your own pull request before requesting the review of someone else; check the `Files Changed` tab. 
+- Accept reviews with a helpful frame of mind -- it's perfectly okay to be wrong!
+- If a pull request is still in progress change it to a draft so no one reviews it before you are ready.
+- Try to make sure your pull requests aren't too long! Reviewing fatigue is very real.
+
+### Tips for the reviewer
+- If you don't understand, ask more questions!
+- Take careful review of areas that are more complex or seem odd.
+- Give reviews loaded with empathy and positivity!
 
 ### Recommended reading:  
-
+- [Effective code reviews](https://medium.com/@omarmeky/effective-code-reviews-4bca0da61dcc)
 - [Writing proper GitHub issues](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f)
 - [On Empathy and Pull Requests](https://slack.engineering/on-empathy-pull-requests/) 
 - [Best practices for Code Review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/)
