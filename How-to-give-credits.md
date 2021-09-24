@@ -1,11 +1,17 @@
-Please see course credits PDF table: https://bit.ly/course-credits-table for how credits should be attributed for the course. These credits should be added to the `About.Rmd` file in your course repository. 
+Since so many individuals contribute to our courses in so many ways.  Thus, we decided to make a table of credits to make it clear who did what.
 
-The credit table has these columns: 
+Here is an example:  
 
-- _Order_: Indicating what order contributors' names should come in the list. The highest credit an individual has indicates their order.
-- _Credit Label_: What should be placed in the `Credits(s)` column. All credits that apply should be put in the column, separated by a comma. 
-- _Role Description_: The description of what the role means. 
-- _Category_: Indicates the general grouping of the credit
+![Credit section from a course that used this template](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/example_credits.png)
+
+Please see the [about section](https://jhudatascience.org/DaSL_Course_Template_Bookdown/about-the-authors.html) of the template for descriptions of how credits should be attributed for the course. 
+
+This is generated from the About.Rmd file. An About.Rmd file will already be in your course from using our template. You will need to do the following steps to update it for your course:
+
+1) Fill out author names for the various roles where applicable.  
+2) Delete lines for roles that are not applicable.  
+3) Make sure roles grammatically match names. If there are multiple people include the "s" in the role name where applicable and remove the parentheses. If only one person is appropriate for a given role remove "(s)" from the role name. 
+4) Ensure that each row has "|" around each cell value.  
 
 *Example Table*: 
 
@@ -16,17 +22,18 @@ The first row and additional rows based on this https://bit.ly/course-credits-ta
 |Lead Content Instructor|[FirstName LastName](link to personal website)|
 ```
 
-These rows should be added automatically for _all courses_:
+These rows should be included for _all courses_:
 ```
-|Template Publishing Engineer|[Candace Savonen](https://www.cansavvy.com/), [Carrie Wright](https://carriewright11.github.io/)|
+|Template Publishing Engineers|[Candace Savonen](https://www.cansavvy.com/), [Carrie Wright](https://carriewright11.github.io/)|
 |Publishing Maintenance Engineer|[Candace Savonen](https://www.cansavvy.com/)|
-|Technical Publishing Stylist|[Carrie Wright](https://carriewright11.github.io/), [Candace Savonen](https://www.cansavvy.com/)|
-|Packages|[John Muschelli](https://johnmuschelli.com/), [Candace Savonen](https://www.cansavvy.com/), [Carrie Wright](https://carriewright11.github.io/)|
+|Technical Publishing Stylists|[Carrie Wright](https://carriewright11.github.io/), [Candace Savonen](https://www.cansavvy.com/)|
+|Package Developers[Leanbuild](https://github.com/jhudsl/leanbuild)|[John Muschelli](https://johnmuschelli.com/), [Candace Savonen](https://www.cansavvy.com/), [Carrie Wright](https://carriewright11.github.io/)|
 ```
 
 This row should be added to all _Johns Hopkins_ courses: 
 ```
 |Content Publisher|[Ira Gooding](https://publichealth.jhu.edu/faculty/4130/ira-gooding)|
+|Content Publishing Reviewer|Ira Gooding](https://publichealth.jhu.edu/faculty/4130/ira-gooding)|
 ```
 
 Additionally, this row should be added for _all ITCR Courses_:  
