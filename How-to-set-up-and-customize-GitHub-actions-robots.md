@@ -11,7 +11,6 @@ In summary, here's what the GitHub actions do for you (when set up):
 - Checks for broken URLs
 - Copy over Leanpub-needed files to the Leanpub repository
 - Re-render Leanpub files (on the other repository)
-- Refresh Google Slide images
 - Checks if Docker image changes successfully build 
 - Push changed Docker images to Dockerhub
 
