@@ -23,11 +23,11 @@ Here's some tips about getting the most out of code review:
 ### Tips for the writer
 - Put context around the changes you are proposing, linking any relevant issues, prior pull requests, or relevant code/media.
 - Review your own pull request before requesting the review of someone else; check the `Files Changed` tab. 
-- Accept reviews with a helpful frame of mind -- it's perfectly okay to be wrong!
 - If a pull request is still in progress change it to a draft so no one reviews it before you are ready.
 - Try to make sure your pull requests aren't too long! Code reviewing fatigue is very real.
 - Highlight for the reviewer what kind of feedback you are looking for. 
 - Try to explain or ask for help on any peculiar parts of your PR or if there's any parts you are stuck on. 
+- Accept reviews with a helpful frame of mind -- it's perfectly okay to be wrong!
 
 ### Tips for the reviewer
 - Check that the pull request meets the goals that the writer is intending. 
