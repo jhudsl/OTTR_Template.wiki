@@ -16,7 +16,7 @@ In summary, here's what the GitHub actions do for you (when set up):
 - Push changed Docker images to Dockerhub
 
 Here's a diagram to summarize:
-![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/GHASetUp.png)
+![](https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=p)
 
 These Github actions also work across repositories to support converting Bookdown content into formats ready for publishing on Coursera or Leanpub.
 
