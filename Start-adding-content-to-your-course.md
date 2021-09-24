@@ -23,14 +23,16 @@ _Note_: The commands in these steps all for running in Terminal/Command Prompt.
 8. As you’ve made enough edits and want to save them run [`git add filepath`](https://git-scm.com/docs/git-add).
 9. Now [`git commit -m “Add a pertinent message here”`](https://git-scm.com/docs/git-commit) to add your edits to your branch. 
 10. When you are ready to push changes to be online, run [`git push`](https://git-scm.com/docs/git-push). 
-11.
-12. Repeat 6-10 as needed until you are happy with your changes and think they are ready for review. Keep in mind incremental changes can sometimes be a better strategy. 
+11. Repeat 6-10 as needed until you are happy with your changes and think they are ready for review. Keep in mind incremental changes can sometimes be a better strategy. 
 
 ## Filing a PR
-13. Now go to your GitHub repository’s website and click on [Pull Requests](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
-14. If you pushed your changes recently you will see a prompt to create a pull request as a yellow banner. Click on `Create Pull Request`. 
-15. The pull request will be auto-populated with the template -- fill out the pull request prompts and check off the checklist marks by placing an `x` between the brackets of the items you have completed. 
-16. Look at the [`files changed`](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests) tab. Does it show the changes you expected? If not, then continue to make edits following steps 6 - 10 as needed. 
+12. Now go to your GitHub repository’s website and click on [Pull Requests](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
+13. If you pushed your changes recently you will see a prompt to create a pull request as a yellow banner. Click on `Create Pull Request`. 
+14. The pull request will be auto-populated with the template -- fill out the pull request prompts and check off the checklist marks by placing an `x` between the brackets of the items you have completed. 
+15. Look at the [`files changed`](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests) tab. Does it show the changes you expected? If not, then continue to make edits following steps 6 - 10 as needed. 
+16. The Github actions will automatically generate a preview of your course and post it to a comment on your pull request like this: 
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/gha-preview-comment.png)
+
 17. When you think it is ready for review, [request a reviewer](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review) by clicking on `Reviewer` on the right side and choose an appropriate person to review your changes. Suggested reading on [code review](https://slack.engineering/on-empathy-pull-requests/). 
 
 Have you been requested as a reviewer or just received a review? [Read this page](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Code-review-tips) for advice on reviewing/receiving reviews.
