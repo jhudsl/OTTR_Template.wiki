@@ -4,7 +4,7 @@
 - [Getting started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started)
 - [Set up your repository](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Starting-a-new-course-with-this-template)
 - [Start adding content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-adding-content-to-your-course)
-- [Tips about pull request review](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Code-review-tips)
+- [Tips about pull request review](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Pull-request-review-tips)
 - [Setting up images and videos](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-images-and-graphics)
 - [About citations](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Citations)
 - [About Docker](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Using-Docker)
