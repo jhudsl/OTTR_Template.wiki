@@ -20,24 +20,26 @@ To quote [Parker 2017](https://peerj.com/preprints/3210v1/):
 That's the workflow, but how do you get the most out of code review, both as the reviewer and writer? 
 Here's some tips about getting the most out of code review: 
 
-- Overcommunicate rather than undercommunicate 
-- 
--
-
 ### Tips for the writer
 - Put context around the changes you are proposing, linking any relevant issues, prior pull requests, or relevant code/media.
 - Review your own pull request before requesting the review of someone else; check the `Files Changed` tab. 
 - Accept reviews with a helpful frame of mind -- it's perfectly okay to be wrong!
 - If a pull request is still in progress change it to a draft so no one reviews it before you are ready.
-- Try to make sure your pull requests aren't too long! Reviewing fatigue is very real.
+- Try to make sure your pull requests aren't too long! Code reviewing fatigue is very real.
+- Highlight for the reviewer what kind of feedback you are looking for. 
+- Try to explain or ask for help on any peculiar parts of your PR or if there's any parts you are stuck on. 
 
 ### Tips for the reviewer
+- Check that the pull request meets the goals that the writer is intending. 
 - If you don't understand, ask more questions!
 - Take careful review of areas that are more complex or seem odd.
-- Give reviews loaded with empathy and positivity!
+- Give reviews loaded with [empathy and positivity](https://slack.engineering/on-empathy-pull-requests/) !
+- Utilize suggestions where possible. 
+- If you are completely lost, don't be afraid to ask the writer to reconfigure or expound on what they mean. 
 
 ### Recommended reading:  
 - [Effective code reviews](https://medium.com/@omarmeky/effective-code-reviews-4bca0da61dcc)
+- [9 Tips for Opening a Better Pull Request](https://www.mutuallyhuman.com/blog/9-tips-for-opening-a-better-pull-request/)
 - [Writing proper GitHub issues](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f)
 - [On Empathy and Pull Requests](https://slack.engineering/on-empathy-pull-requests/) 
 - [Best practices for Code Review](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/)
