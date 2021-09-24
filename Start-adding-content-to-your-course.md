@@ -32,10 +32,9 @@ _Note_: The commands in these steps all for running in Terminal/Command Prompt.
 15. Look at the [`files changed`](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests) tab. Does it show the changes you expected? If not, then continue to make edits following steps 6 - 10 as needed. 
 16. The Github actions will automatically generate a preview of your course and post it to a comment on your pull request like this: 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/gha-preview-comment.png)
+17. When you think it is ready for review, [request a reviewer](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review) by clicking on `Reviewer` on the right side and choose an appropriate person to review your changes. 
 
-17. When you think it is ready for review, [request a reviewer](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review) by clicking on `Reviewer` on the right side and choose an appropriate person to review your changes. Suggested reading on [code review](https://slack.engineering/on-empathy-pull-requests/). 
-
-Have you been requested as a reviewer or just received a review? [Read this page](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Code-review-tips) for advice on reviewing/receiving reviews.
+Have you been requested as a reviewer or just received a review? [Read this page](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Pull-Request-review-tips) for advice on reviewing/receiving reviews.
 
 ## Merging your PR
 18. When you receive feedback, repeat steps 6 - 10 to make edits and incorporate the feedback, all the while communicating with your reviewer through comments on the pull request. 
