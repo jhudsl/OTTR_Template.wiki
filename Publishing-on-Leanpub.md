@@ -1,15 +1,15 @@
-The [_Leanpub template repository](https://github.com/jhudsl/DaSL_Course_Template_Leanpub) includes all of the files that you need to convert your Bookdown course that was set up from a [DaSL_Course_Template_Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/getting_started.md) to a [Leanpub](https://leanpub.com/) course with quizzes.
+The [_Leanpub template repository](https://github.com/jhudsl/DaSL_Course_Template_Leanpub) includes all of the files that you need to convert your Bookdown course that was set up from a DaSL_Course_Template_Bookdown to a [Leanpub](https://leanpub.com/) course with quizzes.
 
 These repositories are separate so that the quizzes and answers can be kept private.
 If you haven't created a _Bookdown repository for your course [template repository's getting started section Wiki](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started) and start there.
 
 <img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=geb00d6af62_0_0" width="500" height="500"/>
 
-If you encounter any problems or have ideas for improvements to this template repository or this getting started guide, please [file an issue here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/issues/new/choose)! Your feedback is very much appreciated.
+If you encounter any problems or have ideas for improvements to this template repository or this getting started Wiki, please [file an issue here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/issues/new/choose)! Your feedback is very much appreciated.
 
 ## How to use these repositories:
 
-If you don't wish to have quizzes with your material or publish on Leanpub then you do not need this repository template, and the [_Bookdown template repository](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/getting_started.md) should be sufficient for your needs.
+If you don't wish to have quizzes with your material or publish on Leanpub then you do not need the _Leanpub repository template, and the [_Bookdown template repository](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/) should be sufficient for your needs.
 
 <img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=ged277ddb11_3_5" width="500" height="500"/>
 
@@ -82,7 +82,7 @@ Note that any `.md` files with an `#` in front of the name in the `Book.txt` fil
 
 ## Leanpub rendering
 
-For convenience purposes the leanbuild package can do most of the formatting of links and etc for you (so long as you followed the formatting prescribed by the [getting_started.md document in the Bookdown Course Template repository](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/getting_started.md#setting-up-images-and-graphics).
+For convenience purposes the leanbuild package can do most of the formatting of links and etc for you (so long as you followed the formatting prescribed by the [`Setting up images` section of this Wiki](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-images-and-graphics).
 
 Github actions in this repository will attempt to do the Bookdown to Leanpub conversions for you by running `leanbuild::bookdown_to_leanpub()` function at the top of the repository.
 You can also run this command manually if you wish.
@@ -116,7 +116,7 @@ To host your course on Leanpub follow these steps:
 
 ## Converting quizzes from Leanpub to Coursera format
 
-[See more instructions on how to port a course made from these templates to Coursera](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/getting_started.md#publishing-to-coursera).
+[See more instructions on how to port a course made from these templates to Coursera](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-on-Courseraa).
 
 You can convert your quizzes to a nicely upload-able yaml file in this repository by running this command in the docker image
 
@@ -130,7 +130,7 @@ You can run this same command locally if you wish to test something.
 This render the chapters without the table of Contents.
 If you do not wish to publish to Coursera and prefer this do not run, you may delete this section (but it shouldn't hurt anything to keep as is -- unless for some reason it causes you some troubles).
 
- Additionally, the Leanpub companion repository has a [Leanpub -> Coursera quiz conversion script](https://github.com/jhudsl/DaSL_Course_Template_Leanpub/blob/main/scripts/coursera_quiz_conversion.R) if you choose to create quizzes and publish on both Leanpub and Coursera.
+Additionally, the [`leanbuild`](https://github.com/jhudsl/leanbuild) package has a `leanbuild::convert_quizzes()` function if you choose to create quizzes and publish on both Leanpub and Coursera.
 
 ## Setting up the _Leanpub repository checklist:
 
@@ -140,9 +140,7 @@ If you do not wish to publish to Coursera and prefer this do not run, you may de
    - [ ] `Require status checks to pass before merging` box is checked.
      - [ ] Underneath that `Require branches to be up to date before merging` box is checked.
 
- - [ ] [This course's _Bookdown repository has been linked in the github actions](./getting_started.md#linking-to-your-_bookdown-github-repository)
-
- - [ ] [This course's Leanpub has been set up](./getting_started.md#hosting-your-course-on-leanpub)
+ - [ ] [This course's Leanpub has been set up](#hosting-your-course-on-leanpub)
 
 - [ ] This repo has been enrolled in [automatic updates from the original template](#receiving-automatic-mechanic-updates-from-the-original-template).
 
@@ -151,20 +149,3 @@ If you do not wish to publish to Coursera and prefer this do not run, you may de
 `transfer-rendered-files.yml` is a Github action that will copy over the output `docs/` files rendered by Bookdown to a parallel `Leanpub` repository and it lives in the _Bookdown repository. 
 
 Once `build-all` is run, the `docs/` folder where the rendered files are place are copied over to the Leanpub repository and filed as a pull request.
-
-There are two edits to `.github/workflow/transfer-rendered-files.yml` that need to be done to turn on the automatic copying of files between these repos:  
-
-1) Change line 28 to the repository name you would like the `docs/` files to be transferred to.
-```
-repository: jhudsl/Course_Template_Leanpub
-```
-
-2) Uncomment lines 13-18 in this file:
-```
-# Only run after the render finishes running
-#workflow_run:
-#  workflows: [ "Build, Render, and Push" ]
-#  branches: [ main ]
-#  types:
-#    - completed
-```
