@@ -22,7 +22,7 @@
 - [Receiving template updates](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Receiving-template-updates)
 
 ## Finishing touches
-- [Customizing style](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Customizing-style)
+- [Change Title & Customize style](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Customizing-style)
 - [Credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits)
 
 ## Release Notes
