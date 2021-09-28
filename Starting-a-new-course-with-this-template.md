@@ -1,14 +1,17 @@
-In the upper right of the landing page for this repository, click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
+1. In the upper right of the landing page for this repository, click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
 
 ![Where is the `Use this template` button?](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/template_button.png)
 
-Name your repository fill in a short description (If this is an ITCR course, start the repo name with `ITCR_`).
+2. Name your repository fill in a short description (If this is an ITCR course, start the repo name with `ITCR_`).
 
 ![Creating new course repository](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/creating_new_course_repo.png)
 
 Now if you go to `Issues` you will see issues filed that you can follow to set up the new course! Note that this may require you to wait a minute and refresh the page.
 
 ![Issues to Guide you through creating the course](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/guides_issues.png)
+
+
+3. Clone the repository
 
 We then recommend that you set up a project with RStudio and connect this with your repository on GitHub.
 
