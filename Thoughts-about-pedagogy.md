@@ -21,3 +21,19 @@ They point out that there are many levels of learning - with the highest form be
 ![Levels of learning](https://i2.wp.com/wlclassroom.com/wp-content/uploads/2013/03/fx_bloom_new.jpg)
 
 [[source](https://wlclassroom.com/2013/03/12/bloomstaxonomy-2/)]
+
+Although online content often makes higher levels of learning more difficult, it is not necessarily impossible. 
+
+For example, take a look at this section of a course about creating documentation: 
+https://jhudatascience.org/ITCR_Documentation_and_Usability/creating-a-smooth-getting-started-section.html
+
+This provides learners with the background knowledge to actually create their own "getting started" documentation material.
+
+## Create quizzes with learning objectives in mind
+
+Quizzes are also a great step for assessing if your course is really accomplishing your instruction goals.  As you create your quizzes, take a moment to think about the major take-home messages of your course. Use this as an opportunity to emphasize what you want students to know, especially for concepts that are often misunderstood. Us your quiz creation time to reflect on if your material really captures what you want to teach and emphasize. 
+
+## Get feedback
+
+If possible find people in your target audience demographic to give you feedback. Also consider getting feedback from experts about topics that you are less familiar with.  We hope that using our template will make it easier to incorporate feedback from others over time to allow courses to be living documents that adapt with time.
+
