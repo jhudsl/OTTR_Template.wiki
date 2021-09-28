@@ -3,7 +3,7 @@
 
 ![Where is the `Use this template` button?](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/template_button.png)
 
-2. Name your repository fill in a short description (If this is an ITCR course, start the repo name with `ITCR_`).
+2. Name your repository and fill in a short description.
 
 ![Creating new course repository](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/creating_new_course_repo.png)
 
