@@ -55,3 +55,7 @@ Thus as example the reference page looks like this:
 ```
 # References {-}
 ```
+
+## Changing course text colors
+
+To modify the colors used for the text, take a look at the `assets/style.css` code. 
