@@ -118,6 +118,8 @@ leanbuild::include_slide(<google_slide_url>)
 
 You can obtain the <google_slide_url> by viewing the slide with the image you want to add and copying the address from the browser search bar. 
 
+![Google slide url](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/slide_url.png)
+
 Also add notes (the same as the `fig.alt` text) to each slide in the google slide presentation describing the text or images of the slide to allow for the content to be accessible to vision impaired individuals, as this can be converted to audio.
 
 The `echo=FALSE` ensures that the r code is hidden from your course, while the `out.width = "100%"` is used to size the image. We generally recommend going with larger images. 
