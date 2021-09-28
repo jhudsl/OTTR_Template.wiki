@@ -170,7 +170,7 @@ knitr::include_url("https://www.messiah.edu/download/downloads/id/921/Microaggre
 
 Again you will need to include `echo = FALSE` to ensure that the code to generate the preview of the website or file is not included in your course material.
 
-If you want to include a file that is not hosted online, consider hosting it on GitHub using the method described for hosting your Bookdown version of the course. See the [Set up GitHub pages](#set-up-github-pages) section.
+If you want to include a file that is not hosted online, consider hosting it on GitHub using the method described for hosting your Bookdown version of the course. See the [Set up GitHub pages](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Starting-a-new-course-with-this-template#set-up-github-pages) section.
 
 Then you would do the following, where the url is that of your hosted file:
 `````
