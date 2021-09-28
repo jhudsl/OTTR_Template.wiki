@@ -74,7 +74,8 @@ _If you are creating any other courses:_
     `git rm _output-itcr.yml` and `git rm index-itcr.Rmd`
 
 Now you just need to push your changes like so:
-`git commit -m "first changes"
+`git commit -m "first changes"`
+
 `git push`
 
 This will likely tell you a message. Copy and paste what git tells you to do. Make sure you erase anything that get's added when you attempt to copy and paste and hit enter!
