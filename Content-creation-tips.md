@@ -50,6 +50,8 @@ Here is a great example of a quiz question that requires some higher level learn
 
 Students are taught general information about good documentation. This now requires the students to apply this knowledge in a new context to recognize which option is better.
 
+Note that this question uses images. This is a feature that is coming soon for the template.
+
 ## Get feedback
 
 If possible find people in your target audience demographic to give you feedback. Especially ask them to try the quizzes to see if your content clearly describes what they need to know to be able to successfully pass the quizzes. This is also a great time to catch any typos! Also consider getting feedback from experts about topics that you are less familiar with.  We hope that using our template will make it easier to incorporate feedback from others over time to allow courses to be living documents that are simple to adapt. Make sure that you give credit to people that give you feedback! Check out our [credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits) for more information on how to do this.
