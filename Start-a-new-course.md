@@ -8,8 +8,6 @@
 ![Creating new course repository](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/creating_new_course_repo.png)
 
 
-
-
 3. Clone the repository
 
 We then recommend that you set up a project with RStudio and connect this with your repository on GitHub.
@@ -56,4 +54,46 @@ Next make a new git branch in the terminal in RStudio by typing the following an
 
 Now you are ready to start making changes to files for the next section!
 
+</details>
+
+
+<details> <summary>Also see here for more information about how to make changes to your files with pull requests using RStudio and Git.</summary>
+
+To make changes to files, you can open them in Rstudio by clicking on the file name from the file pane (lower right corner).
+
+![Open File in RStudio](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/file_pane.png)
+
+After editing a file, make sure you save it.
+
+Then in the terminal you can use Git for version control. Again, if you are new to Git please see this [tutorial](https://happygitwithr.com/).
+
+However, as a brief introduction:
+
+You can type: `git add` and the file name to stage it for committing to GitHub. For example `git add about.Rmd`.
+
+Then type a message about what changes you are committing to the copy on GitHub:
+
+For example:
+
+`git commit -m "updating the about file."`
+
+Then type `git push`.
+
+You will get a message about your branch the first time - you can do what git suggests. Then on GitHub you should see that new Pull Request is possible.
+
+Click on the green button that says `Compare & pull request`.
+
+![New pull request possible](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pull_request.png)
+
+Then fill out the prompt with the information about your pull request. Don't worry if some of the later sections are unclear, we will get to more of that in a bit.
+
+![Submitting pull request](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pull_request_2.png)
+
+When you are done click the `Create pull request` button!
+
+The first time you shouldn't have any conflicts with the main branch, thus you should see something like this:
+
+![Pull request output](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pull_request_3.png)
+
+If everything looks good, you can press the `Merge pull request` button.
 </details>
