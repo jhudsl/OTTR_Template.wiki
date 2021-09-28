@@ -47,5 +47,5 @@ It is likely that you might see something like this with your pull requests whic
 We will discuss how to get the spelling results and fix your file in a bit, but for now you can press the merge pull request button.
 
 
-Once this is done, you can start on the next issue guide checklist called `New Course - Set Repository Settings`.
+Once this is done, you can start on the next issue guide checklist called `New Course - Set Repository Settings`. We will explain how with the [next section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-your-repository-settings).
 
