@@ -20,4 +20,4 @@ They point out that there are many levels of learning - with the highest form be
 
 ![Levels of learning](https://i2.wp.com/wlclassroom.com/wp-content/uploads/2013/03/fx_bloom_new.jpg)
 
-[[source](https://i2.wp.com/wlclassroom.com/wp-content/uploads/2013/03)]
+[[source](https://wlclassroom.com/2013/03/12/bloomstaxonomy-2/)]
