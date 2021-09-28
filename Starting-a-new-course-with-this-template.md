@@ -24,17 +24,18 @@ _If you are creating any other courses:_
     `git rm _output-itcr.yml` and `git rm index-itcr.Rmd`
 
 If you are new to git... recall that now you need to push your changes like so:
+
 `git commit -m "first changes"`
 
 `git push`
 
-This will likely tell you a message if you are doing this in a branch other than main (which we highly suggest you do). Copy and paste what git tells you to do. Make sure you erase anything that gets added when you attempt to copy and paste and hit enter!
+This will likely tell you a message if you are doing this in a branch other than main (which we highly suggest you do so that you can make a pull request also called PR). Copy and paste what git tells you to do. Make sure you erase anything that gets added when you attempt to copy and paste and hit enter!
 
+Delete the `code_output` folder if you do not expect to have any code output (or rename it if you wish to call the folder something else).
 
-Now, you can go through each file (the issues have checklists to guide you) and make sure the existing Rmd template files are changed to fit your course, and delete the `code_output` folder if you do not expect to have any code output (or if you wish to call the folder something else).
-There are `{}` in these files to get you started filling out information and should be deleted after you've filled them out. **Make your changes in a new branch to enable you to make a pull request with Git.** If you are unfamiliar with how to do this, please see the above section about how to set up a RStudio project with Git/GitHub.
+Now, you can go through each file (the issues have checklists to guide you) and make sure the existing Rmd template files are changed to fit your course.
 
-
+There are `{}` in these files to get you started filling out information and should be deleted after you've filled them out. **Make your changes in a new branch to enable you to make a pull request with Git.** If you are unfamiliar with how to do this, please see the previous section about how to set up a RStudio project with Git/GitHub.
 
 
 It is likely that you might see something like this with your pull requests which will happen if you have too many new words not in the dictionary:
