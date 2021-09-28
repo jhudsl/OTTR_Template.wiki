@@ -177,6 +177,6 @@ See the [Github Actions page](https://github.com/jhudsl/DaSL_Course_Template_Boo
 
 After setting up these new branch items, click `Create` and `Save changes`.
 
-If you are a part of JHU DaSL then you can skip the next section and you are ready to start filing changes to your course. [Follow this summary](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-adding-content-to-your-course) to help you get going. 
+If you are a part of JHU DaSL then you can skip the next section and start thinking about what content you will add.
 
 Otherwise, you will need to do the [next section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets) to set up Git Secrets. 
