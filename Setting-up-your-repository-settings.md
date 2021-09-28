@@ -39,14 +39,20 @@ _Make sure branches are updated_:
 
 ![Branch settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/branch_settings.png)
 
-Submit a pull request if you haven't already done so, to enable you to do the next step of establishing the branch settings.
+After setting up these new branch items, click `Create` and `Save changes`.
 
-_Use automatic spell and URL checks_:  
-After the first pull request, a couple of checks will automatically happen and then appear here in settings.
-Then, you can require these checks to pass before merging pull requests by returning here and selecting them - they are `url_check` and `style-n-check` they will check that the urls work and that the code is styled using the `stylr` package and that the spelling is correct using the spelling package respectively.
+After you submit a pull request if you haven't already done so, you will see several automatic checks happening. Don't be alarmed if this image looks slightly different as we make updates to the template:
+
+![Automatic updates](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/automatic_checks.png)
+
+
+The `url_check` will check that the urls actually take learners somewhere. 
+The `style-n-check` will check that the code is styled using the `stylr` package and that the spelling is correct using the spelling package respectively.
+The `Render preview` will create previews of the rendered versions of the course.
+
+
 See the [Github Actions page](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for more details on these.
 
-After setting up these new branch items, click `Create` and `Save changes`.
 
 If you are a part of JHU DaSL then you can skip the next section and the issue about GitHub secrets and start adding more content!
 
