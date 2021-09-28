@@ -29,6 +29,17 @@ https://jhudatascience.org/ITCR_Documentation_and_Usability/creating-a-smooth-ge
 
 This provides learners with the background knowledge to actually create their own "getting started" documentation material.
 
+## Graphics to emphasize and summarize
+
+Graphics can be really helpful to emphasize specific information or to summarize the take-home messages of a particular section. We suggest that if possible make such summarizing graphics for each section of your course.
+
+Here is an example of a graphic to emphasize a particular piece of information:
+![](https://jhudatascience.org/ITCR_Cancer_Research_Leadership/resources/images/02-team_guidelines_files/figure-html/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4_gcd0b5dd2d8_1_34.png)
+
+Here is an example of a graphic to summarize a section:
+![](https://jhudatascience.org/ITCR_Cancer_Research_Leadership/resources/images/02-team_guidelines_files/figure-html/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4_gcd0b5dd2d8_1_6.png)
+
+
 ## Create quizzes with learning objectives in mind
 
 Quizzes are also a great step for assessing if your course is really accomplishing your instruction goals.  As you create your quizzes, take a moment to think about the major take-home messages of your course. Use this as an opportunity to emphasize what you want students to know, especially for concepts that are often misunderstood. Use your quiz creation time to reflect on if your material really captures what you want to teach and emphasize. 
