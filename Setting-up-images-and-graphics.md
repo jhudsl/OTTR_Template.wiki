@@ -87,7 +87,6 @@ Please select the layout that looks like this for any images/content from outsid
 
 ![source_layout](https://docs.google.com/presentation/d/1-7UvgVq5tP1pasTEErUM3bJFH2fU_pilH6i6_81CCXU/export/png?id=1-7UvgVq5tP1pasTEErUM3bJFH2fU_pilH6i6_81CCXU&pageid=gcf0c1d8548_0_146)
 
-Please update the text at the bottom to describe the source.
  
 Please update the text at the bottom to describe the source. If it is not from JHU, remove the JHU information.
 
