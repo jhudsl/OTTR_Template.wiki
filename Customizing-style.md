@@ -1,4 +1,5 @@
-### Changing Title
+### Changing title
+
 The title is specified on the About.Rmd page in the yml header. Modify the yaml header to change the title for your course.
 
 ```
@@ -6,6 +7,26 @@ The title is specified on the About.Rmd page in the yml header. Modify the yaml 
 title: "Title of Course"
 ---
 ```
+### Adding favicon
+
+Favicons are small icons that appear on your browser tab. To change the favicon, first take the image you would like to use to this [website](https://favicon.io/favicon-converter/) to convert it into a favicon. Then save this file in the `assets/` directory. On the `index.Rmd` file, make sure that the correct favicon is referenced to in the yaml header, so that the correct favicon will be used.
+
+Here you can see that by default the Data Science Lab (dasl) favicon will be used. 
+
+```
+---
+title: "Course Name "
+date: "`r format(Sys.time(), '%B, %Y')`"
+site: bookdown::bookdown_site
+documentclass: book
+bibliography: [book.bib, packages.bib]
+biblio-style: apalike
+link-citations: yes
+description: "Description about Course/Book."
+favicon: assets/dasl_favicon.ico
+---
+```
+If you are making an [ITN](https://www.itcrtraining.org/) course, then the favicon is already set up n the index-itcr.Rmd file. Just delete the existing `index.Rmd` file and rename the `index-itcr.Rmd` file to be `index.Rmd`.
 
 ### Adding logos
 
