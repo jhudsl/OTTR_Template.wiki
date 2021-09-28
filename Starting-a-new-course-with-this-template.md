@@ -78,7 +78,7 @@ Now you just need to push your changes like so:
 
 `git push`
 
-This will likely tell you a message. Copy and paste what git tells you to do. Make sure you erase anything that get's added when you attempt to copy and paste and hit enter!
+This will likely tell you a message. Copy and paste what git tells you to do. Make sure you erase anything that gets added when you attempt to copy and paste and hit enter!
 
 
 Now, you can go through each file (the issues have checklists to guide you) and make sure the existing Rmd template files are changed to fit your course, and delete the `code_output` folder if you do not expect to have any code output (or if you wish to call the folder something else).
