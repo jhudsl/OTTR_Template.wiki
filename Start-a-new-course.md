@@ -7,9 +7,7 @@
 
 ![Creating new course repository](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/creating_new_course_repo.png)
 
-Now if you go to `Issues` you will see issues filed that you can follow to set up the new course! Note that this may require you to wait a minute and refresh the page.
 
-![Issues to Guide you through creating the course](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/guides_issues.png)
 
 
 3. Clone the repository
