@@ -69,6 +69,8 @@ Then in the terminal you can use Git for version control. Again, if you are new 
 
 However, as a brief introduction:
 
+After making changes to the `about.Rmd` file. For example, say you add a new line.
+
 You can type: `git add` and the file name to stage it for committing to GitHub. For example `git add about.Rmd`.
 
 Then type a message about what changes you are committing to the copy on GitHub:
