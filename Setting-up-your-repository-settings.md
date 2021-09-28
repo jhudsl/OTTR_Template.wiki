@@ -22,7 +22,7 @@ Go to `Settings` > `Pages`.
 
 ## Set up branches
 
-Go to `Settings` > `Branches` and click `Add rule`.
+Go to `Settings` > `Branches` and click `Add rule`. This is only possible if you have GitHub Pro, Team, or Enterprise access. We recommend seeing if your organization can give you access if you do not already have access.
 
 ![Add branch rule](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/branches.png)
 
