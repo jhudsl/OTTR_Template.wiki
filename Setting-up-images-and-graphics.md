@@ -49,8 +49,9 @@ Please select the layout that looks like this for any images/content from outsid
 
 Please update the text at the bottom to describe the source. If it is not from JHU, remove the JHU information.
 
-Once complete, you can incorporate slides into your course using the instructions below.
+Also please type text describing the image in the notes section of the slide, this can be used to give visually impaired learners audio explanations of the images.
 
+Once complete, you can incorporate slides into your course using the instructions in the [Adding images and graphics in text](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-images-and-graphics#adding-images-and-graphics-in-text) below.
 
 
 
@@ -88,16 +89,12 @@ Please select the layout that looks like this for any images/content from outsid
 
 Please update the text at the bottom to describe the source.
  
-Once complete, you can incorporate slides in your course using the following code chunk:
+Please update the text at the bottom to describe the source. If it is not from JHU, remove the JHU information.
 
+Also please type text describing the image in the notes section of the slide, this can be used to give visually impaired learners audio explanations of the images.
 
-```{r, fig.alt="Figure showing differences in health insurance coverage of different racial and ethnic groups, with lower rates of uninsured individuals for white people and people of Asian ancestry", out.width = "100%", echo = FALSE}
-leanbuild::include_slide("https://docs.google.com/presentation/d/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4/edit#slide=id.ge9427bed03_0_32")
-```
+Once complete, you can incorporate slides into your course using the instructions in the [Adding images and graphics in text](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-images-and-graphics#adding-images-and-graphics-in-text) below.
 
-Here we have just copied and pasted the url for the slide which you can obtain by viewing the slide with the image you want to add and copying the address from the browser search bar. 
-
-Also add notes to each slide describing the text or images of the slide to allow for the content to be accessible to vision impaired individuals, as this can be converted to audio when creating videos.
 
 ## Accessibility
 
@@ -155,11 +152,6 @@ To get the appropriate youtube url do the following:
 
 Again, it is important to use the `echo=FALSE` option so that only the video is shown and not the code to generate it.
 
-You could alternatively use html code by copying the entire embed code provded by youtube, but you might want to modify it a bit to center the video, like so:
-
-`````
-<p align="center"><iframe width="560" height="315" alt = "video of Russell McClain on biases and stereotypes" src="https://www.youtube.com/embed/yiZQaE0q9BY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-`````
 See [Chapter 2](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/02-chapter_of_course.Rmd) of the template course for examples.
 
 ## Adding embedded files to text
