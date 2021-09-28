@@ -179,12 +179,6 @@ knitr::include_url("https://carriewright11.github.io/stringr_RLadies/index.html"
 ```
 `````
 
-You can also use html code for this like so:
-
-`````
-<p align="center"><iframe src="https://widgets.figshare.com/articles/5427418/embed?show_title=1" width="568" height="351" allowfullscreen frameborder="0" alt = "expectation document"></iframe></p>
-`````
-
 See [Chapter 2](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/02-chapter_of_course.Rmd) of the template course for examples.
 
 ## Learning Objectives Formatting
