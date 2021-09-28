@@ -11,6 +11,7 @@
 - [About citations](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Citations)
 - [About Docker](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Using-Docker)
 - [Spell check](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Spell-check)
+- [Leanpub conversion tips](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Leanpub-conversion-tips)
 
 ## Platform specific set up
 - [Publishing with Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown)
