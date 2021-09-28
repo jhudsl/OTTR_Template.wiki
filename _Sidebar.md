@@ -3,6 +3,7 @@
 ## Getting started
 - [Getting started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started)
 - [Content creation tips](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Content-creation-tips)
+- [Start a new course!](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-a-new-course)
 - [Set up your repository](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Starting-a-new-course-with-this-template)
 - [Set up GitHub secrets (*outside JHU users only*)](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets)
 - [Start adding content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-adding-content-to-your-course)
