@@ -34,10 +34,10 @@ This provides learners with the background knowledge to actually create their ow
 Graphics can be really helpful to emphasize specific information or to summarize the take-home messages of a particular section. We suggest that if possible make such summarizing graphics for each section of your course.
 
 Here is an example of a graphic to emphasize a particular piece of information:
-![Emphasizing graphic](https://jhudatascience.org/ITCR_Cancer_Research_Leadership/resources/images/02-team_guidelines_files/figure-html/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4_gcd0b5dd2d8_1_34.png)
+![Emphasizing graphic](https://jhudatascience.org/Informatics_Research_Leadership/resources/images/02-team_guidelines_files/figure-html/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4_gcd0b5dd2d8_1_34.png)
 
 Here is an example of a graphic to summarize a section:
-![Summarizing graphic](https://jhudatascience.org/ITCR_Cancer_Research_Leadership/resources/images/02-team_guidelines_files/figure-html/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4_gcd0b5dd2d8_1_6.png)
+![Summarizing graphic](https://jhudatascience.org/Informatics_Research_Leadership/resources/images/02-team_guidelines_files/figure-html/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4_gcd0b5dd2d8_1_6.png)
 
 
 ## Create quizzes with learning objectives in mind
