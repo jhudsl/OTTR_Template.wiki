@@ -1,3 +1,12 @@
+### Changing Title
+The title is specified on the About.Rmd page in the yml header. Modify the yaml header to change the title for your course.
+
+```
+---
+title: "Title of Course"
+---
+```
+
 ### Adding logos
 
 Logos for the table of contents are added with the  `_output.yml` file. This adds this an image above the table of contents when the content is rendered with `bookdown`.
