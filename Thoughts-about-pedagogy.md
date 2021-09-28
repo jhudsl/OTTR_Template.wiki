@@ -34,15 +34,21 @@ This provides learners with the background knowledge to actually create their ow
 Graphics can be really helpful to emphasize specific information or to summarize the take-home messages of a particular section. We suggest that if possible make such summarizing graphics for each section of your course.
 
 Here is an example of a graphic to emphasize a particular piece of information:
-![](https://jhudatascience.org/ITCR_Cancer_Research_Leadership/resources/images/02-team_guidelines_files/figure-html/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4_gcd0b5dd2d8_1_34.png)
+![Emphasizing graphic](https://jhudatascience.org/ITCR_Cancer_Research_Leadership/resources/images/02-team_guidelines_files/figure-html/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4_gcd0b5dd2d8_1_34.png)
 
 Here is an example of a graphic to summarize a section:
-![](https://jhudatascience.org/ITCR_Cancer_Research_Leadership/resources/images/02-team_guidelines_files/figure-html/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4_gcd0b5dd2d8_1_6.png)
+![Summarizing graphic](https://jhudatascience.org/ITCR_Cancer_Research_Leadership/resources/images/02-team_guidelines_files/figure-html/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4_gcd0b5dd2d8_1_6.png)
 
 
 ## Create quizzes with learning objectives in mind
 
 Quizzes are also a great step for assessing if your course is really accomplishing your instruction goals.  As you create your quizzes, take a moment to think about the major take-home messages of your course. Use this as an opportunity to emphasize what you want students to know, especially for concepts that are often misunderstood. Use your quiz creation time to reflect on if your material really captures what you want to teach and emphasize. 
+
+Here is a great example of a quiz question that requires some higher level learning:
+
+![Quiz question example](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/question_example.png)
+
+Students are taught general information about good documentation. This now requires the students to apply this knowledge in a new context to recognize which option is better.
 
 ## Get feedback
 
