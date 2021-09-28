@@ -112,6 +112,8 @@ To host your course on Leanpub follow these steps:
  - Click "Preview New Version"
  - Click `Create Preview` button
 
+If you have errors in your course (typically from a quiz formatting issue) the render will fail and you will need to fix your quizzes. Also note, that occasionally the preview might fail and you should just try again, as it will work the second time. This might be due to a lag in GitHub and Leanpub communicating. 
+
  4) Once you are ready and you like your course, you can click the "Publish New Version" instead of "Preview New Version".
 
 ## Converting quizzes from Leanpub to Coursera format
