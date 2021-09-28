@@ -113,13 +113,13 @@ Click on the green button that says `Compare & pull request`.
 
 Then fill out the prompt with the information about your pull request. Don't worry if some of the later sections are unclear, we will get to more of that in a bit.
 
-![Submitting pull request](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pull_request2.png)
+![Submitting pull request](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pull_request_2.png)
 
 When you are done click the `Create pull request` button!
 
 The first time you shouldn't have any conflicts with the main branch, thus you should see something like this:
 
-![Pull request output](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pull_request3.png)
+![Pull request output](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pull_request_3.png)
 
 If everything looks good, you can press the `Merge pull request` button.
 </details>
