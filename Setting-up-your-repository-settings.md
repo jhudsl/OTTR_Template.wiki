@@ -46,9 +46,11 @@ After you submit a pull request if you haven't already done so, you will see sev
 ![Automatic updates](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/automatic_checks.png)
 
 
-The `url_check` will check that the urls actually take learners somewhere. 
-The `style-n-check` will check that the code is styled using the `stylr` package and that the spelling is correct using the spelling package respectively.
-The `Render preview` will create previews of the rendered versions of the course.
+These checks will do important things like:
+*  check that the all the urls actually take learners somewhere
+*  check that the code is styled using the `stylr` package
+*  check that the spelling is correct using the spelling package
+*  create previews of the rendered versions of the course
 
 
 See the [Github Actions page](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for more details on these.
