@@ -10,7 +10,7 @@ Now if you go to `Issues` you will see issues filed that you can follow to set u
 
 ![Issues to Guide you through creating the course](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/guides_issues.png)
 
-We then recommend that set up a project with RStudio and connect this with your repository on GitHub.
+We then recommend that you set up a project with RStudio and connect this with your repository on GitHub.
 
 <details> <summary> Click here to see more about creating new projects in RStudio and setting them up with Git version control. </summary>
 
