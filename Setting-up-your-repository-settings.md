@@ -1,0 +1,53 @@
+## Recommended repository settings:
+
+With your course repository set up, there are some settings recommended for development.
+
+Using the issue guide checklist called `New Course - Set Repository Settings`, you can walk through the steps for setting up your repository as we would recommend.
+
+![Next issues checklist for repository settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/guides_issues_2.png)
+
+## Set up GitHub pages
+
+Go to `Settings` > `Pages`.
+
+![Find pages settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/pages_settings.png)
+
+![Change pages settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/change_pages_settings.png)
+
+- Under `Source`, pick the drop down menu and pick `main` and `/docs`.  
+- Then click `Save`.  
+- Lastly, check the box that says `Enforce HTTPS` at the bottom of this page.   
+
+![Enforce HTTPS](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/change_https.png)
+
+## Set up branches
+
+Go to `Settings` > `Branches` and click `Add rule`.
+
+![Add branch rule](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/branches.png)
+
+For `Branch name pattern`, put `main`.
+
+![Put main for branch name pattern](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/main.png)
+
+_Protect the main branch_:  
+Then check the box that says `Require pull request reviews before merging`.
+
+_Make sure branches are updated_:  
+- Check the box that says `Require status checks to pass before merging`.
+- Underneath this also check the box that says `Require branches to be up to date before merging`.
+
+![Branch settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/branch_settings.png)
+
+Submit a pull request if you haven't already done so, to enable you to do the next step of establishing the branch settings.
+
+_Use automatic spell and URL checks_:  
+After the first pull request, a couple of checks will automatically happen and then appear here in settings.
+Then, you can require these checks to pass before merging pull requests by returning here and selecting them - they are `url_check` and `style-n-check` they will check that the urls work and that the code is styled using the `stylr` package and that the spelling is correct using the spelling package respectively.
+See the [Github Actions page](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for more details on these.
+
+After setting up these new branch items, click `Create` and `Save changes`.
+
+If you are a part of JHU DaSL then you can skip the next section and start thinking about what content you will add.
+
+Otherwise, you will need to do the [next section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets) to set up Git Secrets. 
