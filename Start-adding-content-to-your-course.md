@@ -25,6 +25,16 @@ _Note_: The commands in these steps all for running in Terminal/Command Prompt.
 10. When you are ready to push changes to be online, run [`git push`](https://git-scm.com/docs/git-push). 
 11. Repeat 6-10 as needed until you are happy with your changes and think they are ready for review. Keep in mind incremental changes can sometimes be a better strategy. 
 
+## Changing title
+
+The title is specified on the About.Rmd page in the yml header. Modify the yaml header to change the title for your course.
+
+```
+---
+title: "Title of Course"
+---
+```
+
 ## Filing a PR
 12. Now go to your GitHub repository’s website and click on [Pull Requests](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
 13. If you pushed your changes recently you will see a prompt to create a pull request as a yellow banner. Click on `Create Pull Request`. 
