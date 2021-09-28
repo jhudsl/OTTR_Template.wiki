@@ -29,11 +29,11 @@ If you are new to git... recall that now you need to push your changes like so:
 
 `git push`
 
-This will likely tell you a message if you are doing this in a branch other than main (which we highly suggest you do so that you can make a pull request also called PR). Copy and paste what git tells you to do. Make sure you erase anything that gets added when you attempt to copy and paste and hit enter!
+This will likely tell you a message if you are doing this in a branch other than main (which we highly suggest you do so that you can make a pull request also called PR). Type what Git tells you to do and hit enter!
 
 Delete the `code_output` folder if you do not expect to have any code output (or rename it if you wish to call the folder something else).
 
-Now, you can go through each of the other files listed in the checklist and make sure that the existing Rmd template files are changed to fit your course. Dont worry about adding the bulk of your content yet, you can do that later after you learn more about setting up your course, but this checklist will help you get started.
+Now, you can go through each of the other files listed in the checklist and make sure that the existing Rmd template files are changed to fit your course. Don't worry about adding the bulk of your content yet, you can do that later after you learn more about setting up your course, but this checklist will help you get started.
 
 There are `{}` in these files to get you started filling out information and should be deleted after you've filled them out. 
 
