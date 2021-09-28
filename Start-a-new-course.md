@@ -81,7 +81,7 @@ For example:
 
 Then type `git push`.
 
-You will get a message about your branch the first time - you can do what git suggests. Then on GitHub you should see that new Pull Request is possible.
+You will get a message about your branch the first time - you can type what git suggests and press enter. Then on GitHub you should see that new Pull Request is possible.
 
 Click on the green button that says `Compare & pull request`.
 
