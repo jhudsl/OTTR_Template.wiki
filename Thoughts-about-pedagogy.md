@@ -37,4 +37,7 @@ Quizzes are also a great step for assessing if your course is really accomplishi
 
 If possible find people in your target audience demographic to give you feedback. Especially ask them to try the quizzes to see if your content clearly describes what they need to know to be able to successfully pass the quizzes. This is also a great time to catch any typos! Also consider getting feedback from experts about topics that you are less familiar with.  We hope that using our template will make it easier to incorporate feedback from others over time to allow courses to be living documents that are simple to adapt. Make sure that you give credit to people that give you feedback! Check out our [credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits) for more information on how to do this.
 
-
+## Example courses
+Beyond our template, check out these courses we have made using this template for additional examples of how we approached content creation:
+1) [Documentation and Usability](https://jhudatascience.org/ITCR_Documentation_and_Usability/)
+2) [Leadership for Cancer Informatics Research](https://jhudatascience.org/ITCR_Cancer_Research_Leadership/)
