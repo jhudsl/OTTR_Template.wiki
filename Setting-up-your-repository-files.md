@@ -37,7 +37,7 @@ Now, you can go through each of the other files listed in the checklist and make
 
 There are `{}` in these files to get you started filling out information and should be deleted after you've filled them out. 
 
-** Remember make your changes in a new branch to enable you to make pull requests with Git.** This will later be very important for the automated tasks that are part of the template. If you are unfamiliar with how to do a pull request, please see the previous section about how to set up a RStudio project with Git/GitHub.
+**Remember make your changes in a new branch to enable you to make pull requests with Git.** This will later be very important for the automated tasks that are part of the template. If you are unfamiliar with how to do a pull request, please see the previous section about how to set up a RStudio project with Git/GitHub.
 
 
 It is likely that you might see something like this with your pull requests which will happen if you have too many new words not in the dictionary:
