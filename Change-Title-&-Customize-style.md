@@ -1,12 +1,4 @@
-### Changing title
 
-The title is specified on the About.Rmd page in the yml header. Modify the yaml header to change the title for your course.
-
-```
----
-title: "Title of Course"
----
-```
 ### Changing the favicon
 
 Favicons are small icons that appear on your browser tab. To change the favicon, first take the image you would like to use to this [website](https://favicon.io/favicon-converter/) to convert it into a favicon. Then save this file in the `assets/` directory. On the `index.Rmd` file, make sure that the correct favicon is referenced to in the yaml header, so that the correct favicon will be used.
