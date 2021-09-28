@@ -1,12 +1,12 @@
-The Github actions that this repository uses needs three Github secrets set up if you are not a part of the `jhudsl` organization.
+The GitHub actions that this repository uses needs three GitHub secrets set up if you are not a part of the `jhudsl` organization.
 
-It's important that these are set up and named exactly what they are below in order for Github actions to work correctly.
+It's important that these are set up and named exactly what they are below in order for GitHub actions to work correctly.
 
-See [Github Actions section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for how you can customize Github actions depending on the needs of the course you are working on. 
+See [GitHub Actions section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for how you can customize Github actions depending on the needs of the course you are working on. 
 
-![Github secrets](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/git-secrets.png)
+![GitHub secrets](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/git-secrets.png)
 
-To set up these repository secrets, on your repository's main Github page, go to `Settings` and scroll down to see `Secrets` on the left side menu bar.
+To set up these repository secrets, on your repository's main GitHub page, go to `Settings` and scroll down to see `Secrets` on the left side menu bar.
 
 For each new secret, click the `New repository secret` button and set each as follows, clicking `Add secret` as you fill each in appropriately:  
 
@@ -17,7 +17,7 @@ Then copy the PAT and save as the value.
 
 ## Dockerhub related secrets
 
-Note these are not required if [Docker update Github actions are not turned on](#about-customizing-render-bookdownyml-also-called-build-all).
+Note these are not required if [Docker update GitHub actions are not turned on](#about-customizing-render-bookdownyml-also-called-build-all).
 *If you are a part of `jhudsl` organization you do not need to set these.
 
 _Name: `DOCKERHUB_USERNAME`_:  
