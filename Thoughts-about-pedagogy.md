@@ -19,4 +19,5 @@ This [website](https://eclearn.emmanuel.edu/courses/1285497/pages/how-to-write-m
 They point out that there are many levels of learning - with the highest form being the ability to create something new based on what you learn:
 
 ![Levels of learning](https://eclearn.emmanuel.edu/courses/1285497/files/50034476/preview?verifier=ykSVHIMTgjyuzxSWAJxC5YQcRACtiX15ofW5DoZf)
-[source](https://eclearn.emmanuel.edu/courses/1285497/files/50034476/preview?verifier=ykSVHIMTgjyuzxSWAJxC5YQcRACtiX15ofW5DoZf)
+
+[[source](https://eclearn.emmanuel.edu/courses/1285497/files/50034476/preview?verifier=ykSVHIMTgjyuzxSWAJxC5YQcRACtiX15ofW5DoZf)]
