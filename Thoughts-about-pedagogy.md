@@ -35,5 +35,6 @@ Quizzes are also a great step for assessing if your course is really accomplishi
 
 ## Get feedback
 
-If possible find people in your target audience demographic to give you feedback. Also consider getting feedback from experts about topics that you are less familiar with.  We hope that using our template will make it easier to incorporate feedback from others over time to allow courses to be living documents that adapt with time.
+If possible find people in your target audience demographic to give you feedback. Especially ask them to try the quizzes to see if your content clearly describes what they need to know to be able to successfully pass the quizzes. This is also a great time to catch any typos! Also consider getting feedback from experts about topics that you are less familiar with.  We hope that using our template will make it easier to incorporate feedback from others over time to allow courses to be living documents that adapt with time. Make sure that you give credit to people that give you feedback!
+
 
