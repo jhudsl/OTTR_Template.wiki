@@ -49,18 +49,10 @@ Please select the layout that looks like this for any images/content from outsid
 
 Please update the text at the bottom to describe the source. If it is not from JHU, remove the JHU information.
 
-Once complete, you can incorporate slides in your course using the following code chunk:
+Once complete, you can incorporate slides into your course using the instructions below.
 
 
-```{r, fig.alt="Figure showing differences in health insurance coverage of different racial and ethnic groups, with lower rates of uninsured individuals for white people and people of Asian ancestry", out.width = "100%", echo = FALSE}
-leanbuild::include_slide("https://docs.google.com/presentation/d/1OU5qeRgN_fojGbcyu2qEdwlcKpDO6BveWtYW_u1Hqd4/edit#slide=id.ge9427bed03_0_32")
-```
 
-Here we have just copied and pasted the url for the slide which you can obtain by viewing the slide with the image you want to add and copying the address from the browser search bar. 
-
-Also add notes (the same as the `fig.alt` text) to each slide describing the text or images of the slide to allow for the content to be accessible to vision impaired individuals, as this can be converted to audio when creating videos.
-
-The `echo=FALSE` ensures that the r code is hidden from your course, while the `out.width = "100%"` is used to size the image. We generally recommend going with larger images. 
 
 ## Themes for ITCR project:
 
@@ -126,6 +118,13 @@ To add images in the text in your Rmd, use the following function within an [R c
 ```{r, fig.alt="Alternative text", echo = FALSE, outwidth = "100%"}
 leanbuild::include_slide(<google_slide_url>)
 `````
+
+You can obtain the <google_slide_url> by viewing the slide with the image you want to add and copying the address from the browser search bar. 
+
+Also add notes (the same as the `fig.alt` text) to each slide in the google slide presentation describing the text or images of the slide to allow for the content to be accessible to vision impaired individuals, as this can be converted to audio.
+
+The `echo=FALSE` ensures that the r code is hidden from your course, while the `out.width = "100%"` is used to size the image. We generally recommend going with larger images. 
+
 _You must define `fig.alt` in the code chunk options/parameters to pass to `knitr`._
 You can adjust the size(fig.hight, fig.width, out.width, out.height), alignment (fig.align), or caption (fig.cap) of the image you can use these arguments in the code chunk tag:  
 
@@ -134,7 +133,6 @@ You can adjust the size(fig.hight, fig.width, out.width, out.height), alignment 
 
 `````
 
-It's also okay to use `<img src` for your images if you like you but you still need to make sure that you have alternative text designated using something like: `<img src="blah.png" alt="SOMETHING">`.
 
 Google Slides must be **public**. Share settings must be set to "Anyone on the internet with this link can view". Note that "Private" is the default setting when you make a new presentation.
 
