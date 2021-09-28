@@ -73,6 +73,13 @@ _If you are creating any other courses:_
 - Use Git to delete the `_output-itcr.yml` and `index-itcr.Rmd` files like so:
     `git rm _output-itcr.yml` and `git rm index-itcr.Rmd`
 
+Now you just need to push your changes like so:
+`git commit -m "first changes"
+`git push`
+
+This will likely tell you a message. Copy and paste what git tells you to do. Make sure you erase anything that get's added when you attempt to copy and paste and hit enter!
+
+
 Now, you can go through each file (the issues have checklists to guide you) and make sure the existing Rmd template files are changed to fit your course, and delete the `code_output` folder if you do not expect to have any code output (or if you wish to call the folder something else).
 There are `{}` in these files to get you started filling out information and should be deleted after you've filled them out. **Make your changes in a new branch to enable you to make a pull request with Git.** If you are unfamiliar with how to do this, please see the above section about how to set up a RStudio project with Git/GitHub.
 
