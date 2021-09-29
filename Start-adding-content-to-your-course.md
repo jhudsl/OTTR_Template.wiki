@@ -1,5 +1,8 @@
 Here's a standard workflow for adding new content to your course. If you are new to git, it is recommended you go through [Happy Git and GitHub for the useR](https://happygitwithr.com/). This is not meant to be a complete guide to git but just a summary of the steps you would need to take to add changes to a course. 
 
+
+<img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=gf4fcf6569c_2_60" width="500"/>
+
 Also if you do not do so already, it's recommended you use a git client to help you manage your branches more easily. 
 [GitKraken](https://www.gitkraken.com/) is one such git client that is handy for this. 
 You may also find this [git cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet) helpful. 
