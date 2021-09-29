@@ -16,6 +16,7 @@
 - [Leanpub conversion tips](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Leanpub-conversion-tips)
 
 ## Platform specific set up
+- [Choosing a platform(s)](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Choosing-publishing-platform(s))
 - [Publishing with Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown)
 - [Publishing on Leanpub](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-on-Leanpub)
 - [Publishing on Coursera](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-on-Coursera)
