@@ -6,7 +6,7 @@ _This template helps you_:
   - [Leanpub](https://leanpub.com/bookstore?type=course)
   - [Bookdown](https://bookdown.org/)
   - [Coursera](https://www.coursera.org/)
-- Have [Github action robots](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots) do your repetitive tasks
-- Have [automagic conversion](https://github.com/jhudsl/leanbuild) to the different platforms' formats
+- Have [Github action robots](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-set-up-and-customize-GitHub-actions-robots) do your repetitive tasks like spell check and re-rendering. 
+- Use [automagic conversion](https://github.com/jhudsl/leanbuild) to ease the lift of prepping the material for different platforms' formats.
 
 Go to [Getting Started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started) to get started! 😀 
