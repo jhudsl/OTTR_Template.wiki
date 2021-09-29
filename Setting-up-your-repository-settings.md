@@ -31,7 +31,7 @@ For `Branch name pattern`, put `main`.
 ![Put main for branch name pattern](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/main.png)
 
 _Protect the main branch_:  
-Then check the box that says `Require pull request reviews before merging`.
+Then check the box that says `Require pull requests before merging`.
 
 _Make sure branches are updated_:  
 - Check the box that says `Require status checks to pass before merging`.
