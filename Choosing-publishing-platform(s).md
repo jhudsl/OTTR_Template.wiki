@@ -1,6 +1,6 @@
 This template helps you prepare material to publish, but there are certain steps that cannot be automated. In those instances we've provided step-by-step guides to get you started on getting your material published on the platforms. 
 
-Depending on your needs you may want to publish just one or all three of the platforms supported:
+Depending on your goals and intended audience you may want to publish just one or all three of the platforms supported:
 
 <img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=gf4fcf6569c_2_0" width="500"/>
 
