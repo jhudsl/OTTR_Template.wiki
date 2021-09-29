@@ -29,4 +29,4 @@
 - [Credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits)
 
 ## Release Notes
-- [Template release notes](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Release-Notes)
+- [Template release notes](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/releases)
