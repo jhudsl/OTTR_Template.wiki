@@ -60,4 +60,13 @@ If you are a part of JHU DaSL then you can skip the next section and the issue a
 
 Otherwise, you will need to do the [next section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets) to set up Git Secrets.
 
+There is one more issue that you can do to get updates for template files. 
+![one more issue](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/guides_issues_4.png)
+
+We recommend that you do this but it is optional.
+
+![one more issue](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/issue_enroll.png)
+
+ See [this section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Receiving-template-updates) to learn more about this or continue following along with the guide which will tell you how to set this up in a bit. 
+
 Note that you can comment and close the issues you finish if you click on the issue and scroll down to the comment field to add comments and click the `close issue` button if you are finished.
