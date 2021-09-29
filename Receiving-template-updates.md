@@ -9,12 +9,15 @@ When updates are made to files that aren't specific to the course content but in
 
 - Use [this link to edit the file](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/edit/main/.github/sync.yml). 
 - Add your repository's name where it says `#NEW REPO HERE#`, being careful to indent the same amount as the other repositories listed. 
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/edit-sync.yml.png)
 - Choose `Create a new branch for this commit and start a pull request.` Name the branch what you like. 
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/add-repo-sync.png)
 - Name the commit `Add new repository to sync`
 - Click `Propose changes`. 
 - Write a short pull request description describing that you are adding a new repository to the sync.yml file. 
 - Click `Create Pull Request`
 - Request @cansavvy as a reviewer. 
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/request-reviewer.png)
 
 If the your new course doesn't need some of the functionality of these files or you find the automatic you can feel free to use [this guide](https://github.com/marketplace/actions/repo-file-sync-action#sync-the-same-files-to-multiple-repositories) to tailor which files you want updates for. 
 _If you have any questions about the implications of any of these updates or files, please tag @cansavvy._ 
