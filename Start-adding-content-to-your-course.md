@@ -23,7 +23,7 @@ _Note_: The commands in these steps all for running in Terminal/Command Prompt.
 8. As you’ve made enough edits and want to save them run [`git add filepath`](https://git-scm.com/docs/git-add).
 9. Now [`git commit -m “Add a pertinent message here”`](https://git-scm.com/docs/git-commit) to add your edits to your branch. 
 10. When you are ready to push changes to be online, run [`git push`](https://git-scm.com/docs/git-push). 
-11. Repeat 6-10 as needed until you are happy with your changes and think they are ready for review. Keep in mind incremental changes can sometimes be a better strategy. 
+11. Repeat 6-10 as needed until you are happy with your changes and think they are ready for review. Keep in mind incremental changes can sometimes be a better strategy, as it is easier to fix things if you realize that something isn't rendering as expected. It also helps to avoid losing work in case something happens to your computer or work before you are able to push your changes.
 
 ## Changing title
 
