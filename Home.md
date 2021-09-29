@@ -12,4 +12,4 @@ _This template and guide helps you_:
 
 Go to [Getting Started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started) to get started! 😀 
 
-![](https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=ged733071f0_0_58)
+<img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=ged733071f0_0_58" width="500"/>
