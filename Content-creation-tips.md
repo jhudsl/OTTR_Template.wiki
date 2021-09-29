@@ -29,6 +29,10 @@ https://jhudatascience.org/ITCR_Documentation_and_Usability/creating-a-smooth-ge
 
 This provides learners with the background knowledge to actually create their own "getting started" documentation material.
 
+## Consider course and chapter length
+
+Often learners prefer smaller chunks of information at a time. Splitting longer chapters into shorter chapters or longer courses into smaller courses can help your learners find the information that they specifically need and keep them from feeling overwhelmed. 
+
 ## Graphics to emphasize and summarise
 
 Graphics can be really helpful to emphasize specific information or to summarise the take-home messages of a particular section. We suggest that if possible make such summarising graphics for each section of your course.
@@ -51,6 +55,10 @@ Here is a great example of a quiz question that requires some higher level learn
 Students are taught general information about good documentation. This now requires the students to apply this knowledge in a new context to recognize which option is better.
 
 Note that this question uses images. This is a feature that is coming soon for the template.
+
+## Make courses engaging
+Consider adding cartoons or other images/graphics that can make your course more relatable and entertaining. This can be really important for keeping learners interested and motivated. Using concrete examples that are relatable can also be very helpful.
+
 
 ## Get feedback
 
