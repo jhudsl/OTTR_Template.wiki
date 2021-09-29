@@ -10,4 +10,4 @@
 
 - For information on RMarkdown files (a variation of a markdown file that we use here): [RStudio has their lessons here](https://rmarkdown.rstudio.com/lesson-1.html). 
 
-Now, if you are ready, go to the ["Starting a new course"](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Starting-a-new-course-with-this-template) and start setting up your course repository. After creating your new template, issues will be filed automatically. Follow these issues and the links in them to this Wiki page to get going. 
+Now, if you are ready, go to the ["Start a new course"](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-a-new-course-with-this-template) and start setting up your course repository. After creating your new template, issues will be filed automatically. Follow these issues and the links in them to this Wiki page to get going. 
