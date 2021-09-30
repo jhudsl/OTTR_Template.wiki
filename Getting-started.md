@@ -3,14 +3,22 @@
 
 - If you encounter any problems or have ideas for improvements to this template repository or this getting started guide, please [file an issue here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/issues/new/choose)! Your feedback is very much appreciated. 
 
-## Recommended background information
+### Recommended background information
 - If you are not familiar with Git and Github, we recommend looking through [Happy Git and GitHub for the UseR by Jenny Bryan](https://happygitwithr.com/).  
 
 - If you aren't familiar with markdown files [this is a nice introduction](https://www.markdownguide.org/getting-started/).  
 
 - For information on RMarkdown files (a variation of a markdown file that we use here): [RStudio has their lessons here](https://rmarkdown.rstudio.com/lesson-1.html). 
 
-Now, if you are ready, go to the ["Start a new course"](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-a-new-course) and start setting up your course repository. After creating your new template, issues will be filed automatically. Follow these issues and the links in them to get going. 
+## Ways to contribute
+
+- If you are looking to write your own course go to: ["Start a new course"](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-a-new-course) and start setting up your course repository. After creating your new template, issues will be filed automatically. Follow these issues and the links in them to get going. 
+
+- If you want to contribute in ways that are not your writing your own course, you can help us by:
+  - [Reviewing existing content]()
+  - [Proposing new content]()
+  - [Writing new content]()
+  - [Fixing errors and bugs]()
 
 ## Basic overview of what the publishing process looks like:
 <img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=gf4fcf6569c_2_60" width="500"/>
