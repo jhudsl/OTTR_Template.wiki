@@ -32,6 +32,8 @@
 ## Release Notes
 - [Template release notes](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/releases)
 
+***
+
 ## How to contribute to [ITN](https://www.itcrtraining.org/) courses
 - [Reviewing existing content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Reviewing-existing-content)
 - [Proposing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Proposing-new-content)
