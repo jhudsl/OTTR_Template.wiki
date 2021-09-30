@@ -164,7 +164,7 @@ You can click on `Go to Course`. And on your main course page click `Edit Course
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/edit-course-nav.png)
 
-This will bring you to your version page (at this point you should only have a Version 1, so go to that one).
+This will bring you to your version page.
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/versions.png)
 
@@ -202,3 +202,18 @@ If you have feedback about our course we'd greatly appreciate you filling out th
 ```
 Add a link to your feedback form by clicking the link icon. 
 Click `Preview` and then `Publish` to save your edits.
+
+## Grading formula
+
+For final grades in the course, you will need to set the Grading Formula. 
+To get to this page, you can click on `Go to Course`. And on your main course page click `Edit Course` in the right corner.
+
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/edit-course-nav.png)
+
+This will bring you to your version page.
+
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/versions.png)
+
+Now you can set the percentage that each module's assignments are worth in the course. 
+
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/grading-formula.png)
