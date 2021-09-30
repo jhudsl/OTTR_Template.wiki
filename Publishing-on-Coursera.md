@@ -93,7 +93,7 @@ Then click on `Save Configuration`:
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/add-chapter-7.png)
 
-IF the url you provided was correct, you should see a preview of your chapter:
+If the url you provided was correct, you should see a preview of your chapter:
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/add-chapter-8.png)
 
