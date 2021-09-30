@@ -27,11 +27,11 @@ description: "Description about Course/Book."
 favicon: assets/dasl_favicon.ico
 ---
 ```
-If you are making an [ITN](https://www.itcrtraining.org/) course, then the favicon is already set up n the index-itcr.Rmd file. Just delete the existing `index.Rmd` file and rename the `index-itcr.Rmd` file to be `index.Rmd`.
+If you are making an [ITN](https://www.itcrtraining.org/) course, then the favicon is already set up n the index-itcr.Rmd file. Just delete the existing `index.Rmd` file and rename the `index-itcr.Rmd` file to be `index.Rmd`. This is already part of the set up instructions.
 
 ### Adding logos
 
-Logos for the table of contents are added with the  `_output.yml` file. This adds this an image above the table of contents when the content is rendered with `bookdown`.
+Logos for the table of contents are added with the  `_output.yml` file. This adds an image above the table of contents when the content is rendered with `bookdown`.
 
 If you are creating a general DaSL course:
  - Please replace the URL in the line 13 of code for the `_output.yml` file with the URL for the GitHub repo for your course. This will allow people to more easily find how out how you created your course. Otherwise, they will be directed to this template.
