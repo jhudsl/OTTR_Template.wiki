@@ -1,11 +1,11 @@
 
-Everybody benefits from code review: The reviewer, the reviewee and whoever comes to look at the reviewed code later! 
+Everybody benefits from code and content review: The reviewer, the reviewee and whoever comes to look at the reviewed code and content later! 
 
 To quote [Parker 2017](https://peerj.com/preprints/3210v1/):
  
 > Code review will not guarantee an accurate analysis, but it’s one of the most reliable ways of establishing one that is more accurate than before.
 
-### The mechanics of code review: 
+### The mechanics of review: 
 
 1. A problem is identified 
 2. An [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) is filed that describes that problem 
