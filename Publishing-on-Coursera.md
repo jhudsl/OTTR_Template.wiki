@@ -220,7 +220,7 @@ Now you can set the percentage that each module's assignments are worth in the c
 
 ## Content Schedule
 
-You can find the settings for this under the `Content` tab. Here you can modify how each of your modules should be assigned to each week of your course. We suggest targeting for 3-5 weeks with roughly 2-4 hours of effort per week.
+You can find the settings for this under the `Content` tab. Here you can modify how each of your modules should be assigned to each week of your course.
 
 ## Module Descriptions
 
