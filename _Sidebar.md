@@ -17,10 +17,10 @@
 
 ## How to contribute
 (Coming soon)
-- [Reviewing existing content]()
-- [Proposing new content]()
-- [Writing new content]()
-- [Fix errors and bugs]()
+- [Reviewing existing content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Reviewing-existing-content)
+- [Proposing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Proposing-new-content)
+- [Writing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Writing-new-content)
+- [Fixing errors and bugs](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Fixing-errors-and-bugs)
 
 ## Platform specific set up
 - [Choosing between platforms](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Choosing-publishing-platform(s))
