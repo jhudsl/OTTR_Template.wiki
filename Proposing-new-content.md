@@ -6,3 +6,5 @@ If you would like to propose new content for a particular course we are apprecia
 3. Click on `Issues` and then `New Issue`.
 4. Choose `New content idea`. 
 5. Answer the prompts. 
+
+Thank you for contributing your ideas!
