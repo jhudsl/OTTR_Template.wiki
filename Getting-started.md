@@ -14,10 +14,10 @@
 - If you are looking to write your own course go to: ["Start a new course"](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-a-new-course) and start setting up your course repository. After creating your new template, issues will be filed automatically. Follow these issues and the links in them to get going. 
 
 - If you want to contribute in ways that are not your writing your own course, you can help us by:
-  - [Reviewing existing content]()
-  - [Proposing new content]()
-  - [Writing new content]()
-  - [Fixing errors and bugs]()
+  - [Reviewing existing content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Reviewing-existing-content)
+  - [Proposing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Proposing-new-content)
+  - [Writing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Writing-new-content)
+  - [Fixing errors and bugs](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Fixing-errors-and-bugs)
 
 ## Basic overview of what the publishing process looks like:
 <img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=gf4fcf6569c_2_60" width="500"/>
