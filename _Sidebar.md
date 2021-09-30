@@ -15,6 +15,13 @@
 - [Spell check](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Spell-check)
 - [Leanpub conversion tips](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Leanpub-conversion-tips)
 
+## How to contribute
+(Coming soon)
+- [Reviewing existing content]()
+- [Proposing new content]()
+- [Writing new content]()
+- [Fix errors and bugs]()
+
 ## Platform specific set up
 - [Choosing between platforms](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Choosing-publishing-platform(s))
 - [Publishing with Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown)
