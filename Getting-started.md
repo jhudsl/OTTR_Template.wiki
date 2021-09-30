@@ -9,7 +9,7 @@
 
 - For information on RMarkdown files (a variation of a markdown file that we use here): [RStudio has their lessons here](https://rmarkdown.rstudio.com/lesson-1.html). 
 
-## Ways to contribute
+## How to contribute
 
 - If you are looking to write your own course go to: ["Start a new course"](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-a-new-course) and start setting up your course repository. After creating your new template, issues will be filed automatically. Follow these issues and the links in them to get going. 
 
