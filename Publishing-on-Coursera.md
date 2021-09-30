@@ -217,3 +217,20 @@ This will bring you to your version page.
 Now you can set the percentage that each module's assignments are worth in the course. 
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/grading-formula.png)
+
+## Content Schedule
+
+You can find the settings for this under the `Content` tab. Here you can modify how each of your modules should be assigned to each week of your course. We suggest targeting for 3-5 weeks with roughly 2-4 hours of effort per week.
+
+## Module Descriptions
+
+Module descriptions can be found right before learning objectives when you are editing content. Adding these helps learners know a bit more about what to expect.
+
+## Landing Page
+
+Add an image for your course and consider adding the following to polish your course:
+* Estimated workload
+* Skills 
+* Recommended background
+* Items students will learn
+
