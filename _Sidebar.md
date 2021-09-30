@@ -15,12 +15,6 @@
 - [Spell check](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Spell-check)
 - [Leanpub conversion tips](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Leanpub-conversion-tips)
 
-## How to contribute
-- [Reviewing existing content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Reviewing-existing-content)
-- [Proposing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Proposing-new-content)
-- [Writing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Writing-new-content)
-- [Fixing errors and bugs](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Fixing-errors-and-bugs)
-
 ## Platform specific set up
 - [Choosing between platforms](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Choosing-publishing-platform(s))
 - [Publishing with Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown)
@@ -37,3 +31,9 @@
 
 ## Release Notes
 - [Template release notes](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/releases)
+
+## How to contribute to ITN courses
+- [Reviewing existing content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Reviewing-existing-content)
+- [Proposing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Proposing-new-content)
+- [Writing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Writing-new-content)
+- [Fixing errors and bugs](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Fixing-errors-and-bugs)
