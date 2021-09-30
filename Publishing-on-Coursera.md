@@ -136,9 +136,61 @@ It will let you know if there are any problems uploading the quiz. If the  `cour
 Note that images and links are not currently supported in that conversion script. You also cannot have `:` in your prompts or answers.
 
 But if the quiz uploads without issue, then click `Continue`.
+
+By default quizzes are set to `Practice Quiz` but you will need at least some of your quizzes to be used for Grading. 
+On the left side of quiz editing page, there's a drop down menu to select `Graded Quiz`. 
+Also in this location you can edit the estimated time it should take to complete the quiz (by default it is set to 15 minutes). 
+
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/quiz-settings.png)
+
+You also will want to assign the learning objectives that apply to this quiz. You can do this by clicking on the plus sign underneath the title.  
+
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/learning-obj-assigned.png)
+
+From here it will suggest the module's learning objectives. Click all that apply and then `Save`. 
+
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/assign-learning-obj.png)
+
 You can edit the title of your quiz and then click `Publish` (don't worry it's not actually publishing publicly, its just saving your changes).
 And it will ask you again to really scare you, but yes, click `Publish`.
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/add-chapter-9.png)
 
 Congrats you added a quiz to your course!
+
+## Add programmed messages
+
+You can click on `Go to Course`. And on your main course page click `Edit Course` in the right corner.
+
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/edit-course-nav.png)
+
+This will bring you to your version page (at this point you should only have a Version 1, so go to that one).
+
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/versions.png)
+
+On the left side bar, at the bottom, there is the `Programmed Messages`. 
+
+At the very least you should add a `Welcome to the course` and a `Completion` programmed message.
+Click on each of these to edit them. Click `Preview` and then `Publish` to save your edits. 
+
+Here are some templated messages to get you started: 
+
+Welcome template message
+```
+Welcome to {Course Name} 
+We hope this course will {What will they learn?} 
+To get the most out of the course {What do you advise?} 
+
+If you ever encounter any problems with the course, have questions or ideas, please let us know using this feedback form.
+```
+Add a link to your feedback form by clicking the link icon. 
+
+Completion template message: 
+```
+Congratulations and thank you for completing {name of course}! 
+
+We hope this course has {What do you hope they learned}.
+
+If you have feedback about our course we'd greatly appreciate you filling out this form.
+```
+Add a link to your feedback form by clicking the link icon. 
