@@ -8,7 +8,7 @@
 - [Set up your repository settings](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-your-repository-settings)
 - [Set up GitHub secrets (*outside JHU users only*)](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets)
 - [Adding content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Adding-content-to-a-course)
-- [How to make a pull request](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Create-a-Pull-Request)
+- [How to make a pull request](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/About-pull-request-review)
 - [Setting up images and videos](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-images-and-graphics)
 - [About citations](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Citations)
 - [About Docker](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Using-Docker)
