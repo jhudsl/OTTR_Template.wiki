@@ -25,7 +25,7 @@ They point out that there are many levels of learning - with the highest form be
 Although online content often makes higher levels of learning more difficult, it is not necessarily impossible. 
 
 For example, take a look at this section of a course about creating documentation: 
-https://jhudatascience.org/ITCR_Documentation_and_Usability/creating-a-smooth-getting-started-section.html
+https://jhudatascience.org/Documentation_and_Usability/creating-a-smooth-getting-started-section.html
 
 This provides learners with the background knowledge to actually create their own "getting started" documentation material.
 
