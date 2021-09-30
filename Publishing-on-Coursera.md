@@ -168,24 +168,30 @@ This will bring you to your version page (at this point you should only have a V
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/versions.png)
 
-On the left side bar, at the bottom, there is the `Programmed Messages`. 
+Underneath `Content`, on the left side bar, at the bottom, there is the `Programmed Messages`. 
+
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/versions.png)
 
 At the very least you should add a `Welcome to the course` and a `Completion` programmed message.
 Click on each of these to edit them. Click `Preview` and then `Publish` to save your edits. 
 
+![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/programmed-messages.png)
+
 Here are some templated messages to get you started: 
 
-Welcome template message
+#### Welcome template message:
 ```
 Welcome to {Course Name} 
+
 We hope this course will {What will they learn?} 
+
 To get the most out of the course {What do you advise?} 
 
 If you ever encounter any problems with the course, have questions or ideas, please let us know using this feedback form.
 ```
 Add a link to your feedback form by clicking the link icon. 
 
-Completion template message: 
+#### Completion template message: 
 ```
 Congratulations and thank you for completing {name of course}! 
 
