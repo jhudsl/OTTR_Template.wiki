@@ -10,5 +10,7 @@ There is a lot of course content we are creating that we could use help reviewin
 6. If there are open pull requests (not counting any that are labeled with `sync`) you can [add yourself as a reviewer](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review).
 7. You can leave comments and your suggestions on this pull request following [these instructions](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request).
 
+Note that if you do not have a GitHub account, GitHub will request that you create one. (It is free). 
+
 ## There are NO open pull requests
 6. You can read through the rendered version of the material (that should be linked in the README) and [file issues based on your suggestions or things you think need tweaking](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue). 
