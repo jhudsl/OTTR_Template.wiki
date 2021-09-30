@@ -1,4 +1,3 @@
-## Before you get started
 - Please take a look at the [code of conduct](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/code_of_conduct.md).
 
 - If you encounter any problems or have ideas for improvements to this template repository or this getting started guide, please [file an issue here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/issues/new/choose)! Your feedback is very much appreciated. 
