@@ -7,7 +7,7 @@ There is a lot of course content we are creating that we could use help reviewin
 5. Check if there are an existing open pull requests (that are NOT labeled with `sync`).
 
 ## There are open pull requests
-6. If there are open pull requests (not counting any that are labeled with `sync`) you can add yourself as a reviewer.
+6. If there are open pull requests (not counting any that are labeled with `sync`) you can [add yourself as a reviewer](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review).
 7. You can leave comments and your suggestions on this pull request following [these instructions](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request).
 
 ## There are NO open pull requests
