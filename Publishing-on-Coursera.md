@@ -190,6 +190,7 @@ To get the most out of the course {What do you advise?}
 If you ever encounter any problems with the course, have questions or ideas, please let us know using this feedback form.
 ```
 Add a link to your feedback form by clicking the link icon. 
+Click `Preview` and then `Publish` to save your edits.
 
 #### Completion template message: 
 ```
@@ -200,3 +201,4 @@ We hope this course has {What do you hope they learned}.
 If you have feedback about our course we'd greatly appreciate you filling out this form.
 ```
 Add a link to your feedback form by clicking the link icon. 
+Click `Preview` and then `Publish` to save your edits.
