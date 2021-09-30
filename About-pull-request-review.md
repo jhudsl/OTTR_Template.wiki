@@ -9,8 +9,8 @@ To quote [Parker 2017](https://peerj.com/preprints/3210v1/):
 
 1. A problem is identified 
 2. An [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) is filed that describes that problem 
-3. A writer files a [pull request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) that contains changes that addresses the problem
-4. A reviewer [reviews the changes](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews) on that pull request
+3. A writer files a [pull request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) that contains changes that addresses the problem.
+4. A reviewer [reviews the changes](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews) on that pull request.
 5. The reviewer [reviews and recommends edits](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request) to those changes or accepts them as is. 
 6. The writer [incorporates those changes](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/incorporating-feedback-in-your-pull-request) as best they can. 
 7. (Steps 4-6) with comments between the are repeated until the reviewer and writer accept the changes. 
