@@ -16,7 +16,6 @@
 - [Leanpub conversion tips](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Leanpub-conversion-tips)
 
 ## How to contribute
-(Coming soon)
 - [Reviewing existing content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Reviewing-existing-content)
 - [Proposing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Proposing-new-content)
 - [Writing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Writing-new-content)
