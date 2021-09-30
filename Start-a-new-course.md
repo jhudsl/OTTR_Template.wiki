@@ -99,3 +99,5 @@ The first time you shouldn't have any conflicts with the main branch, thus you s
 
 If everything looks good, you can press the `Merge pull request` button.
 </details>
+
+Now you're ready to continue to ["Set up your repository files"](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-your-repository-files)
