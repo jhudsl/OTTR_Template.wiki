@@ -13,7 +13,7 @@
 
 - If you are looking to write your own course go to: ["Start a new course"](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-a-new-course) and start setting up your course repository. After creating your new template, issues will be filed automatically. Follow these issues and the links in them to get going. 
 
-- If you want to contribute in ways that are not your writing your own course, you can help us by:
+- If you want to contribute in ways that are not your writing your own course, you can help us with our courses by:
   - [Reviewing existing content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Reviewing-existing-content)
   - [Proposing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Proposing-new-content)
   - [Writing new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Writing-new-content)
