@@ -64,3 +64,9 @@ To modify the colors used for the text, take a look at the `assets/style.css` co
 If you would like to change the current dark blue color to be a different color, search and replace for `#012d72`. You can find hex color codes at this [website](https://htmlcolorcodes.com/color-picker/) to use as a replacement. 
 
 If you would like to change the current light blue color to be a different color, do the same but search for `#68ace5`.
+
+## Modifying the image at the top of the course
+
+If you would like to change the image at the top of the Bookdown version of the course, you need to do the following steps:
+* Add a new image file to the `assets` directory
+* Modify the `assets/big-image.html` file on line 11. Change out `src = "assets/dasl_thin_main_image.png"` so that `dasl_thin_main_image.png` is replaced with the name of your image file. 
