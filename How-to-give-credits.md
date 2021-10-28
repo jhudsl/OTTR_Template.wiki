@@ -15,28 +15,58 @@ This is generated from the About.Rmd file. An About.Rmd file will already be in 
 
 *Example Table*: 
 
-The first row and additional rows based on this https://bit.ly/course-credits-table should be added and filled in using [markdown table format](https://www.markdownguide.org/extended-syntax/).
+The first row and additional rows based on [this table](https://bit.ly/course-credits-table) should be added and filled in using [markdown table format](https://www.markdownguide.org/extended-syntax/).
 ```
 |Credits|Names|
 |-------|-----|
-|Lead Content Instructor|[FirstName LastName](link to personal website)|
+|Lead Content Instructor|FirstName LastName|
+```
+
+Links to personal websites can be added below the table to make it easier to read.
+```
+|Credits|Names|
+|-------|-----|
+|Lead Content Instructor|[FirstName LastName]|
+
+<!-- Author information -->
+
+[FirstName LastName]: link to personal website
 ```
 
 These rows should be included for _all courses_:
 ```
-|Template Publishing Engineers|[Candace Savonen](https://www.cansavvy.com/), [Carrie Wright](https://carriewright11.github.io/)|
-|Publishing Maintenance Engineer|[Candace Savonen](https://www.cansavvy.com/)|
-|Technical Publishing Stylists|[Carrie Wright](https://carriewright11.github.io/), [Candace Savonen](https://www.cansavvy.com/)|
-|Package Developers[Leanbuild](https://github.com/jhudsl/leanbuild)|[John Muschelli](https://johnmuschelli.com/), [Candace Savonen](https://www.cansavvy.com/), [Carrie Wright](https://carriewright11.github.io/)|
+|Template Publishing Engineers|[Candace Savonen], [Carrie Wright]|
+|Publishing Maintenance Engineer|[Candace Savonen]|
+|Technical Publishing Stylists|[Carrie Wright], [Candace Savonen]|
+|Package Developers[Leanbuild]|[John Muschelli], [Candace Savonen], [Carrie Wright]|
+
+<!-- Author information -->
+
+[John Muschelli]: https://johnmuschelli.com/
+[Candace Savonen]: https://www.cansavvy.com/
+[Carrie Wright]: https://carriewright11.github.io/
+
+<!-- Links -->
+
+[Leanbuild]: https://github.com/jhudsl/leanbuild
 ```
 
-This row should be added to all _Johns Hopkins_ courses: 
+These rows should be added to all _Johns Hopkins_ courses: 
 ```
-|Content Publisher|[Ira Gooding](https://publichealth.jhu.edu/faculty/4130/ira-gooding)|
-|Content Publishing Reviewer|Ira Gooding](https://publichealth.jhu.edu/faculty/4130/ira-gooding)|
+|Content Publisher|[Ira Gooding]|
+|Content Publishing Reviewer|Ira Gooding]|
+
+<!-- Author information -->
+
+[Ira Gooding]: https://publichealth.jhu.edu/faculty/4130/ira-gooding
 ```
 
 Additionally, this row should be added for _all ITCR Courses_:  
 ```
-|Content Directors| [Jeff Leek](https://jtleek.com/), [Sarah Wheelan](https://www.hopkinsmedicine.org/profiles/details/sarah-wheelan)|
+|Content Directors|[Jeff Leek], [Sarah Wheelan]|
+
+<!-- Author information -->
+
+[Jeff Leek]: https://jtleek.com/
+[Sarah Wheelan]: https://www.hopkinsmedicine.org/profiles/details/sarah-wheelan
 ```
