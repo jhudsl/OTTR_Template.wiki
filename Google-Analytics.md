@@ -5,7 +5,7 @@ If you would like to add Google Analytics to track traffic to your course, you c
 3) Set up a new property (fill out name and details, select options about tracking traffic for how you intend to use Google Analytics)
 4) Add a stream to your property, choose the **Web** option.
 5) Fill in your stream information with the link for your course (note you may need to remove https as this is part of a pull down menu to the left of where you paste your link)
-6) On the resulting page you will see a **Measurement ID**. Copy this ID and paste it in the GA_Script.Rhtml file in the template replacing the fields that say {Measurement ID} including the curly brackets.
+6) On the resulting page you will see a **Measurement ID**. Copy this ID and paste it in the GA_Script.Rhtml file in the template replacing the fields that say {MeasurementID} including the curly brackets.
 7) Modify the _output.yml file so that the line that starts with `before body:` is changed to include brackets around the GA_script.Rhtml file before a comma and the name of the hero image html file (which should already be listed). For example, like this:
     `before_body: [GA_Script.Rhtml, assets/big-image-itcr.html]`
 or this:
