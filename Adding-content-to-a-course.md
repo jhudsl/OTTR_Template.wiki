@@ -27,7 +27,7 @@ _Note_: The commands in these steps all for running in Terminal/Command Prompt.
 
 ## Changing title
 
-The title is specified on the About.Rmd page in the yml header. Follow the directions above and modify the yaml header to change the title for your course.
+The title is specified on the index.Rmd page in the yml header. Follow the directions above and modify the yaml header to change the title for your course.
 
 ```
 ---
