@@ -26,6 +26,7 @@
 - [Receiving template updates](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Receiving-template-updates)
 
 ## Finishing touches
+- [Set up user feedback method](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Set-up-feedback-method)
 - [Change Title & Customize style](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Change-Title-&-Customize-style)
 - [Credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits)
 - [Adding Google Analytics Traffic Tracking](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Google-Analytics)
