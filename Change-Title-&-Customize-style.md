@@ -7,6 +7,9 @@ The title is specified on the index.Rmd page in the yml header. Modify the yaml 
 title: "Title of Course"
 ---
 ```
+## Customizing the Style
+
+There are styles/brandings that are available in our library of style sets. Using these simply involves moving files - see the instructions in the next section. However, there are also instructions to customize your own course style following these instructions.
 
 ### Using a style set 
 
@@ -17,6 +20,10 @@ For example, if you are creating an ITCR course, you will need the files in `sty
 1. On a new branch, copy the `style-sets/<set-name>/index.Rmd` and `style-sets/<set-name>/_output.yml` to the top of the repository to overwrite the default `index.Rmd` and `_output.yml`.
 1. Copy over all the files in the `style-sets/<set-name>/copy-to-assets` to the `assets` folder in the top of the repository.
 1. [Create a pull request](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/About-pull-request-review) with these changes, and double check the rendered preview to make sure that the style is what you are looking for. 
+
+## Creating your own style
+
+Here are the instructions to change the aesthetic aspects about your course if you wish to create a new style for your course.
 
 ### Changing the favicon
 
