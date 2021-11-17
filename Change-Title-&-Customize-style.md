@@ -47,7 +47,7 @@ If you are creating a DaSL course for a project other than [ITN](https://www.itc
 
 By default this course template will use the jhudsl data science lab style. However, you can switch this to another style set by moving some files. Take a look at the `style-sets` for the other styles available.
 
-For example, if you are creating an ITCR course, you will need the files in `style-sets/itcr` or if you are making a DataTrail course, the files in `style-sets/data-trail`. For these instructions, assume let's refer to `data-trail` or `itcr` as the `<set-name>`
+For example, if you are creating an ITCR course, you will need the files in `style-sets/itcr` or if you are making a DataTrail course, the files in `style-sets/data-trail`. For these instructions,let's refer to `data-trail` or `itcr` as the `<set-name>`.
 
 1. On a new branch, copy the `style-sets/<set-name>/index.Rmd` and `style-sets/<set-name>/_output.yml` to the top of the repository to overwrite the default `index.Rmd` and `_output.yml`.
 1. Copy over all the files in the `style-sets/<set-name>/copy-to-assets` to the `assets` folder in the top of the repository.
