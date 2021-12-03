@@ -30,7 +30,7 @@
 - [Change Title & Customize style](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Change-Title-&-Customize-style)
 - [Credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits)
 - [Adding Google Analytics Traffic Tracking](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Google-Analytics)
-- [Release a course for public viewing](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Release-a-course-for-public-viewing
+- [Release a course for public viewing](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Release-a-course-for-public-viewing)
 
 ## Release Notes
 - [Template release notes](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/releases)
