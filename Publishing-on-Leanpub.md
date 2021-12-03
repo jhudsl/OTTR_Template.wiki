@@ -23,7 +23,7 @@ Chapter changes should be made in your `_Bookdown` repository and the [`transfer
 
 In the upper right of this screen, click `Use this template` and follow the steps to set up your course's GitHub repository.
 
-Name your repository fill in a short description (If this is an ITCR course, start the repo name with `ITCR_`).
+Name your repository fill in a short description.
 
 Make sure to set your new repository to `Private` so your quiz answers will be hidden.
 
@@ -52,7 +52,7 @@ After setting up these new branch items, click `Create` and `Save changes`.
 
 In order to link your _Leanpub and _Bookdown repositories (so you only have to edit material in one place), you need to name your GitHub repository with an identical name to your _Bookdown repository except end it in _Leanpub. So for example, if your Bookdown repository is called: `Cool_Course` or `Cool_Course_Bookdown`; it's Leanpub repository **must** be called `Cool_Course_Leanpub`.
 
-In your _Bookdown repository, navigate to your GitHub actions files, located in the `.gihub/workflows/` folder and open your [`transfer-rendered-files.yml`](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/transfer-rendered-files.yml)
+The GitHub actions that are responsible for content transfer is in the `.gihub/workflows/` folder and called [`transfer-rendered-files.yml`](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/transfer-rendered-files.yml)
 
 Note if you haven't set a [GH_PAT git secret](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets) and you are not a part of `jhudsl` organization, you will need to set that by following [these instructions](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets).
 
