@@ -70,3 +70,12 @@ Additionally, this row should be added for _all ITCR Courses_:
 [Jeff Leek]: https://jtleek.com/
 [Sarah Wheelan]: https://www.hopkinsmedicine.org/profiles/details/sarah-wheelan
 ```
+
+
+### Adding the Credits table to Coursera
+
+In Coursera, you can add the credits table URL as an ungraded plugin ([the same as described here for adding chapter content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-on-Coursera#navigating-to-your-course-on-coursera)). This should be added at the beginning of your course, right after the introduction.
+
+### Adding the Credits table to Leanpub
+
+In Leanpub, make sure that your About.md file in your manuscript folder is listed in your Book.txt file and this Credits table will automatically be incorporated into your Leanpub course. 
