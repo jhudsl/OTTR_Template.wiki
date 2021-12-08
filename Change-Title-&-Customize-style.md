@@ -9,7 +9,7 @@ title: "Title of Course"
 ```
 ## Customizing the Style
 
-There are styles/brandings that are available in our library of style sets. Using these simply involves moving files - see the instructions in the next section. However, there are also instructions to customize your own course style following these instructions.
+There are styles/brandings that are available in our library of style sets. However, there are also instructions to customize your own course style following these instructions in the next section.
 
 ### Using a style set 
 
