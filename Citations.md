@@ -2,9 +2,7 @@ You can generally follow the [Bookdown instructions about citations](https://boo
 
 To add a new reference source, add to the `book.bib` file, keeping your new entry in alphabetical order.
 
-For articles (or anything with a DOI), go to [doi2bib.org](https://www.doi2bib.org/) to get a BibTex-formatted reference.
-
-Then copy and paste the reference to the `book.bib` file.
+For articles (or anything with a DOI), go to [doi2bib.org](https://www.doi2bib.org/) or [ZoteroBib](https://zbib.org/) to get a BibTex-formatted reference that you can copy and paste the reference to the `book.bib` file.
 
 You can also use programs like Zotero or Endnote to export a .bib file and either combine with the `book.bib` or manage your references from there.
 
