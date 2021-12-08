@@ -10,20 +10,21 @@ Now if you go to the `Issues` on GitHub for your course you will see issues file
 
 ![Templates to Edit Guide Checklist](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/templates_to_edit.png)
 
-_If you are creating an ITCR course:_
+### Picking a style
 
-- Use git to delete `_output.yml` and `index.Rmd` files like so:
-    `git rm _output.yml` and `git rm index.Rmd`
-    This will remove these files locally and on GitHub.
-- Keep the `_output-itcr.yml` and `index-itcr.Rmd` files but use git to rename them to remove the `-itcr` parts of those file names like so:
-    `git mv _output-itcr.yml _output.yml` and `git mv index-itcr.Rmd index.Rmd`
+See more [about customizing style on this page in the guide](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Change-Title-&-Customize-style).
+By default this course template will use the jhudsl data science lab style. However, you can customize and switch this to another style set.
 
-_If you are creating any other courses:_
+#### Using a style set
 
-- Use Git to delete the `_output-itcr.yml` and `index-itcr.Rmd` files like so:
-    `git rm _output-itcr.yml` and `git rm index-itcr.Rmd`
+[Read more about the style sets here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Change-Title-&-Customize-style#using-a-style-set).
 
-If you are new to git... recall that now you need to push your changes like so:
+- [ ] On a new branch, copy the `style-sets/<set-name>/index.Rmd` and `style-sets/<set-name>/_output.yml` to the top of the repository to overwrite the default `index.Rmd` and `_output.yml`.
+- [ ] Copy over all the files in the `style-sets/<set-name>/copy-to-assets` to the `assets` folder in the top of the repository.
+- [ ] [Create a pull request](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/About-pull-request-review) with these changes, and double check the rendered preview to make sure that the style is what you are looking for.
+
+
+If you are new to git recall that now you need to push your changes like so [you may benefit from following the steps described here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Adding-content-to-a-course) and [here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/About-pull-request-review) :
 
 `git commit -m "first changes"`
 
