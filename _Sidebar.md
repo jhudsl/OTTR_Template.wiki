@@ -8,13 +8,16 @@
 - [Set up your repository settings](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-your-repository-settings)
 - [Set up GitHub secrets (*outside JHU users only*)](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets)
 - [Adding content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Adding-content-to-a-course)
-- [How to make a pull request](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/About-pull-request-review)
+- [About pull request review](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/About-pull-request-review)
 - [Setting up images and videos](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-images-and-graphics)
+
+## The tools in this template
 - [About citations](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Citations)
 - [About Docker](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Using-Docker)
 - [Spell check](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Spell-check)
 - [Leanpub conversion tips](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Leanpub-conversion-tips)
 - [Using Google Docs to solicit feedback](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Using-Google-Docs-to-solicit-feedback)
+
 ## Platform specific set up
 - [Choosing between platforms](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Choosing-publishing-platform(s))
 - [Publishing with Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown)
