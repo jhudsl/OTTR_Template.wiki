@@ -5,9 +5,10 @@ This also allows you to make videos of your slides that can be added to your cou
 
 Each Rmd with images that is a part of your Bookdown needs to have this chunk at the beginning so that images are stored properly for Leanpub conversion:
 
-````markdown
+````{markdown}
 `r ''````{r, include=FALSE}
-`r ''leanbuild::set_knitr_image_path()
+`r ''`leanbuild::set_knitr_image_path()
+`r ''````
 ````
 
 Next, import the appropriate theme (see [this video](https://youtu.be/pNbwF263yY8) for assistance):
@@ -113,7 +114,8 @@ To add images in the text in your Rmd, use the following function within an [R c
 
 ````markdown
 `r ''````{r, fig.alt="Alternative text", echo = FALSE, outwidth = "100%"}
-`r ''leanbuild::include_slide(<google_slide_url>)
+`r ''`leanbuild::include_slide(<google_slide_url>)
+`r ''````
 ````
 
 You can obtain the <google_slide_url> by viewing the slide with the image you want to add and copying the address from the browser search bar.
@@ -127,9 +129,8 @@ The `echo=FALSE` ensures that the r code is hidden from your course, while the `
 _You must define `fig.alt` in the code chunk options/parameters to pass to `knitr`._
 You can adjust the size(fig.hight, fig.width, out.width, out.height), alignment (fig.align), or caption (fig.cap) of the image you can use these arguments in the code chunk tag:  
 
-`````
-```{r, fig.alt="Alternative text", fig.height=4, fig.align='center', fig.cap='...'}
-
+`````markdown
+`r ''````{r, fig.alt="Alternative text", fig.height=4, fig.align='center', fig.cap='...'}
 `````
 
 
@@ -143,7 +144,7 @@ To add a youtube video to your Rmd files use the following:
 
 ````markdown
 `r ''````{r, fig.align="center", fig.alt = "video", echo=FALSE, out.width="100%"}
-knitr::include_url("https://www.youtube.com/embed/yiZQaE0q9BY")
+`r ''`knitr::include_url("https://www.youtube.com/embed/yiZQaE0q9BY")
 ````
 
 To get the appropriate youtube url do the following:
@@ -163,7 +164,7 @@ To include such a file or website do the following:
 
 ````markdown
 `r ''````{r, fig.align="center", echo=FALSE}
-knitr::include_url("https://www.messiah.edu/download/downloads/id/921/Microaggressions_in_the_Classroom.pdf", height = "800px")
+`r ''`knitr::include_url("https://www.messiah.edu/download/downloads/id/921/Microaggressions_in_the_Classroom.pdf", height = "800px")
 ````
 
 Again you will need to include `echo = FALSE` to ensure that the code to generate the preview of the website or file is not included in your course material.
@@ -173,7 +174,7 @@ If you want to include a file that is not hosted online, consider hosting it on 
 Then you would do the following, where the url is that of your hosted file:
 ````markdown
 `r ''````{r, fig.align="center", echo=FALSE}
-knitr::include_url("https://carriewright11.github.io/stringr_RLadies/index.html", height = "800px")
+`r ''`knitr::include_url("https://carriewright11.github.io/stringr_RLadies/index.html", height = "800px")
 ````
 
 See [Chapter 2](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/02-chapter_of_course.Rmd) of the template course for examples.
