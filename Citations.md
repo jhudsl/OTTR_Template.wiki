@@ -1,4 +1,6 @@
 
+# The tools in this template
+
 ## Citations
 
 You can generally follow the [Bookdown instructions about citations](https://bookdown.org/yihui/rmarkdown-cookbook/bibliography.html), but you don't need to add the additional bibliography argument at the top of the Rmds.
