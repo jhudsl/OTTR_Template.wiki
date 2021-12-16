@@ -1,5 +1,3 @@
-# Finishing touches
-
 ## Set up feedback method
 
 Before you release your course to the public, you will want to set up a method to allow users to give you feedback about the course. This is useful so users can allow you to know if anything is broken or if they have an idea for improvements!  

@@ -1,4 +1,3 @@
-# Automation info and set up
 
 ## How to set up and customize GitHub actions robots
 
