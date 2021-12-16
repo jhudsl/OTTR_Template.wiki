@@ -12,7 +12,11 @@
 
 We then recommend that you set up a project with RStudio and connect this with your repository on GitHub.
 
-<details> <summary> Click here to see more about creating new projects in RStudio and setting them up with Git version control. </summary>
+If you are unfamiliar with GitHub, we recommend you go through these two chapters in our Reproducibility courses: 
+- [Why GitHub](https://jhudatascience.org/Reproducibility_in_Cancer_Informatics/making-your-project-open-source-with-github.html)
+- [Using GitHub](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/using-version-control-with-github.html)
+
+<details> <summary> Click here to see more using RStudio for use with Git version control. </summary>
 
 First, to create a new project in RStudio, select File > New Project.
 ![Make a new project](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/new_project.png)
