@@ -31,7 +31,7 @@
 
 ## Finishing touches
 - [Set up user feedback method](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Set-up-feedback-method)
-- [Change title & style](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Change-Title-&-style)
+- [Change title and style](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Change-Title-and-style)
 - [Credits section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/How-to-give-credits)
 - [Adding Google Analytics Traffic Tracking](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Google-Analytics)
 - [Release a course for public viewing](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Release-a-course-for-public-viewing)
