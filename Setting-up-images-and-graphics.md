@@ -5,11 +5,10 @@ This also allows you to make videos of your slides that can be added to your cou
 
 Each Rmd with images that is a part of your Bookdown needs to have this chunk at the beginning so that images are stored properly for Leanpub conversion:
 
-`````
-```{r, include=FALSE}
+````markdown
+`r ''````{r, include=FALSE}
 leanbuild::set_knitr_image_path()
-```
-`````
+````
 
 Next, import the appropriate theme (see [this video](https://youtu.be/pNbwF263yY8) for assistance):
 
@@ -112,8 +111,8 @@ You can check this using [Color Oracle](https://colororacle.org/).
 All images should be included in your Google Slides with the captions we discussed above.
 To add images in the text in your Rmd, use the following function within an [R code chunk](https://bookdown.org/yihui/rmarkdown/r-code.html).
 
-`````
-```{r, fig.alt="Alternative text", echo = FALSE, outwidth = "100%"}
+````markdown
+`r ''````{r, fig.alt="Alternative text", echo = FALSE, outwidth = "100%"}
 leanbuild::include_slide(<google_slide_url>)
 ```
 `````
@@ -143,11 +142,10 @@ See [Chapter 2](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/mai
 
 To add a youtube video to your Rmd files use the following:
 
-`````
-```{r, fig.align="center", fig.alt = "video", echo=FALSE, out.width="100%"}
+````markdown
+`r ''````{r, fig.align="center", fig.alt = "video", echo=FALSE, out.width="100%"}
 knitr::include_url("https://www.youtube.com/embed/yiZQaE0q9BY")
-```
-`````
+````
 
 To get the appropriate youtube url do the following:
 1) click on the **SHARE** button on the lower right corner of the video on youtube
@@ -164,22 +162,20 @@ Sometimes it is useful to include an embedded version of a website or file on a 
 
 To include such a file or website do the following:
 
-`````
-```{r, fig.align="center", echo=FALSE}
+````markdown
+`r ''````{r, fig.align="center", echo=FALSE}
 knitr::include_url("https://www.messiah.edu/download/downloads/id/921/Microaggressions_in_the_Classroom.pdf", height = "800px")
-```
-`````
+````
 
 Again you will need to include `echo = FALSE` to ensure that the code to generate the preview of the website or file is not included in your course material.
 
 If you want to include a file that is not hosted online, consider hosting it on GitHub using the method described for hosting your Bookdown version of the course. See the [Set up GitHub pages](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Starting-a-new-course-with-this-template#set-up-github-pages) section.
 
 Then you would do the following, where the url is that of your hosted file:
-`````
-```{r, fig.align="center", echo=FALSE}
+````markdown
+`r ''````{r, fig.align="center", echo=FALSE}
 knitr::include_url("https://carriewright11.github.io/stringr_RLadies/index.html", height = "800px")
-```
-`````
+````
 
 See [Chapter 2](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/02-chapter_of_course.Rmd) of the template course for examples.
 
