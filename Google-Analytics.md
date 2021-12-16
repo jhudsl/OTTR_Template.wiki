@@ -1,5 +1,5 @@
 
-## Adding Google analytics
+# Adding Google analytics
 
 If you would like to add Google Analytics to track traffic to your course, you can do the following:
 

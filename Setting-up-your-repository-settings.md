@@ -1,5 +1,5 @@
 
-## Setting up your repository settings
+# Setting up your repository settings
 
 ### Recommended repository settings:
 

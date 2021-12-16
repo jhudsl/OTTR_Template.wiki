@@ -1,4 +1,4 @@
-## Publishing on Coursera
+# Publishing on Coursera
 
 Once your content has been largely developed you may want to add your course to Coursera.
 

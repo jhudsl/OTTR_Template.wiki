@@ -1,3 +1,4 @@
+# Getting Started
 
 - Please take a look at the [code of conduct](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/code_of_conduct.md).
 

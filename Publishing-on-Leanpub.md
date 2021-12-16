@@ -1,5 +1,5 @@
 
-## Publishing on Leanpub
+# Publishing on Leanpub
 
 The [_Leanpub template repository](https://github.com/jhudsl/DaSL_Course_Template_Leanpub) includes all of the files that you need to convert your Bookdown course that was set up from a DaSL_Course_Template_Bookdown to a [Leanpub](https://leanpub.com/) course with quizzes.
 

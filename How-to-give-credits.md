@@ -1,5 +1,5 @@
 
-## How to give credits
+# How to give credits
 
 Since so many individuals contribute to our courses in so many ways.  Thus, we decided to make a table of credits to make it clear who did what.
 

@@ -1,4 +1,4 @@
-## Release a course for public viewing
+# Release a course for public viewing
 
 Congrats, you are most of the way toward publishing your course!
 

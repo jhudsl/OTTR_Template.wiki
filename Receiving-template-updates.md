@@ -1,4 +1,4 @@
-## Receiving template updates
+# Receiving template updates
 
 This original course template: https://github.com/jhudsl/DaSL_Course_Template_Bookdown is always a work in progress.
 We are working on adding more features and smoothing out bugs as we go (this is also why [your feedback is greatly appreciated](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/issues/new/choose)).

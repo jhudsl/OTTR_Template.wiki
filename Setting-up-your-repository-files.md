@@ -1,5 +1,5 @@
 
-## Setting up your repository files
+# Setting up your repository files
 
 Now if you go to the `Issues` on GitHub for your course you will see issues filed that you can follow to set up the new course! Note that this may require you to wait a minute and refresh the page.
 

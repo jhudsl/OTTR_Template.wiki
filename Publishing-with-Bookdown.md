@@ -1,4 +1,4 @@
-## Publishing with Bookdown
+# Publishing with Bookdown
 
 Bookdown is published using Github pages which you can set up [following the set up repository instructions](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Starting-a-new-course-with-this-template#set-up-github-pages).
 
