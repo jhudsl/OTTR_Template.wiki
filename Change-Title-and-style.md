@@ -1,5 +1,3 @@
-# 4 {.unlisted .unnumbered}
-
 ## Changing title and style
 
 ### Changing title

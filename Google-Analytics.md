@@ -1,4 +1,3 @@
-# 10 {.unlisted .unnumbered}
 
 ## Adding Google analytics
 

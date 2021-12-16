@@ -1,4 +1,3 @@
-# 15 {.unlisted .unnumbered}
 
 ## Publishing on Leanpub
 

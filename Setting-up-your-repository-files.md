@@ -1,4 +1,3 @@
-# 25 {.unlisted .unnumbered}
 
 ## Setting up your repository files
 

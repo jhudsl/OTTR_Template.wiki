@@ -1,4 +1,3 @@
-# 11 {.unlisted .unnumbered}
 
 ## How to give credits
 

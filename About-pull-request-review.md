@@ -1,4 +1,3 @@
-# 1 {.unlisted .unnumbered}
 
 ## About pull request review
 Everybody benefits from code and content review: The reviewer, the reviewee and whoever comes to look at the reviewed code and content later!

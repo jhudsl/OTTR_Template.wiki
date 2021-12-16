@@ -1,5 +1,3 @@
-# 18 {.unlisted .unnumbered}
-
 ## Receiving template updates
 
 This original course template: https://github.com/jhudsl/DaSL_Course_Template_Bookdown is always a work in progress.

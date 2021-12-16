@@ -1,6 +1,3 @@
-# 23 {.unlisted .unnumbered}
-
-
 ## Writing new content
 
 Start with your [following these instructions to propose your idea for new content](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Proposing-new-content).

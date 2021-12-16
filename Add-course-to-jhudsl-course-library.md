@@ -1,4 +1,3 @@
-# 2 {.unlisted .unnumbered}
 
 ## Add course to jhudsl course library
 Coming soon with more info. (Still under construction).

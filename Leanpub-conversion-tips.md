@@ -1,5 +1,3 @@
-# 12 {.unlisted .unnumbered}
-
 ## Leanpub conversion tips
 
 To allow for easy conversion to Leanpub, we suggest the following:

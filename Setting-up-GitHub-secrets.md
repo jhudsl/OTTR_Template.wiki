@@ -1,4 +1,3 @@
-# 19 {.unlisted .unnumbered}
 
 ## Setting up GitHub secrets
 

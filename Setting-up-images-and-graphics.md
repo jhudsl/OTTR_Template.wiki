@@ -1,5 +1,3 @@
-# 20 {.unlisted .unnumbered}
-
 ## Setting up images and graphics
 
 To maintain style and attributions for graphics and images, as well as to enable easy updates in the future, please start a new Google Slide document for your course.

@@ -1,5 +1,3 @@
-# 7 {.unlisted .unnumbered}
-
 ## Fixing errors and bugs
 
 If you've identify a bug or problem with a course we are appreciative of your help! We ask that you file an issue describing the bug you've found.
