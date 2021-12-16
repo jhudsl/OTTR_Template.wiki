@@ -114,8 +114,7 @@ To add images in the text in your Rmd, use the following function within an [R c
 ````markdown
 `r ''````{r, fig.alt="Alternative text", echo = FALSE, outwidth = "100%"}
 leanbuild::include_slide(<google_slide_url>)
-```
-`````
+````
 
 You can obtain the <google_slide_url> by viewing the slide with the image you want to add and copying the address from the browser search bar.
 
