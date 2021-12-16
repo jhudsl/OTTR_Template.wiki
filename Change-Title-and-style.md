@@ -1,3 +1,5 @@
+## Changing title and style
+
 ### Changing title
 
 The title is specified on the index.Rmd page in the yml header. Modify the yaml header to change the title for your course.
@@ -11,7 +13,7 @@ title: "Title of Course"
 
 There are styles/brandings that are available in our library of style sets. However, there are also instructions to customize your own course style following these instructions in the next section.
 
-### Using a style set 
+### Using a style set
 
 By default this course template will use the jhudsl data science lab style. However, you can switch this to another style set by moving some files. Take a look at the `style-sets` for the other styles available.
 
@@ -19,7 +21,7 @@ For example, if you are creating an ITCR course, you will need the files in `sty
 
 1. On a new branch, copy the `style-sets/<set-name>/index.Rmd` and `style-sets/<set-name>/_output.yml` to the top of the repository to overwrite the default `index.Rmd` and `_output.yml`.
 1. Copy over all the files in the `style-sets/<set-name>/copy-to-assets` to the `assets` folder in the top of the repository.
-1. [Create a pull request](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/About-pull-request-review) with these changes, and double check the rendered preview to make sure that the style is what you are looking for. 
+1. [Create a pull request](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/About-pull-request-review) with these changes, and double check the rendered preview to make sure that the style is what you are looking for.
 
 ## Creating your own style
 
@@ -29,7 +31,7 @@ Here are the instructions to change the aesthetic aspects about your course if y
 
 Favicons are small icons that appear on your browser tab. To change the favicon, first take the image you would like to use to this [website](https://favicon.io/favicon-converter/) to convert it into a favicon. Then save this file in the `assets/` directory. On the `index.Rmd` file, make sure that the correct favicon is referenced to in the yaml header, so that the correct favicon will be used.
 
-Here you can see that by default the Data Science Lab (dasl) favicon will be used. 
+Here you can see that by default the Data Science Lab (dasl) favicon will be used.
 
 ```
 ---
@@ -72,9 +74,9 @@ Thus as example the reference page looks like this:
 
 ## Changing course text colors
 
-To modify the colors used for the text, take a look at the `assets/style.css` code. 
+To modify the colors used for the text, take a look at the `assets/style.css` code.
 
-If you would like to change the current dark blue color to be a different color, search and replace for `#012d72`. You can find hex color codes at this [website](https://htmlcolorcodes.com/color-picker/) to use as a replacement. 
+If you would like to change the current dark blue color to be a different color, search and replace for `#012d72`. You can find hex color codes at this [website](https://htmlcolorcodes.com/color-picker/) to use as a replacement.
 
 If you would like to change the current light blue color to be a different color, do the same but search for `#68ace5`.
 
@@ -82,4 +84,4 @@ If you would like to change the current light blue color to be a different color
 
 If you would like to change the image at the top of the Bookdown version of the course, you need to do the following steps:
 * Add a new image file to the `assets` directory
-* Modify the `assets/big-image.html` file on line 11. Change out `src = "assets/dasl_thin_main_image.png"` so that `dasl_thin_main_image.png` is replaced with the name of your image file. 
+* Modify the `assets/big-image.html` file on line 11. Change out `src = "assets/dasl_thin_main_image.png"` so that `dasl_thin_main_image.png` is replaced with the name of your image file.

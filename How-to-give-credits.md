@@ -1,19 +1,22 @@
+
+## How to give credits
+
 Since so many individuals contribute to our courses in so many ways.  Thus, we decided to make a table of credits to make it clear who did what.
 
 Here is an example:  
 
 ![Credit section from a course that used this template](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/example_credits.png)
 
-Please see the [about section](https://jhudatascience.org/DaSL_Course_Template_Bookdown/about-the-authors.html) of the template for descriptions of how credits should be attributed for the course. 
+Please see the [about section](https://jhudatascience.org/DaSL_Course_Template_Bookdown/about-the-authors.html) of the template for descriptions of how credits should be attributed for the course.
 
 This is generated from the About.Rmd file. An About.Rmd file will already be in your course from using our template. You will need to do the following steps to update it for your course:
 
 1) Fill out author names for the various roles where applicable.  
 2) Delete lines for roles that are not applicable.  
-3) Make sure roles grammatically match names. If there are multiple people include the "s" in the role name where applicable and remove the parentheses. If only one person is appropriate for a given role remove "(s)" from the role name. 
+3) Make sure roles grammatically match names. If there are multiple people include the "s" in the role name where applicable and remove the parentheses. If only one person is appropriate for a given role remove "(s)" from the role name.
 4) Ensure that each row has "|" around each cell value.  
 
-*Example Table*: 
+*Example Table*:
 
 The first row and additional rows based on [this table](https://bit.ly/course-credits-table) should be added and filled in using [markdown table format](https://www.markdownguide.org/extended-syntax/).
 ```
@@ -51,7 +54,7 @@ These rows should be included for _all courses_:
 [Leanbuild]: https://github.com/jhudsl/leanbuild
 ```
 
-These rows should be added to all _Johns Hopkins_ courses: 
+These rows should be added to all _Johns Hopkins_ courses:
 ```
 |Content Publisher|[Ira Gooding]|
 |Content Publishing Reviewer|Ira Gooding]|
@@ -78,4 +81,4 @@ In Coursera, you can add the credits table URL as an ungraded plugin ([the same 
 
 ### Adding the Credits table to Leanpub
 
-In Leanpub, make sure that your About.md file in your manuscript folder is listed in your Book.txt file and this Credits table will automatically be incorporated into your Leanpub course. 
+In Leanpub, make sure that your About.md file in your manuscript folder is listed in your Book.txt file and this Credits table will automatically be incorporated into your Leanpub course.

@@ -1,17 +1,21 @@
+# Automation info and set up
+
+## How to set up and customize GitHub actions robots
+
 Here's a summary of the Github actions set up in this repository.
 
-Note: if you are not a part of jhudsl organization, you will need to set follow these instructions to set up your GitHub secrets before these actions will work. 
+Note: if you are not a part of jhudsl organization, you will need to set follow these instructions to set up your GitHub secrets before these actions will work.
 
-In summary, here's what the GitHub actions do for you (when set up): 
+In summary, here's what the GitHub actions do for you (when set up):
 - Re-render Bookdown after merging to main
 - Create a preview of the rendered version with changes you've made on a pull request
 - Re convert files for Coursera
-- Spell check 
-- Fix code styling 
+- Spell check
+- Fix code styling
 - Checks for broken URLs
 - Copy over Leanpub-needed files to the Leanpub repository
 - Re-render Leanpub files (on the other repository)
-- Checks if Docker image changes successfully build 
+- Checks if Docker image changes successfully build
 - Push changed Docker images to Dockerhub
 
 Here's a diagram to summarize:
@@ -23,12 +27,12 @@ If you are only looking to use this template for creating a Bookdown course, thi
 
 ![Summary of publishing process](https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=ged277ddb11_3_5)
 
-## Preview of render 
+### Preview of render
 
-After you open a pull request, a preview of the renders as they will appear after the pull request is accepted is run and linked to in a comment on the pull request. Upon each commit these previews will re-render and edit the comment with the time of the latest render. These Github Actions are located in [render-preview.yml](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/tree/main/.github/workflows/render-preview.yml). 
-These previews do NOT incorporate any changes influenced by any changes to the Docker image if the Dockerfile is also updated in the same pull request. 
+After you open a pull request, a preview of the renders as they will appear after the pull request is accepted is run and linked to in a comment on the pull request. Upon each commit these previews will re-render and edit the comment with the time of the latest render. These Github Actions are located in [render-preview.yml](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/tree/main/.github/workflows/render-preview.yml).
+These previews do NOT incorporate any changes influenced by any changes to the Docker image if the Dockerfile is also updated in the same pull request.
 
-## Spell check
+### Spell check
 
 Github actions will automatically [run a spell check on all Rmds](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/style-and-sp-check.yml) whenever a pull request to the `main` branch is filed.
 Depending on your preference, you may find it easier to spell check manually on your local computer before pushing to Github.
@@ -47,12 +51,12 @@ Go to the `resources/dictionary.txt` file.
 Open the file and add the new 'word' to its appropriate place (the words are in alphabetical order).
 Then commit the changes to `resources/dictionary.txt` to your branch and this should make the spell check status check pass.
 
-## Code styling
+### Code styling
 
 Github actions will run the [`styler` package to all style R in all Rmds](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/style-and-sp-check.yml) whenever a pull request to the `main` branch is filed.
 Style changes will automatically be committed back to your branch.
 
-## URL Checking
+### URL Checking
 
 GitHub actions runs a check on all the URLs upon creating a pull request to the `main` branch.
 If it fails, you'll need to go the `Actions` tab of this repository, then find the GitHub `check_urls` job for the last commit you just pushed.
@@ -60,15 +64,15 @@ Click on `check_urls` and the specific step of `Check URLs` to see a print out o
 
 If the URL checker is failing on something that isn't really a URL or doesn't need to be checked, open up the GitHub actions file: `.github/workflows/url-checker.yml` and add the imposter URL on to the `exclude-urls:` argument with a comma in between.
 
-## Customizing render-bookdown.yml
+### Customizing render-bookdown.yml
 
-If you plan on doing a lot of customizing with GitHub actions or would like to become more familiar, we recommend reading [this article](https://itnext.io/getting-started-with-github-actions-fe94167dbc6d) to get your feet wet. Then [this reference guide](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions) in the GitHub actions docs is super useful. 
+If you plan on doing a lot of customizing with GitHub actions or would like to become more familiar, we recommend reading [this article](https://itnext.io/getting-started-with-github-actions-fe94167dbc6d) to get your feet wet. Then [this reference guide](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions) in the GitHub actions docs is super useful.
 
 Note that `build-all` and `docker-build-test` are not something we recommend requiring for status checks because `docker-build-test` is only run if there are changes to the Dockerfile and `build-all` is only run upon the acceptance and merging of a pull request.
 
 However for simplicity purposes there are two sections this Github action that can you keep off if you won't be making changes to the Docker image or you won't be wanting it to sync to Google Slides automatically.
 
-## For a course that needs to publish to the Leanpub repository
+### For a course that needs to publish to the Leanpub repository
 
 `transfer-rendered-files.yml` is a Github action that will copy over the output `docs/` files rendered by Bookdown to a parallel `Leanpub` repository.
 
@@ -91,7 +95,7 @@ repository: jhudsl/Course_Template_Leanpub
 #    - completed
 ```
 
-## For a course that needs to publish to Coursera
+### For a course that needs to publish to Coursera
 
 The [render-bookdown.yml](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/workflows/render-bookdown.yml) github action the chapter content for Coursera by using this command within the docker image:
 ```

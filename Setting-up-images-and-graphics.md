@@ -1,3 +1,5 @@
+## Setting up images and graphics
+
 To maintain style and attributions for graphics and images, as well as to enable easy updates in the future, please start a new Google Slide document for your course.
 This also allows you to make videos of your slides that can be added to your course.
 
@@ -13,7 +15,7 @@ Next, import the appropriate theme (see [this video](https://youtu.be/pNbwF263yY
 
 Note that you will need to [change your Google Slide permissions](https://support.google.com/drive/answer/2494893?hl=en&co=GENIE.Platform%3DDesktop) to "Anyone with a link" in order for some functionality to work.
 
-## Themes for non-ITCR projects (JHU users):
+### Themes for non-ITCR projects (JHU users):
 
  - If you are not creating a course as part of a larger collaboration but simply just as a DaSL course, import the theme from this [template](https://docs.google.com/presentation/d/1YmwKdIy9BeQ3EShgZhvtb3MgR8P6iDX4DfFD65W_gdQ/edit?usp=sharing). Once you have done this add a slide with the "Title slide" layout under layouts - and add your course title.
 
@@ -55,7 +57,7 @@ Once complete, you can incorporate slides into your course using the instruction
 
 
 
-## Themes for ITCR project (nonJHU users and JHU users):
+### Themes for ITCR project (nonJHU users and JHU users):
 
  - If you are not part of the [Johns Hopkins Data Science Lab](http://jhudatascience.org/), import the theme from this [template](https://docs.google.com/presentation/d/1lMNTlY8S21cNG4hL6NoOmXYZBQ30BtCQ4UdUJ7J_Wvs/edit?usp=sharing). Once you have done this add a slide with the ITN2 layout - and add your course title and any logos for your organization(s) that may be appropriate like so:
 
@@ -87,7 +89,7 @@ Please select the layout that looks like this for any images/content from outsid
 
 ![source_layout](https://docs.google.com/presentation/d/1-7UvgVq5tP1pasTEErUM3bJFH2fU_pilH6i6_81CCXU/export/png?id=1-7UvgVq5tP1pasTEErUM3bJFH2fU_pilH6i6_81CCXU&pageid=gcf0c1d8548_0_146)
 
- 
+
 Please update the text at the bottom to describe the source. If it is not from JHU, remove the JHU information.
 
 Also please type text describing the image in the notes section of the slide, this can be used to give visually impaired learners audio explanations of the images.
@@ -95,7 +97,7 @@ Also please type text describing the image in the notes section of the slide, th
 Once complete, you can incorporate slides into your course using the instructions in the [Adding images and graphics in text](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-images-and-graphics#adding-images-and-graphics-in-text) below.
 
 
-## Accessibility
+### Accessibility
 
 Each slide and image added to the courses needs to be accessible.
 There are two things to check for each slide:
@@ -105,7 +107,7 @@ There are two things to check for each slide:
 - [ ] The color palette choices of the slide are contrasted in a way that is friendly to those with color vision deficiencies.
 You can check this using [Color Oracle](https://colororacle.org/).
 
-## Adding images and graphics in text
+### Adding images and graphics in text
 
 All images should be included in your Google Slides with the captions we discussed above.
 To add images in the text in your Rmd, use the following function within an [R code chunk](https://bookdown.org/yihui/rmarkdown/r-code.html).
@@ -116,13 +118,13 @@ leanbuild::include_slide(<google_slide_url>)
 ```
 `````
 
-You can obtain the <google_slide_url> by viewing the slide with the image you want to add and copying the address from the browser search bar. 
+You can obtain the <google_slide_url> by viewing the slide with the image you want to add and copying the address from the browser search bar.
 
 ![Google slide url](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/slide_url.png)
 
 Also add notes (the same as the `fig.alt` text) to each slide in the google slide presentation describing the text or images of the slide to allow for the content to be accessible to vision impaired individuals, as this can be converted to audio. Note that you can't have any line breaks within the `fig.alt` text. If there are no line breaks the text should appear blue within the code chunk.
 
-The `echo=FALSE` ensures that the r code is hidden from your course, while the `out.width = "100%"` is used to size the image. We generally recommend going with larger images. 
+The `echo=FALSE` ensures that the r code is hidden from your course, while the `out.width = "100%"` is used to size the image. We generally recommend going with larger images.
 
 _You must define `fig.alt` in the code chunk options/parameters to pass to `knitr`._
 You can adjust the size(fig.hight, fig.width, out.width, out.height), alignment (fig.align), or caption (fig.cap) of the image you can use these arguments in the code chunk tag:  
@@ -137,7 +139,7 @@ Google Slides must be **public**. Share settings must be set to "Anyone on the i
 
 See [Chapter 2](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/02-chapter_of_course.Rmd) of the template course for examples.
 
-## Adding videos in text
+### Adding videos in text
 
 To add a youtube video to your Rmd files use the following:
 
@@ -156,7 +158,7 @@ Again, it is important to use the `echo=FALSE` option so that only the video is 
 
 See [Chapter 2](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/02-chapter_of_course.Rmd) of the template course for examples.
 
-## Adding embedded files to text
+### Adding embedded files to text
 
 Sometimes it is useful to include an embedded version of a website or file on a website, if there is a particularly important link and you don't want to rely on learners clicking the link.
 
@@ -181,7 +183,7 @@ knitr::include_url("https://carriewright11.github.io/stringr_RLadies/index.html"
 
 See [Chapter 2](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/02-chapter_of_course.Rmd) of the template course for examples.
 
-## Learning Objectives Formatting
+### Learning Objectives Formatting
 
 Each chapter should start with Learning objectives!
 You can use [this website](https://eclearn.emmanuel.edu/courses/1285497/pages/how-to-write-measurable-learning-objectives/) to help you craft learning objectives.

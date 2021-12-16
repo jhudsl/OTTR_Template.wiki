@@ -1,4 +1,5 @@
-## Use our template 
+## Start a new course
+
 1. In the upper right of the landing page for this repository, click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
 
 ![Where is the `Use this template` button?](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/template_button.png)
@@ -12,7 +13,7 @@
 
 We then recommend that you set up a project with RStudio and connect this with your repository on GitHub.
 
-If you are unfamiliar with GitHub, we recommend you go through these two chapters in our Reproducibility courses: 
+If you are unfamiliar with GitHub, we recommend you go through these two chapters in our Reproducibility courses:
 - [Why GitHub](https://jhudatascience.org/Reproducibility_in_Cancer_Informatics/making-your-project-open-source-with-github.html)
 - [Using GitHub](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/using-version-control-with-github.html)
 

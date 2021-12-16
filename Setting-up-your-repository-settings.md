@@ -1,4 +1,7 @@
-## Recommended repository settings:
+
+## Setting up your repository settings
+
+### Recommended repository settings:
 
 With your course repository set up, there are some settings recommended for development.
 
@@ -6,7 +9,7 @@ Using the issue guide checklist called `New Course - Set Repository Settings`, y
 
 ![Next issues checklist for repository settings](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/guides_issues_2.png)
 
-## Set up GitHub pages
+### Set up GitHub pages
 
 Go to `Settings` > `Pages`.
 
@@ -20,7 +23,7 @@ Go to `Settings` > `Pages`.
 
 ![Enforce HTTPS](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/change_https.png)
 
-## Set up branches
+### Set up branches
 
 Go to `Settings` > `Branches` and click `Add rule`. This is only possible if you have GitHub Pro, Team, or Enterprise access. We recommend seeing if your organization can give you access if you do not already have access. To get this access through your organization, you will need to transfer ownership of your repo to your organization. See [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository) about how to do this.
 
@@ -60,13 +63,13 @@ If you are a part of JHU DaSL then you can skip the next section and the issue a
 
 Otherwise, you will need to do the [next section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-GitHub-secrets) to set up Git Secrets.
 
-There is one more issue that you can do to get updates for template files. 
+There is one more issue that you can do to get updates for template files.
 ![one more issue](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/guides_issues_4.png)
 
 We recommend that you do this but it is optional.
 
 ![one more issue](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/issue_enroll.png)
 
- See [this section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Receiving-template-updates) to learn more about this or continue following along with the guide which will tell you how to set this up in a bit. 
+ See [this section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Receiving-template-updates) to learn more about this or continue following along with the guide which will tell you how to set this up in a bit.
 
 Note that you can comment and close the issues you finish if you click on the issue and scroll down to the comment field to add comments and click the `close issue` button if you are finished.

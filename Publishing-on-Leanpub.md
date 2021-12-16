@@ -1,3 +1,6 @@
+
+## Publishing on Leanpub
+
 The [_Leanpub template repository](https://github.com/jhudsl/DaSL_Course_Template_Leanpub) includes all of the files that you need to convert your Bookdown course that was set up from a DaSL_Course_Template_Bookdown to a [Leanpub](https://leanpub.com/) course with quizzes.
 
 These repositories are separate so that the quizzes and answers can be kept private.
@@ -112,7 +115,7 @@ To host your course on Leanpub follow these steps:
  - Click "Preview New Version"
  - Click `Create Preview` button
 
-If you have errors in your course (typically from a quiz formatting issue) the render will fail and you will need to fix your quizzes. Also note, that occasionally the preview might fail and you should just try again, as it will work the second time. This might be due to a lag in GitHub and Leanpub communicating. 
+If you have errors in your course (typically from a quiz formatting issue) the render will fail and you will need to fix your quizzes. Also note, that occasionally the preview might fail and you should just try again, as it will work the second time. This might be due to a lag in GitHub and Leanpub communicating.
 
  4) Once you are ready and you like your course, you can click the "Publish New Version" instead of "Preview New Version".
 
@@ -148,6 +151,6 @@ Additionally, the [`leanbuild`](https://github.com/jhudsl/leanbuild) package has
 
 ## Linking the _Bookdown repository to the _Leanpub repository
 
-`transfer-rendered-files.yml` is a Github action that will copy over the output `docs/` files rendered by Bookdown to a parallel `Leanpub` repository and it lives in the _Bookdown repository. 
+`transfer-rendered-files.yml` is a Github action that will copy over the output `docs/` files rendered by Bookdown to a parallel `Leanpub` repository and it lives in the _Bookdown repository.
 
 Once `build-all` is run, the `docs/` folder where the rendered files are place are copied over to the Leanpub repository and filed as a pull request.

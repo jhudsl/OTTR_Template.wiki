@@ -1,3 +1,5 @@
+## Publishing on Coursera
+
 Once your content has been largely developed you may want to add your course to Coursera.
 
 This guide was prepared specifically for those developing courses for the [ITN project](https://www.itcrtraining.org/) at Johns Hopkins University or other Coursera partner institutions. It reflects the needs and goals of ITN course developers. Coursera's Educator Resource Center is the authoritative source of documentation for using the Coursera platform.
@@ -139,9 +141,9 @@ Note that images and links are not currently supported in that conversion script
 
 But if the quiz uploads without issue, then click `Continue`.
 
-By default quizzes are set to `Practice Quiz` but you will need at least some of your quizzes to be used for Grading. 
-On the left side of quiz editing page, there's a drop down menu to select `Graded Quiz`. 
-Also in this location you can edit the estimated time it should take to complete the quiz (by default it is set to 15 minutes). 
+By default quizzes are set to `Practice Quiz` but you will need at least some of your quizzes to be used for Grading.
+On the left side of quiz editing page, there's a drop down menu to select `Graded Quiz`.
+Also in this location you can edit the estimated time it should take to complete the quiz (by default it is set to 15 minutes).
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/quiz-settings.png)
 
@@ -149,7 +151,7 @@ You also will want to assign the learning objectives that apply to this quiz. Yo
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/learning-obj-assigned.png)
 
-From here it will suggest the module's learning objectives. Click all that apply and then `Save`. 
+From here it will suggest the module's learning objectives. Click all that apply and then `Save`.
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/assign-learning-obj.png)
 
@@ -170,44 +172,44 @@ This will bring you to your version page.
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/versions.png)
 
-Underneath `Content`, on the left side bar, at the bottom, there is the `Programmed Messages`. 
+Underneath `Content`, on the left side bar, at the bottom, there is the `Programmed Messages`.
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/versions.png)
 
 At the very least you should add a `Welcome to the course` and a `Completion` programmed message.
-Click on each of these to edit them. Click `Preview` and then `Publish` to save your edits. 
+Click on each of these to edit them. Click `Preview` and then `Publish` to save your edits.
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/programmed-messages.png)
 
-Here are some templated messages to get you started: 
+Here are some templated messages to get you started:
 
 #### Welcome template message:
 ```
-Welcome to {Course Name} 
+Welcome to {Course Name}
 
-We hope this course will {What will they learn?} 
+We hope this course will {What will they learn?}
 
-To get the most out of the course {What do you advise?} 
+To get the most out of the course {What do you advise?}
 
 If you ever encounter any problems with the course, have questions or ideas, please let us know using this feedback form.
 ```
-Add a link to your feedback form by clicking the link icon. 
+Add a link to your feedback form by clicking the link icon.
 Click `Preview` and then `Publish` to save your edits.
 
-#### Completion template message: 
+#### Completion template message:
 ```
-Congratulations and thank you for completing {name of course}! 
+Congratulations and thank you for completing {name of course}!
 
 We hope this course has {What do you hope they learned}.
 
 If you have feedback about our course we'd greatly appreciate you filling out this form.
 ```
-Add a link to your feedback form by clicking the link icon. 
+Add a link to your feedback form by clicking the link icon.
 Click `Preview` and then `Publish` to save your edits.
 
 ## Grading formula
 
-For final grades in the course, you will need to set the Grading Formula. 
+For final grades in the course, you will need to set the Grading Formula.
 To get to this page, you can click on `Go to Course`. And on your main course page click `Edit Course` in the right corner.
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/edit-course-nav.png)
@@ -216,7 +218,7 @@ This will bring you to your version page.
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/versions.png)
 
-Now you can set the percentage that each module's assignments are worth in the course. 
+Now you can set the percentage that each module's assignments are worth in the course.
 
 ![](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/coursera_screenshots/grading-formula.png)
 
@@ -232,7 +234,6 @@ Module descriptions can be found right before learning objectives when you are e
 
 Add an image for your course and consider adding the following to polish your course:
 * Estimated workload
-* Skills 
+* Skills
 * Recommended background
 * Items students will learn
-

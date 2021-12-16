@@ -1,3 +1,6 @@
+
+## Adding Google analytics
+
 If you would like to add Google Analytics to track traffic to your course, you can do the following:
 
 1) Get a **Google Analytics account** (if you do not already have one): [https://analytics.google.com/analytics](https://analytics.google.com/analytics)
@@ -43,7 +46,7 @@ or this:
 
 7) **Rerender** your course by making a change to one of your chapter RMD files in a pull request and pushing and merging the pull request. This will cause new html files to be made for each chapter in the `docs` folder. The Google Analytics code should now be in each of the html files - you can check by searching for `Google Analytics`.
 
-8) Go back to [Google Analytics](https://analytics.google.com/analytics) and log in if you need to. 
+8) Go back to [Google Analytics](https://analytics.google.com/analytics) and log in if you need to.
 
 9) Check on the **Reports** button on the top of the far left icon menu. The icon looks like a bar chart. If you open up a browser window to your hosted course online, then you should see yourself as 1 user in the last 30 minutes.
 

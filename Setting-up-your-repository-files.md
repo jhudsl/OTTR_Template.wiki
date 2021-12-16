@@ -1,4 +1,6 @@
 
+## Setting up your repository files
+
 Now if you go to the `Issues` on GitHub for your course you will see issues filed that you can follow to set up the new course! Note that this may require you to wait a minute and refresh the page.
 
 ![Issues to Guide you through creating the course](https://raw.githubusercontent.com/jhudsl/DaSL_Course_Template_Bookdown/main/resources/screenshots/guides_issues.png)
@@ -33,7 +35,7 @@ Delete the `code_output` folder if you do not expect to have any code output (or
 
 Now, you can go through each of the other files listed in the checklist and make sure that the existing Rmd template files are changed to fit your course. Don't worry about adding the bulk of your content yet, you can do that later after you learn more about setting up your course, but this checklist will help you get started.
 
-There are `{}` in these files to get you started filling out information and should be deleted after you've filled them out. 
+There are `{}` in these files to get you started filling out information and should be deleted after you've filled them out.
 
 **Remember make your changes in a new branch to enable you to make pull requests with Git.** This will later be very important for the automated tasks that are part of the template. If you are unfamiliar with how to do a pull request, please see the [previous section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Start-a-new-course) about how to do this.
 
@@ -46,4 +48,3 @@ We will discuss how to get the spelling results and fix your file in a bit, but 
 
 
 Once this is done, you can start on the next issue guide checklist called `New Course - Set Repository Settings`. We will explain how with the [next section](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Setting-up-your-repository-settings).
-
