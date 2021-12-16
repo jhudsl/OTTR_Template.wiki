@@ -1,6 +1,6 @@
 - [Home](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki)
 
-# Online Tools for Training Resources - OTTR 
+# Online Tools for Training Resources - OTTR
 ## Getting started
 - [Getting started](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Getting-started)
 - [Content creation tips](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Content-creation-tips)
