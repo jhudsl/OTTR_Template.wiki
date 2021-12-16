@@ -3,13 +3,13 @@
 - If you encounter any problems or have ideas for improvements to this template repository or this getting started guide, please [file an issue here](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/issues/new/choose)! Your feedback is very much appreciated. 
 
 ### Recommended background information
-- If you are not familiar with Git and Github, we recommend going through these chapters from our Reproducibility courses for quick orientation: 
+- If you are not familiar with **Git and Github**, we recommend going through these chapters from our Reproducibility courses for quick orientation: 
   - [Why GitHub](https://jhudatascience.org/Reproducibility_in_Cancer_Informatics/making-your-project-open-source-with-github.html)
   - [Using GitHub](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/using-version-control-with-github.html)
 
-- If you aren't familiar with markdown files [this is a nice introduction](https://www.markdownguide.org/getting-started/).  
+- If you aren't familiar with **markdown** [this is a nice introduction](https://www.markdownguide.org/getting-started/).  
 
-- For information on RMarkdown files (a variation of a markdown file that we use here): [RStudio has their lessons here](https://rmarkdown.rstudio.com/lesson-1.html). 
+- For information on **RMarkdown** (a variation of a markdown file that we use here): [RStudio has their lessons here](https://rmarkdown.rstudio.com/lesson-1.html). 
 
 ## How to contribute
 
