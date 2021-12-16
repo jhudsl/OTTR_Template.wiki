@@ -26,7 +26,7 @@ _If you have any questions about the implications of any of these updates or fil
 ### How to tailor incoming sync changes:  
 
 Upon a new release, a pull request is automatically filed to any repositories that are added to the [sync.yml file](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/blob/main/.github/sync.yml).
-**Carefully review the latest [release notes](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Release-Notes) and the `Files changed` tab of the sync PR.** And again, tag @cansavvy with any questions.  
+**Carefully review the latest [release notes](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Release-Notes) and the `Files changed` tab of the sync PR.** And again, tag `@cansavvy` with any questions.  
 
 It might be that you want some of the changes from the PR but not all of them.
 Each file that is updated in a sync PR is updated in its own commit.
