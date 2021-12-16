@@ -1,3 +1,5 @@
+# 24 {.unlisted .unnumbered}
+
 ## Using Docker
 
 Particularly for courses that involve running example code, it's highly recommended that you use a Docker image for development to maintain software version consistency across course developers.

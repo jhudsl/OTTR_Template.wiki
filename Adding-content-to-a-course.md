@@ -1,3 +1,4 @@
+# 3 {.unlisted .unnumbered}
 
 ## Adding content to a course
 

@@ -1,3 +1,5 @@
+# 6 {.unlisted .unnumbered}
+
 ## Content creation tips
 
 Creating course content is not always as straightforward as it may seem. Here we provide you with some tips about how to stay focused and write content that is useful for your intended audience.
