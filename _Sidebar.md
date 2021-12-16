@@ -20,7 +20,7 @@
 - [Generate docx output](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Generate-docx-output)
 
 ## Platform specific set up
-- [Choosing between platforms](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Choosing-publishing-platform(s))
+- [Choosing between platforms](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Choosing-publishing-platforms)
 - [Publishing with Bookdown](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-with-Bookdown)
 - [Publishing on Leanpub](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-on-Leanpub)
 - [Publishing on Coursera](https://github.com/jhudsl/DaSL_Course_Template_Bookdown/wiki/Publishing-on-Coursera)
