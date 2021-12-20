@@ -51,7 +51,7 @@ After you submit a pull request if you haven't already done so, you will see sev
 
 These checks will do important things like:
 *  check that the all the urls actually take learners somewhere
-*  check that the code is styled using the `stylr` package
+*  check that the code is styled using the `styler` package
 *  check that the spelling is correct using the `spelling` package
 *  create previews of the rendered versions of the course
 
