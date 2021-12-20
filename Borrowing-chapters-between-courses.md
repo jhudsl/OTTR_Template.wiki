@@ -10,7 +10,7 @@ To borrow a chapter from another course, create an `.Rmd` as you normally would,
 
 Then, wherever you would like the borrowed chapter to appear, put an R chunk with this:
 
-````
+````{r, eval = FALSE}
 ```{r, echo = FALSE, results='asis'}
 cow::borrow_chapter(
   doc_path = "02-chapter_of_course.Rmd",
@@ -26,7 +26,7 @@ Note that this chunk cannot be run interactively, just include it in your Rmd an
 
 If for some reason you would like a local file incorporated, just leave off the repo_name argument and `cow::borrow_chapter()` will look for the chapter locally:
 
-````
+````{r, eval = FALSE}
 ```{r, echo = FALSE, results='asis'}
 cow::borrow_chapter(
   doc_path = "02-chapter_of_course.Rmd"
@@ -38,7 +38,7 @@ cow::borrow_chapter(
 
 If you are borrowing from a course in a private repository, you will need to supply [GitHub personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) using a `git_pat` argument like this:
 
-````
+````{r, eval = FALSE}
 ```{r, echo = FALSE, results='asis'}
 cow::borrow_chapter(
   doc_path = "02-chapter_of_course.Rmd",
@@ -52,7 +52,7 @@ cow::borrow_chapter(
 
 If you want to change the title you can use an option `remove_h1` to remove the title from the incoming borrowed chapter.
 
-````
+````{r, eval = FALSE}
 
 # A new title
 
@@ -65,6 +65,6 @@ cow::borrow_chapter(
 )
 ```
 
-Some new words after the borrowed chapter content. 
+Some new words after the borrowed chapter content.
 
 ````
