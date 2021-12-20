@@ -1,4 +1,3 @@
-# Getting Started
 
 - Please take a look at the [code of conduct](https://github.com/jhudsl/OTTR_Template/blob/main/code_of_conduct.md).
 

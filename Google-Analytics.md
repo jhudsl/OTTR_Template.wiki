@@ -1,6 +1,4 @@
 
-# Adding Google analytics
-
 If you would like to add Google Analytics to track traffic to your course, you can do the following:
 
 1) Get a **Google Analytics account** (if you do not already have one): [https://analytics.google.com/analytics](https://analytics.google.com/analytics)

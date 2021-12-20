@@ -1,6 +1,4 @@
 
-# Setting up your repository files
-
 Now if you go to the `Issues` on GitHub for your course you will see issues filed that you can follow to set up the new course! Note that this may require you to wait a minute and refresh the page.
 
 ![Issues to Guide you through creating the course](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues.png)

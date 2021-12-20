@@ -1,6 +1,4 @@
 
-# Setting up your repository settings
-
 ### Recommended repository settings:
 
 With your course repository set up, there are some settings recommended for development.
@@ -24,6 +22,8 @@ Go to `Settings` > `Pages`.
 ![Enforce HTTPS](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/change_https.png)
 
 ### Set up branches
+
+\* Don't set these settings right away! Wait a few minutes after starting your repository.
 
 Go to `Settings` > `Branches` and click `Add rule`. This is only possible if you have GitHub Pro, Team, or Enterprise access. We recommend seeing if your organization can give you access if you do not already have access. To get this access through your organization, you will need to transfer ownership of your repo to your organization. See [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository) about how to do this.
 

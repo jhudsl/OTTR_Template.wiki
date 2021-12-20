@@ -1,6 +1,4 @@
 
-# Setting up GitHub secrets
-
 The GitHub actions that this repository uses needs three GitHub secrets set up if you are not a part of the `jhudsl` organization.
 
 It's important that these are set up and named exactly what they are below in order for GitHub actions to work correctly.

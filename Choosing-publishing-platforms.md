@@ -1,4 +1,3 @@
-# Platform specific set up
 
 ## Choosing publishing platforms
 

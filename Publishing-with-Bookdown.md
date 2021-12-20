@@ -1,4 +1,3 @@
-# Publishing with Bookdown
 
 Bookdown is published using Github pages which you can set up [following the set up repository instructions](https://github.com/jhudsl/OTTR_Template/wiki/Starting-a-new-course-with-this-template#set-up-github-pages).
 

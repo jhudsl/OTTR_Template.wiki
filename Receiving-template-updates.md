@@ -1,4 +1,3 @@
-# Receiving template updates
 
 This original course template: https://github.com/jhudsl/OTTR_Template is always a work in progress.
 We are working on adding more features and smoothing out bugs as we go (this is also why [your feedback is greatly appreciated](https://github.com/jhudsl/OTTR_Template/issues/new/choose)).

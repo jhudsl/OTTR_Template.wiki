@@ -1,4 +1,3 @@
-# Changing title and style
 
 ### Changing title
 

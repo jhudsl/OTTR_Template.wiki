@@ -1,6 +1,4 @@
 
-# Spell check
-
 Github actions will automatically [run a spell check on all Rmds](https://github.com/jhudsl/OTTR_Template/blob/main/.github/workflows/style-and-sp-check.yml) whenever a pull request to the `main` branch is filed.
 Depending on your preference, you may find it easier to spell check manually on your local computer before pushing to Github.
 
@@ -25,3 +23,14 @@ You can run spell check locally by calling the script from the top of the reposi
 ```
 Rscript scripts/spell-check.R
 ```
+
+### Ignoring URLs
+
+If you want to write out a URL without having to add it to the spell check dictionary, you can style the URL as inline code by adding single back ticks, and it will be ignored by spell check:
+
+Example:
+
+```
+Visit [`example.com`](https://www.example.com) now.
+```
+Visit [`example.com`](https://www.example.com) now.

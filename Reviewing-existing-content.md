@@ -1,4 +1,3 @@
-# How to contribute to [ITN](https://www.itcrtraining.org/) courses
 
 ## Reviewing existing content
 

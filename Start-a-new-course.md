@@ -1,4 +1,3 @@
-# Start a new course
 
 1. In the upper right of the landing page for this repository, click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
 

@@ -1,4 +1,3 @@
-# Finishing touches
 
 ## Set up feedback method
 

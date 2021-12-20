@@ -1,6 +1,3 @@
-# Automation info and set up
-
-# How to set up and customize GitHub actions robots
 
 Here's a summary of the Github actions set up in this repository.
 

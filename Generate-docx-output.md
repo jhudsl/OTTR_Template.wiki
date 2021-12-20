@@ -1,4 +1,3 @@
-# Setting up docx rendering
 
 You might want your course available for download as a docx. For example, you might be running a "train-the-trainer" workshop where trainees don't feel comfortable using Github to edit the lessons for their own use.
 
