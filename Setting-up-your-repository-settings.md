@@ -6,7 +6,7 @@ To this end, you need to add the `jhudsl-robot` as a collaborator on your reposi
 In your repository, go to your `Settings` > `Collaborators & Teams` and click on `Add people`. 
 In the pop up window, search for and add `jhudsl-robot`. 
 
-<img src="https://github.com/jhudsl/OTTR_Template/raw/main/resources/screenshots/add-jhudsl-robot.png" width = 200>
+<img src="https://github.com/jhudsl/OTTR_Template/raw/main/resources/screenshots/add-jhudsl-robot.png" width = 400>
 
 Choose the `write` option then click `Add jhudsl-robot to this repository`. 
 
