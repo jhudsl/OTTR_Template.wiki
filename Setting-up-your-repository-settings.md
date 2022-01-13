@@ -10,8 +10,6 @@ In the pop up window, search for and add `jhudsl-robot`.
 
 Choose the `write` option then click `Add jhudsl-robot to this repository`. 
 
-
-
 ## Recommended repository settings
 
 With your course repository set up, there are some settings recommended for development.
