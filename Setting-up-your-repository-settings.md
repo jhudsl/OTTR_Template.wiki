@@ -1,5 +1,13 @@
+### Add jhudsl-robot as a collaborator
 
-### Recommended repository settings:
+The [Github actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) in this repository need permissions to fully function. 
+To this end, you need to add the `jhudsl-robot` as a collaborator on your repository with write permissions. 
+
+In your repository, go to your `Settings` > `Collaborators & Teams` and click on `Add people`. 
+In the pop up window, search for and add `jhudsl-robot`. 
+Choose the `write` option then click `Add jhudsl-robot to this repository`. 
+
+## Recommended repository settings
 
 With your course repository set up, there are some settings recommended for development.
 
