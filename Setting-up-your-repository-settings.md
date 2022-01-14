@@ -1,4 +1,5 @@
 ### Add jhudsl-robot as a collaborator
+\*Note that if your course is in the `jhudsl` organization, this is unnecessary. 
 
 The [Github actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) in this repository need permissions to fully function. 
 To this end, you need to add the `jhudsl-robot` as a collaborator on your repository with write permissions. 
