@@ -81,6 +81,10 @@ about.md
 ```
 Note that any `.md` files with an `#` in front of the name in the `Book.txt` file will be ignored by Leanpub. We have included an example of this in the `Book.txt` file.  
 
+See an [example quiz here](https://github.com/jhudsl/OTTR_Quizzes/blob/main/quizzes/quiz_ch1.md) Note that you cannot have two quizzes with the same `quiz_id`. 
+
+Additionally, when using a `choose-answers` question, you must provide a number that is at least as much as the number of mandatory `m)` and correct `C)` answers.
+
 ## Leanpub rendering
 
 For convenience purposes the leanbuild package can do most of the formatting of links and etc for you (so long as you followed the formatting prescribed by the [`Setting up images` section of this Wiki](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-images-and-graphics).
