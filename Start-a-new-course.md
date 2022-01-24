@@ -7,8 +7,7 @@
 
 ![Creating new course repository](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/creating_new_course_repo.png)
 
-
-3. Clone the repository
+3. Your course must be set to `public` for Github actions to work. 
 
 We then recommend that you set up a project with RStudio and connect this with your repository on GitHub.
 
