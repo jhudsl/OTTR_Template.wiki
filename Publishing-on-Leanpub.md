@@ -62,6 +62,8 @@ Do NOT change them in your _Quizzes repository, otherwise your OTTR_Template cou
 
 ## Setting up quizzes
 
+Quizzes should only live and be edited in a repository made from the [OTTR_Quizzes repository](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-on-Leanpub#how-to-use-these-repositories). 
+
 See and copy this [template quiz](https://github.com/jhudsl/OTTR_Quizzes/blob/main/quizzes/quiz_ch1.md) to get started.
 All quizzes need to be written in the Markua format. Refer to their [documentation](https://leanpub.com/markua/read#leanpub-auto-quizzes-and-exercises) (but note that it is sometimes vague or out of date).
 The example question types in the template are ones that are verified to work.
