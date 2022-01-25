@@ -171,7 +171,7 @@ Additionally, the [`leanbuild`](https://github.com/jhudsl/leanbuild) package has
    - [ ] `Require status checks to pass before merging` box is checked.
      - [ ] Underneath that `Require branches to be up to date before merging` box is checked.
 
-- [ ] This repo has been enrolled in [automatic updates from the original template](#receiving-automatic-mechanic-updates-from-the-original-template).
+- [ ] This repo has been enrolled in [automatic updates from the original template](https://github.com/jhudsl/OTTR_Template/wiki/Receiving-template-updates).
 
 - [ ] Your Book.txt file is up to date. 
 
