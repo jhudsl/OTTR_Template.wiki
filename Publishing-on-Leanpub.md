@@ -57,10 +57,12 @@ In order to link your _Quizzes and OTTR_Template course repositories (so you onl
 
 The GitHub actions that are responsible for content transfer is in the `.gihub/workflows/` folder and called [`transfer-rendered-files.yml`](https://github.com/jhudsl/OTTR_Template/blob/main/.github/workflows/transfer-rendered-files.yml)
 
+Once `build-all` is run, the `docs/` folder where the rendered files are place are copied over to the Leanpub repository and filed as a pull request. When you are sure that you want the changes from your main `OTTR_Template` repository, you can merge that pull request. 
+
 Note if you haven't set a [GH_PAT git secret](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets) and you are not a part of `jhudsl` organization, you will need to set that by following [these instructions](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets).
 
 _Note that any content changes to non-quiz material needs to be done your course's Bookdown repository!
-Do NOT change them in your _Quizzes repository, otherwise your OTTR_Template course course will not be updated._
+Do NOT change them in your _Quizzes repository, otherwise your `OTTR_Template` course will not be updated._
 
 ## Setting up quizzes
 
@@ -102,14 +104,14 @@ Leanpub is specific about how quizzes should be formatted and it won't create a 
 - For choose-answers questions, use `C)` for correct answers `m)` for mandatory incorrect answers and  `o)` for optional incorrect answers.
 - Check that the question and quiz attributes used are attributes recognized by Leanpub.
 
-Upon merging to the `main` branch, a GitHub action will automatically run that will use the `leanbuild` package to check that your quiz conforms to these rules. It will fail if any of these are broken. 
+Upon merging to the `main` branch, a GitHub action will automatically run that will use the `leanbuild` package to check that your quiz conforms to these rules. It will fail if any of these are broken. To check if the rendering happened successfully, go to the main page of your `_Quizzes` repository, go to `Actions` and the `Render and publish Leanpub` workflow. It will show a green check mark on the most recent run if it ran successfully. If there's a red `x` you can click on the title of the run to investigate what went wrong.
 
 ## Leanpub rendering
 
 The `leanbuild` package can do most of the formatting of links and etc for you (so long as you followed the formatting prescribed by the [`Setting up images` section of this Wiki](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-images-and-graphics).
 
-Github actions in this repository will attempt to do the Bookdown to Leanpub conversions for you by running `leanbuild::bookdown_to_leanpub()` function at the top of the repository.
-You can also run this command manually if you wish.
+Github actions in this repository will attempt to do the Bookdown to Leanpub conversions for you by running `leanbuild::bookdown_to_leanpub()` function at the top of the repository. 
+To check if the rendering happened successfully, go to the main page of your `_Quizzes` repository, go to `Actions` and the `Render and publish Leanpub` workflow. It will show a green check mark on the most recent run if it ran successfully. If there's a red `x` you can click on the title of the run to investigate what went wrong.
 
 If you encounter issues with the `leanbuild` package, please file an issue on its [Github repository](https://github.com/jhudsl/leanbuild/issues).
 
@@ -138,8 +140,6 @@ To host your course on Leanpub follow these steps:
 
 If you have errors in your course (typically from a quiz formatting issue) the render will fail and you will need to fix your quizzes. Also note, that occasionally the preview might fail and you should just try again, as it will work the second time. This might be due to a lag in GitHub and Leanpub communicating.
 
- 4) Once you are ready and you like your course, you can click the "Publish New Version" instead of "Preview New Version".
-
 ## Converting quizzes from Leanpub to Coursera format
 
 [See more instructions on how to port a course made from these templates to Coursera](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-on-Courseraa).
@@ -160,18 +160,19 @@ Additionally, the [`leanbuild`](https://github.com/jhudsl/leanbuild) package has
 
 ## Setting up the _Quizzes repository checklist:
 
+- [ ] A [`GH_PAT` has been set in the `_Quizzes` repository's GithHub secrets](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets). 
+
+- [ ] [Your Leanpub course as been created on Leanpub](#hosting-your-course-on-leanpub) 
+  - [ ] Writing mode in this course is set to `GitHub` and your main OTTR_Template repository is linked. 
+
 - [ ] Repository is created and set to `private`.
  - [ ] `main` branch has been set up:
    - [ ] `Require pull request reviews before merging` box is checked.
    - [ ] `Require status checks to pass before merging` box is checked.
      - [ ] Underneath that `Require branches to be up to date before merging` box is checked.
 
- - [ ] [This course's Leanpub has been set up](#hosting-your-course-on-leanpub)
-
 - [ ] This repo has been enrolled in [automatic updates from the original template](#receiving-automatic-mechanic-updates-from-the-original-template).
 
-## Linking the OTTR_Template course repository to the _Quizzes repository
+- [ ] Your Book.txt file is up to date. 
 
-`transfer-rendered-files.yml` is a Github action that will copy over the output `docs/` files rendered by Bookdown to a parallel `Leanpub` repository and it lives in the OTTR_Template course repository.
-
-Once `build-all` is run, the `docs/` folder where the rendered files are place are copied over to the Leanpub repository and filed as a pull request.
+- [ ] The [`leanbuild::bookdown_to_leanpub()` ran successfully](#leanpub-rendering). 
