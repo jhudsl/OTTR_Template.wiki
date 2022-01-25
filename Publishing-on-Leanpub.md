@@ -1,8 +1,10 @@
 
 The [_Quizzes template repository](https://github.com/jhudsl/OTTR_Quizzes) includes all of the files that you need to convert your Bookdown course that was set up from a OTTR_Template to a [Leanpub](https://leanpub.com/) course with quizzes.
-
 These repositories are separate so that the quizzes and answers can be kept private.
-If you haven't created a OTTR_Template course repository for your course [template repository's getting started section Wiki](https://github.com/jhudsl/OTTR_Template/wiki/Getting-started) and start there.
+
+The [`leanbuild` package](https://github.com/jhudsl/leanbuild) does the handling and automatic conversion from your main `OTTR_Template` repository to a rendered version that is ready for Leanpub. 
+
+If you haven't created a `OTTR_Template` course repository for your course [template repository's getting started section Wiki](https://github.com/jhudsl/OTTR_Template/wiki/Getting-started) and start there.
 
 <img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=geb00d6af62_0_0" width="500" height="500"/>
 
@@ -109,7 +111,7 @@ The `leanbuild` package can do most of the formatting of links and etc for you (
 Github actions in this repository will attempt to do the Bookdown to Leanpub conversions for you by running `leanbuild::bookdown_to_leanpub()` function at the top of the repository.
 You can also run this command manually if you wish.
 
-If you encounter issues with the leanbuild package, please file an issue on its [Github repository](https://github.com/jhudsl/leanbuild/issues).
+If you encounter issues with the `leanbuild` package, please file an issue on its [Github repository](https://github.com/jhudsl/leanbuild/issues).
 
 ## Hosting your course on Leanpub  
 
