@@ -93,7 +93,36 @@ See an [example quiz here](https://github.com/jhudsl/OTTR_Quizzes/blob/main/quiz
 
 ### Quiz formatting 'rules' from Leanpub 
 
-Leanpub is specific about how quizzes should be formatted and it won't create a preview if any question or quiz doesn't follow these rules. You can use `choose-answers` option which will randomize the multiple choices or you can use a standard quiz question that doesn't randomize. 
+Leanpub is specific about how quizzes should be formatted and it won't create a preview if any question or quiz doesn't follow these rules. 
+At this time, two types of questions are supported. (Short answers are not yet supported by our checks but will be added in the future).
+
+##### Standard multiple choice: 
+
+The answer choices are not randomized. And it looks like this: 
+```
+? A question is here
+a) A wrong answer
+B) A correct answer has a capital letter
+c) A wrong answer
+d) A wrong answer
+```
+
+##### Choose answers
+You can use `choose-answers` option which will randomize the multiple choices or you can use a standard quiz question that doesn't randomize. 
+The notation for the answer choices are: `C)` for correct answers `m)` for mandatory incorrect answers and  `o)` for optional incorrect answers.
+
+Note that the number given for the number of answers has to be at least equal to the number of correct and mandatory incorrect answers listed. 
+
+Here's an example: 
+```
+{choose-answers: 4}
+? A question is here
+C) The correct answer is signified with a capital C
+m) A mandatory incorrect answer 
+m) A mandatory incorrect answer
+o) An optional incorrect answer
+o) An optional incorrect answer
+```
 
 - Quizzes start and end with the {quiz} and {\quiz} tags.
 - Don't have exclamation points or colons in answers.
