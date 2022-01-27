@@ -23,6 +23,7 @@
 - [Publishing with Bookdown](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-with-Bookdown)
 - [Publishing on Leanpub](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-on-Leanpub)
 - [Publishing on Coursera](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-on-Coursera)
+- [Making quizzes private (Leanpub and Coursera)](https://github.com/jhudsl/OTTR_Template/wiki/Making-quizzes-private)
 
 ## Automation info and set up
 - [GitHub actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots)
