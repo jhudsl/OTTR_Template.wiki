@@ -109,7 +109,7 @@ o) An optional incorrect answer
 o) An optional incorrect answer
 ```
 
-Upon merging to the `main` branch, a GitHub action will automatically run that will use the `leanbuild` package to check that your quiz conforms to these rules. It will fail if any of these are broken. To check if the rendering happened successfully, go to the main page of your `_Quizzes` repository, go to `Actions` and the `Render and publish Leanpub` workflow. It will show a green check mark on the most recent run if it ran successfully. If there's a red `x` you can click on the title of the run to investigate what went wrong.
+Upon merging to the `main` branch, a GitHub action will automatically run `check-quizzes.yml` that will use the `leanbuild` package to check that your quiz conforms to these rules. It will report the quiz formatting errors on your pull request should there be any problems. 
 
 ### Leanpub quiz formatting 'rules'
 
