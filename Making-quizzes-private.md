@@ -1,6 +1,6 @@
 
 
-If you prefer that your quizzes and the answers remain hidden, you can use a companion OTTR_Quizzes repository to store them. 
+If you prefer that your quizzes and the answers remain hidden, you can use a companion [OTTR_Quizzes](https://github.com/jhudsl/OTTR_Quizzes) repository to store them. 
 
 <img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=geb00d6af62_0_0" width="500" height="500"/>
 
