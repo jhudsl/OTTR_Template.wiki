@@ -6,6 +6,12 @@ These converted files are stored in the `manuscript` folder. As a general rule, 
 
 Note that if you wish your quizzes and their answers to remain hidden, there is a bit more set up involved with this process and you will need to create a separate private OTTR_Quizzes repository to store these quizzes. [Start with these instructions first if you want your quizzes and answers to be hidden.](https://github.com/jhudsl/OTTR_Template/wiki/Making-quizzes-private)
 
+## Leanpub rendering
+
+The `leanbuild` package can do most of the formatting of links and etc for you (so long as you followed the formatting prescribed by the [`Setting up images` section of this Wiki](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-images-and-graphics).
+
+Github actions in this repository will attempt to do the Bookdown to Leanpub conversions for you by running `leanbuild::bookdown_to_leanpub()` function at the top of the repository. 
+
 ### Setting up Leanpub-related GitHub actions
 
 When you are ready to begin publishing to Leanpub, you will want to turn on a few Github Actions that are included in the template but by default, turned off. 
@@ -14,6 +20,34 @@ When you are ready to begin publishing to Leanpub, you will want to turn on a fe
 - [ ] Uncomment the trigger noted in your `.github/workflows/check-quizzes.yml` file
 
 File a pull request with these changes and merge these to main. 
+When you file a pull request, the quiz formatting will be checked automatically and reported on in a link on a comment in your pull request. 
+
+If you encounter issues with the `leanbuild` package, please file an issue on its [Github repository](https://github.com/jhudsl/leanbuild/issues).
+
+## Hosting your course on Leanpub  
+
+To host your course on Leanpub follow these steps:  
+
+1) Make a Leanpub account here: https://leanpub.com/ if you don't already have one.   
+
+2) Start a course  
+ - Click on the 3 line menu button  
+ - Click the author tab on the far left
+ - Click Courses
+ - Click the text that says `create a new course`
+ - Fill out all the necessary information
+ - Select using Git and GitHub (if you work with us at JHU there is a different protocol and additional settings you need to set which you should follow - [see this document](https://docs.google.com/document/d/18UQicXwf8d25ayKGF2BrinvRgB_R2ToVn5EDOUcxyoc/edit?usp=sharing) )
+ - press the `add to plan` button
+
+ 3) Preview a new version
+ - Click on the 3 line menu button
+ - Click the author tab on the far left
+ - Click Courses
+ - Click on your course name/icon
+ - Click "Preview New Version"
+ - Click `Create Preview` button
+
+If you have errors in your course (typically from a quiz formatting issue) the render will fail and you will need to fix your quizzes. Also note, that occasionally the preview might fail and you should just try again, as it will work the second time. This might be due to a lag in GitHub and Leanpub communicating.
 
 ## Setting up quizzes 
 
@@ -39,7 +73,7 @@ Note that any `.md` files with an `#` in front of the name in the `Book.txt` fil
 
 See an [example quiz here](https://github.com/jhudsl/OTTR_Quizzes/blob/main/quizzes/quiz_ch1.md) Note that you cannot have two quizzes with the same `quiz_id`. 
 
-### Quiz formatting 'rules' from Leanpub 
+### Leanpub quizzes 
 
 Leanpub is specific about how quizzes should be formatted and it won't create a preview if any question or quiz doesn't follow these rules. 
 Our GitHub action for checking quizzes (In file, `.github/workflows/check-quizzes.yml`) will print out a list of errors for you which you can retrieve from a pull request comment that is automatically printed. This check is only run when changes are made to the `quizzes/`. 
@@ -73,6 +107,10 @@ o) An optional incorrect answer
 o) An optional incorrect answer
 ```
 
+Upon merging to the `main` branch, a GitHub action will automatically run that will use the `leanbuild` package to check that your quiz conforms to these rules. It will fail if any of these are broken. To check if the rendering happened successfully, go to the main page of your `_Quizzes` repository, go to `Actions` and the `Render and publish Leanpub` workflow. It will show a green check mark on the most recent run if it ran successfully. If there's a red `x` you can click on the title of the run to investigate what went wrong.
+
+### Leanpub quiz formatting 'rules'
+
 - Quizzes start and end with the {quiz} and {\quiz} tags.
 - Don't have exclamation points or colons in answers.
 - Make sure there's at least one right answer. 
@@ -81,42 +119,6 @@ o) An optional incorrect answer
 - The number of choose answers is at least as big as the number of mandatory and correct answers listed. 
 - For choose-answers questions, use `C)` for correct answers `m)` for mandatory incorrect answers and  `o)` for optional incorrect answers.
 - Check that the question and quiz attributes used are attributes recognized by Leanpub.
-
-Upon merging to the `main` branch, a GitHub action will automatically run that will use the `leanbuild` package to check that your quiz conforms to these rules. It will fail if any of these are broken. To check if the rendering happened successfully, go to the main page of your `_Quizzes` repository, go to `Actions` and the `Render and publish Leanpub` workflow. It will show a green check mark on the most recent run if it ran successfully. If there's a red `x` you can click on the title of the run to investigate what went wrong.
-
-## Leanpub rendering
-
-The `leanbuild` package can do most of the formatting of links and etc for you (so long as you followed the formatting prescribed by the [`Setting up images` section of this Wiki](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-images-and-graphics).
-
-Github actions in this repository will attempt to do the Bookdown to Leanpub conversions for you by running `leanbuild::bookdown_to_leanpub()` function at the top of the repository. 
-To check if the rendering happened successfully, go to the main page of your `_Quizzes` repository, go to `Actions` and the `Render and publish Leanpub` workflow. It will show a green check mark on the most recent run if it ran successfully. If there's a red `x` you can click on the title of the run to investigate what went wrong.
-
-If you encounter issues with the `leanbuild` package, please file an issue on its [Github repository](https://github.com/jhudsl/leanbuild/issues).
-
-## Hosting your course on Leanpub  
-
-To host your course on Leanpub follow these steps:  
-
-1) Make a Leanpub account here: https://leanpub.com/ if you don't already have one.   
-
-2) Start a course  
- - Click on the 3 line menu button  
- - Click the author tab on the far left
- - Click Courses
- - Click the text that says `create a new course`
- - Fill out all the necessary information
- - Select using Git and GitHub (if you work with us at JHU there is a different protocol and additional settings you need to set which you should follow - [see this document](https://docs.google.com/document/d/18UQicXwf8d25ayKGF2BrinvRgB_R2ToVn5EDOUcxyoc/edit?usp=sharing) )
- - press the `add to plan` button
-
- 3) Preview a new version
- - Click on the 3 line menu button
- - Click the author tab on the far left
- - Click Courses
- - Click on your course name/icon
- - Click "Preview New Version"
- - Click `Create Preview` button
-
-If you have errors in your course (typically from a quiz formatting issue) the render will fail and you will need to fix your quizzes. Also note, that occasionally the preview might fail and you should just try again, as it will work the second time. This might be due to a lag in GitHub and Leanpub communicating.
 
 ## Converting quizzes from Leanpub to Coursera format
 
