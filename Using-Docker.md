@@ -111,15 +111,17 @@ When you've added a package to the Dockerfile, you'll need to check that it buil
 
 First create a GITHUB token file by making a token and copying a pasting it into a plain text file named `docker/git_token.txt`.
 
-Then you'll need to rebuild the docker image using this command:
+Then you'll need to rebuild the docker image using this command (first move into the docker directory):
 ```
-docker build -f docker/Dockerfile . -t jhudsl/course_template
+docker build -f Dockerfile . -t jhudsl/course_template
 ```
+
 If it fails, often the issue is a missing dependency.
-Take a look at the error messages and see if you can determine the issue with some Googling.
+Take a look at the error messages and see if you can determine the issue with some Googling. Also be sure that all your directories and files are named correctly.
+
 
 Once it builds successfully, you should file a PR with your Dockerfile changes.
-Once the changes are accepted and merged, we'll need to push the updated image to Dockerhub using:
+Once the changes are accepted and merged, we'll need to push the updated image to Dockerhub using (make sure that the tag does not have upper case characters):
 
 ```
 docker push jhudsl/<TAG_FOR_COURSE>
