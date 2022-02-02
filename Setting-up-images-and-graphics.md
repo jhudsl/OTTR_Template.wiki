@@ -5,9 +5,9 @@ This also allows you to make videos of your slides that can be added to your cou
 Each Rmd with images that is a part of your Bookdown needs to have this chunk at the beginning so that images are stored properly for Leanpub conversion:
 
 ````{markdown}
-`r ''````{r, include=FALSE}
-`r ''`leanbuild::set_knitr_image_path()
-`r ''````
+`r ````{r, include=FALSE}
+`r `leanbuild::set_knitr_image_path()
+`r ````
 ````
 
 Next, import the appropriate theme (see [this video](https://youtu.be/pNbwF263yY8) for assistance):
