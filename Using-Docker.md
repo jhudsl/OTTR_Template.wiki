@@ -105,7 +105,7 @@ RUN pip3 install \
     "somepackage==0.1.0"
 ```
 
-#### Rebuilding the Docker image
+#### Locally Rebuilding the Docker image
 
 When you've added a package to the Dockerfile, you'll need to check that it builds successfully before including it in a pull request.
 
