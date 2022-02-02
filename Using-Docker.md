@@ -44,14 +44,6 @@ docker run -it -v %CD%:/home/rstudio -e PASSWORD=<CHOOSE_PASSWORD> -p 8787:8787 
 Do not close this window, but you can minimize it.
 Open up a new command line window and run the command: `docker ps`, you should see a container is up and running!
 
-In a web browser navigate to the following to get to an RStudio that is ran from your Docker container.
-
-```
-localhost:8787
-```
-
-To log in, you'll need to use `rstudio` as the username and whatever password you put for `<CHOOSE_PASSWORD>` in the above command.
-
 _Couple other handy Docker commands:_
 
 - To stop your Docker container, run `docker ps` to obtain the docker container ID.
@@ -61,6 +53,16 @@ Then you can run either `docker image rm <IMAGE_ID>`.
 - If you really need to clear out space, you can follow this [StackOverflow post](https://stackoverflow.com/questions/44785585/docker-how-to-delete-all-local-docker-images) on how to remove all images and all containers.  
 
 For more info on how to use Docker, they have very [extensive documentation here](https://docs.docker.com/).
+
+#### Optionally run RStudio from the docker container
+
+In a web browser navigate to the following to get to an RStudio that is run from your Docker container.
+
+```
+localhost:8787
+```
+
+To log in, you'll need to use `rstudio` as the username and whatever password you put for `<CHOOSE_PASSWORD>` in the above command.
 
 ### Starting a new Docker image
 
