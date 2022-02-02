@@ -116,7 +116,7 @@ RUN pip3 install \
 
 When you've added a package to the Dockerfile, you'll need to check that it builds successfully before including it in a pull request.
 
-First create a GITHUB token file by making a token and copying a pasting it into a plain text file named `docker/git_token.txt`. (Make sure you do not push this to github and that you delete it after testing your docker image build!)
+First create a GITHUB token file by making a token and copying a pasting it into a plain text file named `docker/git_token.txt`. (_**Make sure you do not push this to github and that you delete it after testing your docker image build!**_)
 
 Then you'll need to rebuild the docker image using this command (first move into the docker directory):
 
