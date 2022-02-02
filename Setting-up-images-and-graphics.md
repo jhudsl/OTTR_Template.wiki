@@ -6,7 +6,7 @@ Each Rmd with images that is a part of your Bookdown needs to have this chunk at
 
 ````{markdown}
 ```{r, include=FALSE}
-```leanbuild::set_knitr_image_path()
+leanbuild::set_knitr_image_path()
 ```
 ````
 
