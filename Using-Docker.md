@@ -105,7 +105,7 @@ RUN pip3 install \
     "somepackage==0.1.0"
 ```
 
-#### Locally Rebuilding the Docker image
+#### Locally Testing Rebuilding the Docker image
 
 When you've added a package to the Dockerfile, you'll need to check that it builds successfully before including it in a pull request.
 
@@ -126,15 +126,25 @@ Once it builds successfully, run the above command with the new name for your do
 ```
 docker build -f Dockerfile . -t jhudsl/<TAG_FOR_COURSE>
 ```
+#### Locally Pushing the Docker image
 
-You should then file a PR with your Dockerfile changes.
-Once the changes are accepted and merged, we'll need to push the updated image to Dockerhub using (make sure that the tag does not have upper case characters):
+Next we will need to push the updated image to Dockerhub using (make sure that the tag does not have upper case characters):
 
 ```
 docker push jhudsl/<TAG_FOR_COURSE>
 ```
 
-When you file a pull request, the Dockerfile build will be tested automatically by the [GitHub actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots).
+#### Setting up the Docker Build Test Workflow
+
+Next, we will want to update the workflow file called `docker_build_test.yml` in the  `.github/workflows/` directory. We need to change the name of the docker image to reflect the image tag we just created. 
+
+Thus start a new branch so that you can submit a new pull request with your changes.
+
+Then in the `docker_build_test.yml` file of the `.github/workflows/` directory, search and replace `jhudsl/course_template` with your docker image tag.
+
+Push the pull request and merge it with the main branch. 
+
+Now, when you file a pull request, the Dockerfile build for your docker image will be tested automatically by the [GitHub actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots).
 
 The Github actions that this repository uses needs four Github secrets set up if you are not a part of the `jhudsl` organization.
 
