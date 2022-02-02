@@ -22,7 +22,7 @@ docker pull jhudsl/course_template
 ```
 
 This pulls the course_template image from Docker Hub and copies it to your computer.
-It will be placed in your local collection of Docker images, managed by Docker (not in your pwd).
+It will be placed in your local collection of Docker images, managed by Docker (not in your pwd). If you get an error, it may be because you forgot to have your Docker desktop running... see above.
 
 To use the Docker image associated with the course template, first navigate to the the top of this GitHub repository.
 Now you can start up the Docker container using the command below.
@@ -81,7 +81,11 @@ Try to keep things in alphabetical order where possible.
 
 #### Template commands for adding packages to the Dockerfile
 
+##### CRAN Packages: 
+
 For R packages installed from CRAN, you can add to the running vector list of R packages.
+
+##### Bioconductor Packages:
 
 To add an R package from Bioconductor, you can follow this kind of format:
 
@@ -91,6 +95,7 @@ RUN Rscript -e "options(warn = 2); BiocManager::install( \
     'newpackagename')
 
 ```
+##### GitHub Packages:
 
 To add an R package from GitHub you can add a line that follows this general format (need a comma and space):
 
@@ -98,6 +103,8 @@ To add an R package from GitHub you can add a line that follows this general for
 RUN Rscript --vanilla install_github.R \
   --packages "jhudsl/didactr, jhudsl/leanbuild, <NEW_PACKAGE>" \
 ```
+
+##### Python Packages:
 
 To add a Python package, you will need to add pip3 to install Python packages using this format:
 ```  
