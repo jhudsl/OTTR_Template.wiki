@@ -10,15 +10,15 @@ To set up these repository secrets, on your repository's main GitHub page, go to
 For each new secret, click the `New repository secret` button and set each as follows, clicking `Add secret` as you fill each in appropriately:  
 
 _Name: `GH_PAT`_:  
-*If you are a part of `jhudsl` organization you do not need to set these.
+*If you are a part of `jhudsl` organization you do not need to set this.
 For `value`: Create a personal access token [following these instructions](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token#creating-a-token). Underneath `Select scopes`, check both `repo` and `workflow`.
 Then copy the PAT and save as the value.
 
 ### Dockerhub related secrets
 
-Note these are not required if Docker update GitHub actions are not turned on.
+* Note these are not required if Docker update GitHub actions are not turned on.
 [Read these instructions about how to set up a Docker image for your repository](#about-customizing-render-bookdownyml-also-called-build-all).
-*If you are a part of `jhudsl` organization or do not need a customized Docker image to render your content then you do not need to worry about setting these
+*If you are a part of `jhudsl` organization or do not need a customized Docker image to render your content then you do not need to worry about setting these.
 
 These secrets must be set to Dockerhub login information for an account that has write access to the image you are using for the repository. 
 
