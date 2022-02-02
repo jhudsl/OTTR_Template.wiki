@@ -159,7 +159,7 @@ It's important that these are set up and named exactly what they are below in or
 
 See [Github Actions section](#github-actions) for how you can customize Github actions which can change the necessity of these secrets.  
 
-![Github secrets](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/git-secret.png)
+![Github secrets](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/git-secrets.png)
 
 To set up these repository secrets, on your repository's main Github page, go to `Settings` and scroll down to see `Secrets` on the left side menu bar.
 
