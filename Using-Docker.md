@@ -69,7 +69,7 @@ Should you find that your course needs additional packages beyond what's include
 1) You need to uncomment the Docker image update [following these instructions](#for-a-course-that-will-need-changes-to-docker-image).  
 2) You'll need to set up a Dockerhub account and set up Dockerhub secrets [following these instructions](#dockerhub-related-secrets).   
 
-To start up a new Docker image for your new course, you can start with the Dockerfile in this repository and add the additional packages you need using the tips in the next section, but you'll need to change the tag.
+To start up a new Docker image for your new course, you can start with the Dockerfile in this repository and add the additional packages you need using the tips in the next section, but you'll need to change the tag (more on that below).
 
 If you wish to keep the Docker image underneath the Dockerhub `jhudsl` organization account, you'll need to be granted access to that organization -- contact one of the `jhudsl` team to have them add you.
 
@@ -112,6 +112,7 @@ When you've added a package to the Dockerfile, you'll need to check that it buil
 First create a GITHUB token file by making a token and copying a pasting it into a plain text file named `docker/git_token.txt`.
 
 Then you'll need to rebuild the docker image using this command (first move into the docker directory):
+
 ```
 docker build -f Dockerfile . -t jhudsl/course_template
 ```
@@ -120,7 +121,13 @@ If it fails, often the issue is a missing dependency.
 Take a look at the error messages and see if you can determine the issue with some Googling. Also be sure that all your directories and files are named correctly.
 
 
-Once it builds successfully, you should file a PR with your Dockerfile changes.
+Once it builds successfully, run the above command with the new name for your docker image make sure that the tag does not have upper case characters):
+
+```
+docker build -f Dockerfile . -t jhudsl/<TAG_FOR_COURSE>
+```
+
+You should then file a PR with your Dockerfile changes.
 Once the changes are accepted and merged, we'll need to push the updated image to Dockerhub using (make sure that the tag does not have upper case characters):
 
 ```
