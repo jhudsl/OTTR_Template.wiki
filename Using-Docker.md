@@ -153,14 +153,10 @@ Thus start a new branch so that you can submit a new pull request with your chan
 
 Then in each of the above listed files (`docker-build-test.yml`, `render-bookdown.yml` and `render-preview.yml`)  search and replace `jhudsl/course_template` with your docker image tag.
 
-
 Push the pull request and merge it with the main branch. 
 
 Now, when you file a pull request, the Dockerfile build for your docker image will be tested automatically by the [GitHub actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots).
 
-The Github actions that this repository uses needs four Github secrets set up if you are not a part of the `jhudsl` organization.
-
-It's important that these are set up and named exactly what they are below in order for Github actions to work correctly.
 
 See [Github Actions section](#github-actions) for how you can customize Github actions which can change the necessity of these secrets.  
 
