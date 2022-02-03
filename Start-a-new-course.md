@@ -1,4 +1,6 @@
 
+Upon creating your repository, issues for getting your course started will be automatically filed in your repository. Go to `Issues` and you can follow them along to get set up. 
+
 ### 1. Create a repository from this template
 
 In the upper right of the landing page for this repository, click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
@@ -40,15 +42,7 @@ To give them permission for all the actions, you need to set a GitHub secret. Go
 - For `value`: Create a personal access token [following these instructions](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token#creating-a-token). Underneath `Select scopes`, check both `repo` and `workflow`.
 Then copy the PAT and save as the value. Your Github actions should all be able to run smoothly now. 
 
-#### 7. Set up your repository's settings
-
-With your course repository set up, there are some settings recommended for development.
-
-Issues for getting your course started will be automatically filed in your repository. Go to `Issues` and you can follow them along to get set up. 
-
-<img src=https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues_2.png width=500>
-
-#### 8. Set up GitHub pages
+### 7. Set up GitHub pages
 
 Go to `Settings` > `Pages`.
 
@@ -62,7 +56,7 @@ Go to `Settings` > `Pages`.
 
 ![Enforce HTTPS](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/change_https.png)
 
-### 9. Set up branch rules
+### 8. Set up branch rules
 
 \* Don't set these settings right away! Wait a few minutes after starting your repository.
 
@@ -85,7 +79,7 @@ _Make sure branches are updated_:
 
 After setting up these new branch items, click `Create` and `Save changes`.
 
-### 10. Enroll your repository for OTTR updates 
+### 9. Enroll your repository for OTTR updates 
 
 This original course template: https://github.com/jhudsl/OTTR_Template is always a work in progress.
 We are working on adding more features and smoothing out bugs as we go (this is also why [your feedback is greatly appreciated](https://github.com/jhudsl/OTTR_Template/issues/new/choose)).
