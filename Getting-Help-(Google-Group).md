@@ -3,7 +3,7 @@ You can always start a discussion on the [Discussions](https://github.com/jhudsl
 To join the Google Group:
 
 - Go to [https://groups.google.com/g/jhudsl](https://groups.google.com/g/jhudsl).
-- Click "Ask to join group". You will need to be signed in to a Google account.
+- Click "Ask to join group". You need to be signed in to a Google account.
 - You will be prompted for some information, such as your display name and your subscription preference. We recommend subscribing to "Combined updates" to avoid flooding your inbox, but you can always change this later.
 
 To start a discussion:
