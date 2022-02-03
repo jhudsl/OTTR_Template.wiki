@@ -1,11 +1,11 @@
 # Online Tools for Training Resources - OTTR
 ## Getting started
 - [Getting started](https://github.com/jhudsl/OTTR_Template/wiki/Getting-started)
-- [Content creation tips](https://github.com/jhudsl/OTTR_Template/wiki/Content-creation-tips)
 - [Start a new course!](https://github.com/jhudsl/OTTR_Template/wiki/Start-a-new-course)
 - [Set up your repository files](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-your-repository-files)
 - [Set up your repository settings](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-your-repository-settings)
 - [Set up GitHub secrets (*outside JHU users only*)](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets)
+- [Content creation tips](https://github.com/jhudsl/OTTR_Template/wiki/Content-creation-tips)
 - [Adding content](https://github.com/jhudsl/OTTR_Template/wiki/Adding-content-to-a-course)
 - [About pull request review](https://github.com/jhudsl/OTTR_Template/wiki/About-pull-request-review)
 - [Setting up images and videos](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-images-and-graphics)
