@@ -3,7 +3,6 @@
 - [Getting started](https://github.com/jhudsl/OTTR_Template/wiki/Getting-started)
 - [Start a new course!](https://github.com/jhudsl/OTTR_Template/wiki/Start-a-new-course)
 - [Start editing course files](https://github.com/jhudsl/OTTR_Template/wiki/Start-editing-your-course)
-- [Set up GitHub secrets (*outside JHU users only*)](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets)
 - [Content creation tips](https://github.com/jhudsl/OTTR_Template/wiki/Content-creation-tips)
 - [Setting up images and videos](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-images-and-graphics)
 
