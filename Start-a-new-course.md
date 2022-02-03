@@ -87,13 +87,23 @@ After setting up these new branch items, click `Create` and `Save changes`.
 
 ### 10. Enroll your repository for OTTR updates 
 
-There is one more issue that you can do to get updates for template files.
-![one more issue](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues_4.png)
+This original course template: https://github.com/jhudsl/OTTR_Template is always a work in progress.
+We are working on adding more features and smoothing out bugs as we go (this is also why [your feedback is greatly appreciated](https://github.com/jhudsl/OTTR_Template/issues/new/choose)).
 
-We recommend that you do this but it is optional.
+When updates are made to files that aren't specific to the course content but instead run checks and other processes in the original repository, pull requests are filed automatically to any downstream repositories made from this template.
 
-![one more issue](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/issue_enroll.png)
+**To enroll in these automatic update pull requests, the new course's repository name will need to be added to [this file in the original template](https://github.com/jhudsl/OTTR_Template/edit/main/.github/sync.yml)**
 
-See [this section](https://github.com/jhudsl/OTTR_Template/wiki/Receiving-template-updates) to learn more about this or continue following along with the guide which will tell you how to set this up in a bit.
+- Use [this link to edit the file](https://github.com/jhudsl/OTTR_Template/edit/main/.github/sync.yml).
+- Add your repository's name where it says `#NEW REPO HERE#`, being careful to indent the same amount as the other repositories listed.
+![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/edit-sync.yml.png)
+- Choose `Create a new branch for this commit and start a pull request.` Name the branch what you like.
+![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/add-repo-sync.png)
+- Name the commit `Add new repository to sync`
+- Click `Propose changes`.
+- Write a short pull request description describing that you are adding a new repository to the sync.yml file.
+- Click `Create Pull Request`
+- Request `@cansavvy` as a reviewer.
 
-Note that you can comment and close the issues you finish if you click on the issue and scroll down to the comment field to add comments and click the `close issue` button if you are finished.
+If the your new course doesn't need some of the functionality of these files or you find the automatic bothersome, you can feel free to use [this guide](https://github.com/marketplace/actions/repo-file-sync-action#sync-the-same-files-to-multiple-repositories) to tailor which files you want updates for.
+_If you have any questions about the implications of any of these updates or files, please tag `@cansavvy`._
