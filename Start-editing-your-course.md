@@ -115,6 +115,10 @@ After you click on `Compare & pull request` you'll be taken to a screen where yo
 
 Congrats! You've just opened a pull request!
 
+With your pull request open, the series of OTTR GitHub actions checks will commence! They will print out reports in comments on your pull request. 
+
+If you need more information on failed GitHub actions you can scroll to the bottom of your pull request where the status of the checks are shown and click on `Details` for more information. If you are unsure what the error message means and have trouble addressing it, please [file an issue on the OTTR_Template repository to get help](https://github.com/jhudsl/OTTR_Template/issues/new?assignees=cansavvy&labels=bug&template=course-template-problem-report.md).
+
 For more on [what to put in this pull request's description you can read this chapter](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/engaging-in-code-review---as-an-author.html)
 
 To summarize, this is what this workflow looks like:
@@ -131,5 +135,3 @@ To summarize, this is what this workflow looks like:
 - [First Week on GitHub](https://lab.github.com/githubtraining/first-week-on-github)
 - [GitHub docs about creating a Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 - [Making a Pull Request](https://www.atlassian.com/git/tutorials/making-a-pull-request)
-
-
