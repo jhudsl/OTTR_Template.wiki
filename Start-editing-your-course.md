@@ -129,7 +129,7 @@ To summarize, this is what this workflow looks like:
 - [Intro to GitHub](https://lab.github.com/githubtraining/introduction-to-github)
 - [First Day on GitHub](https://lab.github.com/githubtraining/first-day-on-github)
 - [First Week on GitHub](https://lab.github.com/githubtraining/first-week-on-github)
-- [GitHub docs about creating a Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
+- [GitHub docs about creating a Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 - [Making a Pull Request](https://www.atlassian.com/git/tutorials/making-a-pull-request)
 
 
