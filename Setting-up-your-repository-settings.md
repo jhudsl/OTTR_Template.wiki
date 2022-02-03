@@ -73,18 +73,15 @@ After you submit a pull request if you haven't already done so, you will see sev
 
 
 These checks will do important things like:
-*  check that the all the urls actually take learners somewhere
-*  check that the code is styled using the `styler` package
-*  check that the spelling is correct using the `spelling` package
-*  create previews of the rendered versions of the course
-
+* Check that the all the urls actually take learners somewhere
+* Check that the code is styled using the `styler` package
+* Check that the spelling is correct using the `spelling` package
+* Create previews of the rendered versions of the course
+* Check the formatting of any quizzes
 
 See the [Github Actions page](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for more details on these.
 
-
 If you are a part of JHU DaSL then you can skip the next section and the issue about GitHub secrets and start adding more content!
-
-Otherwise, you will need to do the [next section](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets) to set up Git Secrets.
 
 There is one more issue that you can do to get updates for template files.
 ![one more issue](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues_4.png)
@@ -93,6 +90,6 @@ We recommend that you do this but it is optional.
 
 ![one more issue](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/issue_enroll.png)
 
- See [this section](https://github.com/jhudsl/OTTR_Template/wiki/Receiving-template-updates) to learn more about this or continue following along with the guide which will tell you how to set this up in a bit.
+See [this section](https://github.com/jhudsl/OTTR_Template/wiki/Receiving-template-updates) to learn more about this or continue following along with the guide which will tell you how to set this up in a bit.
 
 Note that you can comment and close the issues you finish if you click on the issue and scroll down to the comment field to add comments and click the `close issue` button if you are finished.
