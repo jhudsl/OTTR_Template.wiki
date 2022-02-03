@@ -115,7 +115,7 @@ After you click on `Compare & pull request` you'll be taken to a screen where yo
 
 Congrats! You've just opened a pull request!
 
-In an upcoming chapter we will discuss what information you should put in this pull request description to make it pertinent for yourself and whoever reviews your pull request.
+For more on [what to put in this pull request's description you can read this chapter](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/engaging-in-code-review---as-an-author.html)
 
 To summarize, this is what this workflow looks like:
 
