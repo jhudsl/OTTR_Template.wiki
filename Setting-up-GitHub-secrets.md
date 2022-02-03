@@ -9,8 +9,10 @@ To set up these repository secrets, on your repository's main GitHub page, go to
 
 For each new secret, click the `New repository secret` button and set each as follows, clicking `Add secret` as you fill each in appropriately:  
 
-_Name: `GH_PAT`_:  
+### Github token
 *If you are a part of `jhudsl` organization you do not need to set this.
+
+_Name: `GH_PAT`_:  
 For `value`: Create a personal access token [following these instructions](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token#creating-a-token). Underneath `Select scopes`, check both `repo` and `workflow`.
 Then copy the PAT and save as the value.
 
