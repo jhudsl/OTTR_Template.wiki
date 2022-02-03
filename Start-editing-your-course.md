@@ -115,6 +115,8 @@ After you click on `Compare & pull request` you'll be taken to a screen where yo
 
 Congrats! You've just opened a pull request!
 
+### Checks on the pull requests
+
 With your pull request open, the series of OTTR GitHub actions checks will commence! They will print out reports in comments on your pull request. 
 
 If you need more information on failed GitHub actions you can scroll to the bottom of your pull request where the status of the checks are shown and click on `Details` for more information. If you are unsure what the error message means and have trouble addressing it, please [file an issue on the OTTR_Template repository to get help](https://github.com/jhudsl/OTTR_Template/issues/new?assignees=cansavvy&labels=bug&template=course-template-problem-report.md).
