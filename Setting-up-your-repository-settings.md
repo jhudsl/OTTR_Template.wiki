@@ -11,6 +11,17 @@ In the pop up window, search for and add `jhudsl-robot`.
 
 Choose the `write` option then click `Add jhudsl-robot to this repository`. 
 
+## Set up your Github Personal access token
+
+The OTTR robots need permissions to run some of the actions. You only need to do this once as an organization (if this course is under `jhudsl` you don't need to do this step). 
+
+To give them permission for all the actions, you need to set a GitHub secret. Go to `Settings` > `Secrets` and scroll down to `organization secrets` or you can set this for each repository by creating a repository secret. 
+
+`New repository secret` button. Under name you must use `GH_PAT`:  
+
+For `value`: Create a personal access token [following these instructions](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token#creating-a-token). Underneath `Select scopes`, check both `repo` and `workflow`.
+Then copy the PAT and save as the value. Your Github actions should all be able to run smoothly now. 
+
 ## Recommended repository settings
 
 With your course repository set up, there are some settings recommended for development.
