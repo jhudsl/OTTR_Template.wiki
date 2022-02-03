@@ -109,3 +109,7 @@ When updates are made to files that aren't specific to the course content but in
 
 If the your new course doesn't need some of the functionality of these files or you find the automatic bothersome, you can feel free to use [this guide](https://github.com/marketplace/actions/repo-file-sync-action#sync-the-same-files-to-multiple-repositories) to tailor which files you want updates for.
 _If you have any questions about the implications of any of these updates or files, please tag `@cansavvy`._
+
+
+Your repository is all set up and you are ready to start editing your course and adding content! [Follow the next section's instructions here](https://github.com/jhudsl/OTTR_Template/wiki/Start-editing-your-course)
+
