@@ -1,6 +1,8 @@
 
 Particularly for courses that involve running example code, it's highly recommended that you use a Docker image for development to maintain software version consistency across course developers.
 
+## Using the jhudsl/course_template Docker image 
+
 If your course doesn't require any additional packages to run, then you do not need to set up Docker locally but [this Docker image: jhudsl/course_template](https://hub.docker.com/repository/docker/jhudsl/course_template) will run and re-render all of your changes as you add them.
 
 If you are new to Docker, you may find it helpful to read this [introduction to Docker](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/launching-a-docker-image.html).
@@ -54,7 +56,7 @@ Then you can run either `docker image rm <IMAGE_ID>`.
 
 For more info on how to use Docker, they have very [extensive documentation here](https://docs.docker.com/).
 
-#### Optionally run RStudio from the docker container
+#### Optionally run RStudio from the Docker container
 
 In a web browser navigate to the following to get to an RStudio that is run from your Docker container.
 
@@ -64,24 +66,60 @@ localhost:8787
 
 To log in, you'll need to use `rstudio` as the username and whatever password you put for `<CHOOSE_PASSWORD>` in the above command.
 
-### Starting a new Docker image
+## Starting a new Docker image
 
 Should you find that your course needs additional packages beyond what's included in the template, you should probably start a new Docker image and you'll need to do two things to get this going:
 
-1) You need to uncomment the Docker image update [following these instructions](#for-a-course-that-will-need-changes-to-docker-image).  
-2) You'll need to set up a Dockerhub account and set up Dockerhub secrets [following these instructions](#dockerhub-related-secrets).   
+1) Create a [Dockerhub account](https://hub.docker.com/signup) if you don't have one. 
+2) Create a new Docker image on your Dockerhub account. [Follow these instructions if you don't know how to do that](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/launching-a-docker-image.html).
+3) [Set up Dockerhub secrets in your repository or organization](#set-dockerhub-related-secrets).   
+4) [Update the Github actions workflows accordingly](#updating-workflows-for-new-docker-image).
+5) [Create a edit the Dockerfile in your repository](#modifying-the-dockerfile-for-a-new-image).
 
 To start up a new Docker image for your new course, you can start with the Dockerfile in this repository and add the additional packages you need using the tips in the next section, but you'll need to change the tag (more on that below).
 
-If you wish to keep the Docker image underneath the Dockerhub `jhudsl` organization account, you'll need to be granted access to that organization -- contact one of the `jhudsl` team to have them add you.
+### Set Dockerhub related secrets
 
-### Adding packages to the Dockerfile
+Note these are not required if [Docker update Github actions are not turned on](#about-customizing-render-bookdownyml-also-called-build-all).
+*If you are a part of `jhudsl` organization you do not need to set these.
 
-If you find you need a new package to run the code you are adding, you'll need to add the package to the `docker/Dockerfile`.
+_Name: `DOCKERHUB_USERNAME`_:  
+For `value`: put your login username for https://hub.docker.com/
 
-Try to keep things in alphabetical order where possible.
+_Name: `DOCKERHUB_TOKEN`_:   
+For `value`: put an access token for Dockerhub.
+You can create this by following [these instructions](https://docs.docker.com/docker-hub/access-tokens/#create-an-access-token).
+
+### Updating workflows for new Docker image
+
+If you will need to make any change to the Docker image specific to the course you are working on, in the file `.github/render-bookdown.yml` you should uncomment the
+`###### START OF DOCKER UPDATE CHUNK` up to the part that says `###### END OF DOCKER UPDATE CHUNK`.
+
+Next, we will want to update some workflow files located within the `.github/workflows/` directory called `docker-build-test.yml`, the file called `render-bookdown.yml`, and the file called `render-preview.yml`. 
+
+We need to change the name of the docker image to reflect the image tag we just created, so that our new docker image is used in our automations instead of the template docker image to render the previews of our course, to render the bookdown version of the course, and for testing new builds of the docker image. 
+
+Thus start a new branch so that you can submit a new pull request with your changes.
+
+Then in each of the above listed files (`docker-build-test.yml`, `render-bookdown.yml` and `render-preview.yml`)  search and replace `jhudsl/course_template` with your docker image tag.
+
+Push the pull request and merge it with the main branch. 
+
+Now, when you file a pull request, the Dockerfile build for your docker image will be tested automatically by the [GitHub actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots).
+
+### Modifying the Dockerfile for a new image
+
+[Read this chapter for instructions on how to modify Docker images](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/modifying-a-docker-image.html)
+
+You will probably want to create your Docker image by using the `jhudsl/course_template` as your base. In your course's repository's Dockerfile, delete everything and start with this line to build on to the docker image: 
+
+```
+FROM jhudsl/course_template
+```
 
 #### Template commands for adding packages to the Dockerfile
+
+This section gives you the basics on what it looks like to add new packages to your new Docker image. 
 
 ##### CRAN Packages: 
 
@@ -114,80 +152,39 @@ RUN pip3 install \
     "somepackage==0.1.0"
 ```
 
-#### Locally Testing Rebuilding the Docker image
+### Testing a modified Docker image
 
-When you've added a package to the Dockerfile, you'll need to check that it builds successfully before including it in a pull request.
+[Read this chapter for instructions on how to modify Docker images](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/modifying-a-docker-image.html)
+
+When you've added a package to the Dockerfile, you may want to check that it builds successfully before it's added to your repository. You can include changes to your Dockerfile in a pull request which will trigger an automatic testing of building it. 
+
+[Read this chapter for more tips on how to modify Docker images](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/modifying-a-docker-image.html)
+
+OR
+
+If you prefer to test it locally, then you can follow these steps.
 
 First create a GITHUB token file by making a token and copying a pasting it into a plain text file named `docker/git_token.txt`. (_**Make sure you do not push this to github and possibly delete it after testing your docker image build!**_)
 
 Then you'll need to rebuild the docker image using this command (first move into the docker directory):
 
 ```
-docker build -f Dockerfile . -t jhudsl/course_template
+docker build -f Dockerfile . -t docker_image_tag
 ```
 
 If it fails, often the issue is a missing dependency.
 Take a look at the error messages and see if you can determine the issue with some Googling. Also be sure that all your directories and files are named correctly.
-
 
 Once it builds successfully, run the above command with the new name for your docker image make sure that the tag does not have upper case characters):
 
 ```
 docker build -f Dockerfile . -t jhudsl/<TAG_FOR_COURSE>
 ```
-#### Locally Pushing the Docker image
+#### Pushing the Docker image
 
-Next we will need to push the updated image to Dockerhub using (make sure that the tag does not have upper case characters):
+Locally, you can push your updated image to Dockerhub using (make sure that the tag does not have upper case characters):
 
 ```
 docker push jhudsl/<TAG_FOR_COURSE>
 ```
-
-#### Updating Workflows for New Docker Image
-
-Next, we will want to update some workflow files located within the `.github/workflows/` directory called `docker-build-test.yml`, the file called `render-bookdown.yml`, and the file called `render-preview.yml`. 
-
-We need to change the name of the docker image to reflect the image tag we just created, so that our new docker image is used in our automations instead of the template docker image to render the previews of our course, to render the bookdown version of the course, and for testing new builds of the docker image. 
-
-Thus start a new branch so that you can submit a new pull request with your changes.
-
-Then in each of the above listed files (`docker-build-test.yml`, `render-bookdown.yml` and `render-preview.yml`)  search and replace `jhudsl/course_template` with your docker image tag.
-
-Push the pull request and merge it with the main branch. 
-
-Now, when you file a pull request, the Dockerfile build for your docker image will be tested automatically by the [GitHub actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots).
-
-
-See [Github Actions section](#github-actions) for how you can customize Github actions which can change the necessity of these secrets.  
-
-![Github secrets](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/git-secrets.png)
-
-To set up these repository secrets, on your repository's main Github page, go to `Settings` and scroll down to see `Secrets` on the left side menu bar.
-
-For each new secret, click the `New repository secret` button and set each as follows, clicking `Add secret` as you fill each in appropriately:  
-
-_Name: `GH_PAT`_:  
-*If you are a part of `jhudsl` organization you do not need to set these.
-For `value`: Create a personal access token [following these instructions](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token#creating-a-token). Underneath `Select scopes`, check both `repo` and `workflow`.
-Then copy the PAT and save as the value.
-
-## For a course that will need changes to Docker image
-
-If you know for sure that the course you are working on will never require Docker updates -- this may be the case if the course doesn't any interactive code as a part of the material, you can delete the Docker updating chunk or keep it commented out.
-
-However, if you will need to make any change to the Docker image specific to the course you are working on, in the file `.github/render-bookdown.yml` you should uncomment the
-`###### START OF DOCKER UPDATE CHUNK` up to the part that says `###### END OF DOCKER UPDATE CHUNK`.
-
-This will require you to set up the [Github secrets for Docker](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets#dockerhub-related-secrets) (see next section).
-
-## Dockerhub related secrets
-
-Note these are not required if [Docker update Github actions are not turned on](#about-customizing-render-bookdownyml-also-called-build-all).
-*If you are a part of `jhudsl` organization you do not need to set these.
-
-_Name: `DOCKERHUB_USERNAME`_:  
-For `value`: put your login username for https://hub.docker.com/
-
-_Name: `DOCKERHUB_TOKEN`_:   
-For `value`: put an access token for Dockerhub.
-You can create this by following [these instructions](https://docs.docker.com/docker-hub/access-tokens/#create-an-access-token).
+OR if you prefer to have this done online, you can go to your course's GitHub repository, go to `Actions` and then to `Test build of Dockerfile`. Click on `run workflow` type in `true` underneath `Push to Dockerhub?`. Then click `Run`. If your Dockerfile builds an image successfully it will automatically be pushed to Dockerhub. 
