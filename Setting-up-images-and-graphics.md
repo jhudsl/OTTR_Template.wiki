@@ -8,7 +8,7 @@ If you are unfamiliar with [how R Markdown code chunks work, read this](https://
 
 ````{markdown}
 ```{r, include=FALSE}
-leanbuild::set_knitr_image_path()
+ottr::set_knitr_image_path()
 ```
 ````
 
@@ -115,7 +115,7 @@ To add images in the text in your Rmd, use the following function within an [R c
 
 ````markdown
 ```{r, fig.alt="Alternative text", echo = FALSE, outwidth = "100%"}
-leanbuild::include_slide(<google_slide_url>)
+ottr::include_slide(<google_slide_url>)
 ```
 ````
 
