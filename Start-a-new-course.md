@@ -94,7 +94,9 @@ When updates are made to files that aren't specific to the course content but in
 
 **To enroll in these automatic update pull requests, the new course's repository name will need to be added to [this file in the original template](https://github.com/jhudsl/OTTR_Template/edit/main/.github/sync.yml)**
 
-- Use [this link to edit the file](https://github.com/jhudsl/OTTR_Template/edit/main/.github/sync.yml).
+- Got to the respective file: `.github/sync.yml` of the OTTR template repository you created your repository from: 
+    - [This file for the main OTTR_Template updates](https://github.com/jhudsl/OTTR_Template/blob/main/.github/sync.yml)
+    - [This file for the OTTR_Quizzes updates](https://github.com/jhudsl/OTTR_Quizzes/blob/main/.github/sync.yml)
 - Add your repository's name where it says `#NEW REPO HERE#`, being careful to indent the same amount as the other repositories listed.
 ![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/edit-sync.yml.png)
 - Choose `Create a new branch for this commit and start a pull request.` Name the branch what you like.
