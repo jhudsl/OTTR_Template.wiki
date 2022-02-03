@@ -1,106 +1,99 @@
 
-1. In the upper right of the landing page for this repository, click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
+#### 1. Create a repository from this template
+
+In the upper right of the landing page for this repository, click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
 
 ![Where is the `Use this template` button?](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/template_button.png)
 
-2. Name your repository and fill in a short description.
+#### 2. Name your repository and fill in a short description.
 
 ![Creating new course repository](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/creating_new_course_repo.png)
 
-3. Your course must be set to `public` for Github actions to work. 
+#### 3. Your course must be set to `public` for Github actions to work. 
 
-We then recommend that you set up a project with RStudio and connect this with your repository on GitHub.
+#### 4. Set up a Git client
 
-If you are unfamiliar with GitHub, we recommend you go through these two chapters in our Reproducibility courses:
-- [Why GitHub](https://jhudatascience.org/Reproducibility_in_Cancer_Informatics/making-your-project-open-source-with-github.html)
-- [Using GitHub](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/using-version-control-with-github.html)
+If you do not have a method of working with Git already it is recommended you use a git client to help you manage your branches more easily. Install [GitKraken](https://www.gitkraken.com/) for a handy way to manage your course locally. 
 
-<details> <summary> Click here to see more using RStudio for use with Git version control. </summary>
+#### 5. Add jhudsl-robot as a collaborator
 
-First, to create a new project in RStudio, select File > New Project.
-![Make a new project](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/new_project.png)
+\*You can skip this step if your course is in the `jhudsl` organization.
 
-Select a directory for your course to live. We suggest a new directory.
+The [Github actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) in this repository need permissions to fully function. 
+To this end, you need to add the `jhudsl-robot` as a collaborator on your repository with write permissions. 
 
-![Select a directory for your new project](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/select_directory.png)
+In your repository, go to your `Settings` > `Collaborators & Teams` and click on `Add people`. 
+In the pop up window, search for and add `jhudsl-robot`. 
 
-Select `New Project` for project type.
+<img src="https://github.com/jhudsl/OTTR_Template/raw/main/resources/screenshots/add-jhudsl-robot.png" width = 400>
 
-![Select project type](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/project_type.png)
+Choose the `write` option then click `Add jhudsl-robot to this repository`. 
 
-If creating a new directory for your project, name the new directory and decide where it should be.
+#### 6. Set up your Github Personal access token
 
-![New Project Directory](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/project_directory.png)
+The OTTR robots need permissions to run some of the actions. You only need to do this once as an organization (if this course is under `jhudsl` you don't need to do this step). 
 
+To give them permission for all the actions, you need to set a GitHub secret. Go to `Settings` > `Secrets` and scroll down to `organization secrets` or you can set this for each repository by creating a repository secret. 
 
-Go back to your new GitHub repository for the course you are creating and click on the green button on the right corner of the landing page to clone the repository.
+- Click `New repository secret` button. 
+- Under name you must use `GH_PAT`. 
+- For `value`: Create a personal access token [following these instructions](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token#creating-a-token). Underneath `Select scopes`, check both `repo` and `workflow`.
+Then copy the PAT and save as the value. Your Github actions should all be able to run smoothly now. 
 
-This will pop up a window that looks like this:
+#### 7. Set up your repository's settings
 
-![Clone the GitHub repo to work on the files on your local machine](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/clone.png)
+With your course repository set up, there are some settings recommended for development.
 
-Click the button that looks like a clip board to copy the location of your repository on GitHub.
+Using the issue guide checklist called `New Course - Set Repository Settings`, you can walk through the steps for setting up your repository as we would recommend.
 
-In the terminal pane of RStudio, make sure you are in the newly created directory for your project.
+![Next issues checklist for repository settings](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues_2.png)
 
-Then type: `git init` and press enter.
+#### 8. Set up GitHub pages
 
-Then type:`git clone` and paste the location of the repository that you just copied from GitHub and press enter.
+Go to `Settings` > `Pages`.
 
-Finally type: `git pull origin main` and you should see the files on GitHub populate your directory.
+![Find pages settings](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/pages_settings.png)
 
-This will give you a message like this:
+![Change pages settings](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/change_pages_settings.png)
 
-![cloning messages](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/messages.png)
+- Under `Source`, pick the drop down menu and pick `main` and `/docs`.  
+- Then click `Save`.  
+- Lastly, check the box that says `Enforce HTTPS` at the bottom of this page.   
 
-Next make a new git branch in the terminal in RStudio by typing the following and replacing `branch_name` with something that makes sense for you like `update_about`: `git checkout -b branch_name`
+![Enforce HTTPS](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/change_https.png)
 
-Now you are ready to start making changes to files for the next section!
+#### 9. Set up branch rules
 
-</details>
+\* Don't set these settings right away! Wait a few minutes after starting your repository.
 
+Go to `Settings` > `Branches` and click `Add rule`. This is only possible if you have GitHub Pro, Team, or Enterprise access. We recommend seeing if your organization can give you access if you do not already have access. To get this access through your organization, you will need to transfer ownership of your repo to your organization. See [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository) about how to do this.
 
-<details> <summary>Also see here for more information about how to make changes to your files with pull requests using RStudio and Git.</summary>
+![Add branch rule](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/branches.png)
 
-To make changes to files, you can open them in Rstudio by clicking on the file name from the file pane (lower right corner).
+For `Branch name pattern`, put `main`.
 
-![Open File in RStudio](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/file_pane.png)
+![Put main for branch name pattern](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/main.png)
 
-After editing a file, make sure you save it.
+_Protect the main branch_:  
+Then check the box that says `Require pull requests before merging`.
 
-Then in the terminal you can use Git for version control. Again, if you are new to Git please see this [tutorial](https://happygitwithr.com/).
+_Make sure branches are updated_:  
+- Check the box that says `Require status checks to pass before merging`.
+- Underneath this also check the box that says `Require branches to be up to date before merging`.
 
-However, as a brief introduction:
+![Branch settings](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/branch_settings.png)
 
-After making changes to the `about.Rmd` file. For example, say you add a new line.
+After setting up these new branch items, click `Create` and `Save changes`.
 
-You can type: `git add` and the file name to stage it for committing to GitHub. For example `git add about.Rmd`.
+#### 10. Enroll your repository for OTTR updates 
 
-Then type a message about what changes you are committing to the copy on GitHub:
+There is one more issue that you can do to get updates for template files.
+![one more issue](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues_4.png)
 
-For example:
+We recommend that you do this but it is optional.
 
-`git commit -m "updating the about file."`
+![one more issue](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/issue_enroll.png)
 
-Then type `git push`.
+See [this section](https://github.com/jhudsl/OTTR_Template/wiki/Receiving-template-updates) to learn more about this or continue following along with the guide which will tell you how to set this up in a bit.
 
-You will get a message about your branch the first time - you can type what git suggests and press enter. Then on GitHub you should see that new Pull Request is possible.
-
-Click on the green button that says `Compare & pull request`.
-
-![New pull request possible](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/pull_request.png)
-
-Then fill out the prompt with the information about your pull request. Don't worry if some of the later sections are unclear, we will get to more of that in a bit.
-
-![Submitting pull request](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/pull_request_2.png)
-
-When you are done click the `Create pull request` button!
-
-The first time you shouldn't have any conflicts with the main branch, thus you should see something like this:
-
-![Pull request output](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/pull_request_3.png)
-
-If everything looks good, you can press the `Merge pull request` button.
-</details>
-
-Now you're ready to continue to ["Set up your repository files"](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-your-repository-files)
+Note that you can comment and close the issues you finish if you click on the issue and scroll down to the comment field to add comments and click the `close issue` button if you are finished.
