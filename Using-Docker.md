@@ -145,11 +145,13 @@ docker push jhudsl/<TAG_FOR_COURSE>
 
 #### Updating Workflows for New Docker Image
 
-Next, we will want to update the workflow file called `docker-build-test.yml` and the workflow file called `render-bookdown.yml` located within the `.github/workflows/` directory. We need to change the name of the docker image to reflect the image tag we just created. 
+Next, we will want to update some workflow files located within the `.github/workflows/` directory called `docker-build-test.yml`, the file called `render-bookdown.yml`, and the file called `render-preview.yml`. 
+
+We need to change the name of the docker image to reflect the image tag we just created, so that our new docker image is used in our automations instead of the template docker image to render the previews of our course, to render the bookdown version of the course, and for testing new builds of the docker image. 
 
 Thus start a new branch so that you can submit a new pull request with your changes.
 
-Then in each of the above listed files (`docker-build-test.yml` and `render-bookdown.yml`)  search and replace `jhudsl/course_template` with your docker image tag.
+Then in each of the above listed files (`docker-build-test.yml`, `render-bookdown.yml` and `render-preview.yml`)  search and replace `jhudsl/course_template` with your docker image tag.
 
 
 Push the pull request and merge it with the main branch. 
