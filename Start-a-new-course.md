@@ -46,7 +46,7 @@ With your course repository set up, there are some settings recommended for deve
 
 Issues for getting your course started will be automatically filed in your repository. Go to `Issues` and you can follow them along to get set up. 
 
-<img src=https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues_2.png width=300>
+<img src=https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues_2.png width=500>
 
 #### 8. Set up GitHub pages
 
