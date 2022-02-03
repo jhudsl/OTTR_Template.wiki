@@ -1,13 +1,9 @@
 
-The GitHub actions that this repository uses needs three GitHub secrets set up if you are not a part of the `jhudsl` organization.
+The OTTR robots need permissions to run some of the actions. You only need to do this once as an organization (if this course is under `jhudsl` you don't need to do this step). 
 
-It's important that these are set up and named exactly what they are below in order for GitHub actions to work correctly.
+To give them permission for all the actions, you need to set a GitHub secret. Go to `Settings` > `Secrets` and scroll down to `organization secrets` or you can set this for each repository by creating a repository secret. To set up these repository secrets, on your repository's main GitHub page, go to `Settings` and scroll down to see `Secrets` on the left side menu bar.
 
-See [GitHub Actions section](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for how you can customize Github actions depending on the needs of the course you are working on.
-
-To set up these repository secrets, on your repository's main GitHub page, go to `Settings` and scroll down to see `Secrets` on the left side menu bar.
-
-For each new secret, click the `New repository secret` button and set each as follows, clicking `Add secret` as you fill each in appropriately:  
+If you you are creating multiple courses underneath the same GitHub organization, you will only need to do this once if you set it as an `Organization secret` -- scroll to the bottom of the secrets page. Alternatively, you will need to do this for each repository and set a `Repository secret`. For each new secret, click the `New secret` button and set each as follows, clicking `Add secret` as you fill each in appropriately:  
 
 ### Github token
 *If you are a part of `jhudsl` organization you do not need to set this.
@@ -29,3 +25,6 @@ For `value`: put your login username for https://hub.docker.com/
 _Name: `DOCKERHUB_TOKEN`_:   
 For `value`: put a access token for Dockerhub.
 You can create this by following [these instructions](https://docs.docker.com/docker-hub/access-tokens/#create-an-access-token).
+
+
+See [GitHub Actions section](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for how you can customize Github actions depending on the needs of the course you are working on.
