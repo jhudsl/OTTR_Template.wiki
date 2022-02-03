@@ -1,21 +1,21 @@
 
-#### 1. Create a repository from this template
+### 1. Create a repository from this template
 
 In the upper right of the landing page for this repository, click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
 
 ![Where is the `Use this template` button?](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/template_button.png)
 
-#### 2. Name your repository and fill in a short description.
+### 2. Name your repository and fill in a short description.
 
 ![Creating new course repository](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/creating_new_course_repo.png)
 
-#### 3. Your course must be set to `public` for Github actions to work. 
+### 3. Your course must be set to `public` for Github actions to work. 
 
-#### 4. Set up a Git client
+### 4. Set up a Git client
 
 If you do not have a method of working with Git already it is recommended you use a git client to help you manage your branches more easily. Install [GitKraken](https://www.gitkraken.com/) for a handy way to manage your course locally. 
 
-#### 5. Add jhudsl-robot as a collaborator
+### 5. Add jhudsl-robot as a collaborator
 
 \*You can skip this step if your course is in the `jhudsl` organization.
 
@@ -29,7 +29,7 @@ In the pop up window, search for and add `jhudsl-robot`.
 
 Choose the `write` option then click `Add jhudsl-robot to this repository`. 
 
-#### 6. Set up your Github Personal access token
+### 6. Set up your Github Personal access token
 
 The OTTR robots need permissions to run some of the actions. You only need to do this once as an organization (if this course is under `jhudsl` you don't need to do this step). 
 
@@ -44,9 +44,9 @@ Then copy the PAT and save as the value. Your Github actions should all be able 
 
 With your course repository set up, there are some settings recommended for development.
 
-Using the issue guide checklist called `New Course - Set Repository Settings`, you can walk through the steps for setting up your repository as we would recommend.
+Issues for getting your course started will be automatically filed in your repository. Go to `Issues` and you can follow them along to get set up. 
 
-![Next issues checklist for repository settings](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues_2.png)
+<img src=https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues_2.png width=300>
 
 #### 8. Set up GitHub pages
 
@@ -62,7 +62,7 @@ Go to `Settings` > `Pages`.
 
 ![Enforce HTTPS](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/change_https.png)
 
-#### 9. Set up branch rules
+### 9. Set up branch rules
 
 \* Don't set these settings right away! Wait a few minutes after starting your repository.
 
@@ -85,7 +85,7 @@ _Make sure branches are updated_:
 
 After setting up these new branch items, click `Create` and `Save changes`.
 
-#### 10. Enroll your repository for OTTR updates 
+### 10. Enroll your repository for OTTR updates 
 
 There is one more issue that you can do to get updates for template files.
 ![one more issue](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/guides_issues_4.png)
