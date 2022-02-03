@@ -3,7 +3,7 @@ The OTTR robots need permissions to run some of the actions. You only need to do
 
 To give them permission for all the actions, you need to set a GitHub secret. Go to `Settings` > `Secrets`.
 
-If you you are creating multiple courses underneath the same GitHub organization, you will only need to do this once if you set it as an `Organization secret` -- scroll to the bottom of the secrets page. Alternatively, you will need to do this for each repository and set a `Repository secret`. For each new secret, click the `New secret` button and set each as follows, clicking `Add secret` as you fill each in appropriately:  
+If you are creating multiple courses underneath the same GitHub organization, you will only need to do this once if you set it as an `Organization secret` -- scroll to the bottom of the secrets page. Alternatively, you will need to do this for each repository and set a `Repository secret`. For each new secret, click the `New secret` button and set each as follows, clicking `Add secret` as you fill each in appropriately:  
 
 ### Github token
 *If you are a part of `jhudsl` organization you do not need to set this.
