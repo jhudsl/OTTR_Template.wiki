@@ -1,4 +1,4 @@
-Now you have a course repository on GitHub and you're ready to start editing files. 
+Now you have a course repository on GitHub and you're ready to start editing files.
 
 For any set of file changes, its recommended you file a pull request (which [the section below](#getting-started-with-the-github-workflow) will guide you on if you are unfamiliar). Filing a pull request initiates a series of checks done automatically by GitHub actions which will help you as you add content to your course (If you commit directly to the `main` branch, you will not reap the full benefit of these automatic checks). 
 
@@ -44,6 +44,8 @@ By default this course template will use the jhudsl data science lab style. Howe
 - [ ] [Create a pull request](https://github.com/jhudsl/OTTR_Template/wiki/About-pull-request-review) with these changes, and double check the rendered preview to make sure that the style is what you are looking for.
 
 ## Getting started with the Github workflow
+
+If you do not have a method of working with Git already it is recommended you use a git client to help you manage your branches more easily. Install [GitKraken](https://www.gitkraken.com/) for a handy way to manage your course locally. These steps shown here will show you the GitKraken way of handling files. 
 
 ### git clone
 
