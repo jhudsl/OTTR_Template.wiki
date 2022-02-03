@@ -37,7 +37,7 @@ By default this course template will use the jhudsl data science lab style. Howe
 
 #### Using a style set
 
-[Read more about the style sets here](https://github.com/jhudsl/OTTR_Template/wiki/Change-Title-&-Customize-style#using-a-style-set).
+[Read more about the style sets here](https://github.com/jhudsl/OTTR_Template/wiki/Change-Title-and-style#customizing-the-style).
 
 - [ ] On a new branch, copy the `style-sets/<set-name>/index.Rmd` and `style-sets/<set-name>/_output.yml` to the top of the repository to overwrite the default `index.Rmd` and `_output.yml`.
 - [ ] Copy over all the files in the `style-sets/<set-name>/copy-to-assets` to the `assets` folder in the top of the repository.
