@@ -5,7 +5,6 @@
 - [Start editing course files](https://github.com/jhudsl/OTTR_Template/wiki/Start-editing-your-course)
 - [Set up GitHub secrets (*outside JHU users only*)](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets)
 - [Content creation tips](https://github.com/jhudsl/OTTR_Template/wiki/Content-creation-tips)
-- [Adding content](https://github.com/jhudsl/OTTR_Template/wiki/Adding-content-to-a-course)
 - [Setting up images and videos](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-images-and-graphics)
 
 ## The tools in this template
