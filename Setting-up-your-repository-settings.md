@@ -17,9 +17,9 @@ The OTTR robots need permissions to run some of the actions. You only need to do
 
 To give them permission for all the actions, you need to set a GitHub secret. Go to `Settings` > `Secrets` and scroll down to `organization secrets` or you can set this for each repository by creating a repository secret. 
 
-`New repository secret` button. Under name you must use `GH_PAT`:  
-
-For `value`: Create a personal access token [following these instructions](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token#creating-a-token). Underneath `Select scopes`, check both `repo` and `workflow`.
+- Click `New repository secret` button. 
+- Under name you must use `GH_PAT`. 
+- For `value`: Create a personal access token [following these instructions](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token#creating-a-token). Underneath `Select scopes`, check both `repo` and `workflow`.
 Then copy the PAT and save as the value. Your Github actions should all be able to run smoothly now. 
 
 ## Recommended repository settings
@@ -78,6 +78,8 @@ These checks will do important things like:
 * Check that the spelling is correct using the `spelling` package
 * Create previews of the rendered versions of the course
 * Check the formatting of any quizzes
+
+Note that these Github actions checks all assume that you are creating pull requests and print out their assessments on the pull request you opened. 
 
 See the [Github Actions page](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for more details on these.
 
