@@ -68,20 +68,22 @@ To log in, you'll need to use `rstudio` as the username and whatever password yo
 
 ## Starting a new Docker image
 
-Should you find that your course needs additional packages beyond what's included in the template, you should probably start a new Docker image and you'll need to do two things to get this going:
+Should you find that your course needs additional packages beyond what's included in the template, you should probably start a new Docker image and you'll need to do these steps to get this going:
 
 1) Create a [Dockerhub account](https://hub.docker.com/signup) if you don't have one. 
 2) Create a new Docker image on your Dockerhub account. [Follow these instructions if you don't know how to do that](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/launching-a-docker-image.html).
 3) [Set up Dockerhub secrets in your repository or organization](#set-dockerhub-related-secrets).   
 4) [Update the Github actions workflows accordingly](#updating-workflows-for-new-docker-image).
-5) [Create a edit the Dockerfile in your repository](#modifying-the-dockerfile-for-a-new-image).
-
-To start up a new Docker image for your new course, you can start with the Dockerfile in this repository and add the additional packages you need using the tips in the next section, but you'll need to change the tag (more on that below).
+5) [Edit the Dockerfile in your repository](#modifying-the-dockerfile-for-a-new-image).
 
 ### Set Dockerhub related secrets
 
-Note these are not required if [Docker update Github actions are not turned on](#about-customizing-render-bookdownyml-also-called-build-all).
-*If you are a part of `jhudsl` organization you do not need to set these.
+You only need to do this once as an organization (if this course is under `jhudsl` you don't need to do this step). 
+
+To give them permission for all these Docker actions, you need to set a GitHub secret. Go to `Settings` > `Secrets` and scroll down to `organization secrets` or you can set this for each repository by creating a repository secret. 
+
+- Click `New repository secret` button for each of these secrets
+- The login information in these GitHub secrets must be from an account that has write permissions to the Docker image you wish to manage). 
 
 _Name: `DOCKERHUB_USERNAME`_:  
 For `value`: put your login username for https://hub.docker.com/
@@ -135,14 +137,6 @@ RUN Rscript -e "options(warn = 2); BiocManager::install( \
     'newpackagename')
 
 ```
-##### GitHub Packages:
-
-To add an R package from GitHub you can add a line that follows this general format (need a comma and space):
-
-```
-RUN Rscript --vanilla install_github.R \
-  --packages "jhudsl/didactr, jhudsl/leanbuild, <NEW_PACKAGE>" \
-```
 
 ##### Python Packages:
 
@@ -166,10 +160,10 @@ If you prefer to test it locally, then you can follow these steps.
 
 First create a GITHUB token file by making a token and copying a pasting it into a plain text file named `docker/git_token.txt`. (_**Make sure you do not push this to github and possibly delete it after testing your docker image build!**_)
 
-Then you'll need to rebuild the docker image using this command (first move into the docker directory):
+Then you'll need to rebuild the Docker image using this command after you move into the `docker` directory) (But replace the `<TAG_FOR_COURSE>` with the tag for your new image including dropping the `<` and `>`:
 
 ```
-docker build -f Dockerfile . -t docker_image_tag
+docker build -f Dockerfile . -t <TAG_FOR_COURSE>
 ```
 
 If it fails, often the issue is a missing dependency.
@@ -180,6 +174,7 @@ Once it builds successfully, run the above command with the new name for your do
 ```
 docker build -f Dockerfile . -t jhudsl/<TAG_FOR_COURSE>
 ```
+
 #### Pushing the Docker image
 
 Locally, you can push your updated image to Dockerhub using (make sure that the tag does not have upper case characters):
@@ -187,4 +182,11 @@ Locally, you can push your updated image to Dockerhub using (make sure that the 
 ```
 docker push jhudsl/<TAG_FOR_COURSE>
 ```
-OR if you prefer to have this done online, you can go to your course's GitHub repository, go to `Actions` and then to `Test build of Dockerfile`. Click on `run workflow` type in `true` underneath `Push to Dockerhub?`. Then click `Run`. If your Dockerfile builds an image successfully it will automatically be pushed to Dockerhub. 
+
+OR 
+
+If you prefer to have this done online, you can go to your course's GitHub repository, go to `Actions` and then to `Test build of Dockerfile`. 
+
+Click on `run workflow` type in `true` underneath `Push to Dockerhub?`. 
+
+Then click `Run`. If your Dockerfile builds an image successfully it will automatically be pushed to Dockerhub. 
