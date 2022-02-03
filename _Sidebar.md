@@ -35,6 +35,9 @@
 ## Release Notes
 - [Template release notes](https://github.com/jhudsl/OTTR_Template/releases)
 
+## Help
+- [Getting help](https://github.com/jhudsl/OTTR_Template/wiki/Getting-Help-(Google-Group))
+
 ***
 
 ## How to contribute to [ITN](https://www.itcrtraining.org/) courses
