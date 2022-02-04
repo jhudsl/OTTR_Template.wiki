@@ -113,11 +113,13 @@ Now, when you file a pull request, the Dockerfile build for your docker image wi
 
 [Read this chapter for instructions on how to modify Docker images](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/modifying-a-docker-image.html)
 
-You will probably want to create your Docker image by using the `jhudsl/course_template` as your base. In your course's repository's Dockerfile, delete everything and start with this line to build on to the docker image: 
+You will probably want to create your Docker image by using the `jhudsl/course_template` as your base -- this means that all the packages that are in our `jhudsl/course_template` image will be included in the Docker image you build. 
 
 ```
 FROM jhudsl/course_template
 ```
+
+You can take a look at this [Dockerfile template we've set up here](https://github.com/jhudsl/OTTR_Template/blob/main/resources/Dockerfile) (note that the commands would need to be uncommented and real package names put in place of `package_name`'s).
 
 #### Template commands for adding packages to the Dockerfile
 
