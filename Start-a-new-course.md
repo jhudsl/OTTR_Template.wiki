@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [1. Create a repository from this template](#1-create-a-repository-from-this-template)
+- [2. Name your repository and fill in a short description.](#2-name-your-repository-and-fill-in-a-short-description)
+- [3. Your course must be set to `public` for Github actions to work.](#3-your-course-must-be-set-to-public-for-github-actions-to-work)
+- [4. Set up a Git client](#4-set-up-a-git-client)
+- [5. Add jhudsl-robot as a collaborator](#5-add-jhudsl-robot-as-a-collaborator)
+- [6. Set up your Github Personal access token](#6-set-up-your-github-personal-access-token)
+- [7. Set up GitHub pages](#7-set-up-github-pages)
+- [8. Set up branch rules](#8-set-up-branch-rules)
+- [9. Enroll your repository for OTTR updates](#9-enroll-your-repository-for-ottr-updates)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 Upon creating your repository, issues for getting your course started will be automatically filed in your repository. Go to `Issues` and you can follow them along to get set up. 
 

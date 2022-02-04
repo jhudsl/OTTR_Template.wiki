@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Preview of render](#preview-of-render)
+- [Spell check](#spell-check)
+- [Code styling](#code-styling)
+- [URL Checking](#url-checking)
+- [Customizing render-bookdown.yml](#customizing-render-bookdownyml)
+- [For a course that needs to publish to the Leanpub repository](#for-a-course-that-needs-to-publish-to-the-leanpub-repository)
+- [For a course that needs to publish to Coursera](#for-a-course-that-needs-to-publish-to-coursera)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 Here's a summary of the Github actions set up in this repository.
 

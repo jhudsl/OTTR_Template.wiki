@@ -1,3 +1,20 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Leanpub rendering](#leanpub-rendering)
+  - [Setting up Leanpub-related GitHub actions](#setting-up-leanpub-related-github-actions)
+- [Hosting your course on Leanpub](#hosting-your-course-on-leanpub)
+- [Setting up quizzes](#setting-up-quizzes)
+  - [Leanpub quizzes](#leanpub-quizzes)
+      - [Standard multiple choice:](#standard-multiple-choice)
+      - [Choose answers](#choose-answers)
+  - [Leanpub quiz formatting 'rules'](#leanpub-quiz-formatting-rules)
+- [Converting quizzes from Leanpub to Coursera format](#converting-quizzes-from-leanpub-to-coursera-format)
+- [Setting up the _Quizzes repository checklist:](#setting-up-the-_quizzes-repository-checklist)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 OTTR contains all the files you need to publish your course to [Leanpub](https://leanpub.com/). 
 The [`ottr` package](https://github.com/jhudsl/ottr) does the handling and automatic conversion to a rendered version that is ready for Leanpub. 

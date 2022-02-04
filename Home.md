@@ -1,3 +1,4 @@
+
 # Open-source Tools for Training Resources - OTTR
 
 The purpose of this course template (and its [companion template repo](https://github.com/jhudsl/OTTR_Quizzes)) is to make course publishing maintenance across multiple different platforms _less painful_.

@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Getting going with a new course (you only have to do this once)](#getting-going-with-a-new-course-you-only-have-to-do-this-once)
+- [Starting up a new set of changes](#starting-up-a-new-set-of-changes)
+- [Editing content](#editing-content)
+- [Changing title](#changing-title)
+- [Filing a PR](#filing-a-pr)
+- [Merging your PR](#merging-your-pr)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 Here's a standard workflow for adding new content to your course. If you are new to git, it is recommended you go through [Happy Git and GitHub for the useR](https://happygitwithr.com/). This is not meant to be a complete guide to git but just a summary of the steps you would need to take to add changes to a course.
 

@@ -1,26 +1,38 @@
-### Add jhudsl-robot as a collaborator
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Add jhudsl-robot as a collaborator](#add-jhudsl-robot-as-a-collaborator)
+- [Set up your Github Personal access token](#set-up-your-github-personal-access-token)
+- [Recommended repository settings](#recommended-repository-settings)
+  - [Set up GitHub pages](#set-up-github-pages)
+  - [Set up branches](#set-up-branches)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Add jhudsl-robot as a collaborator
 \*You can skip this step if your course is in the `jhudsl` organization.
 
-The [Github actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) in this repository need permissions to fully function. 
-To this end, you need to add the `jhudsl-robot` as a collaborator on your repository with write permissions. 
+The [Github actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) in this repository need permissions to fully function.
+To this end, you need to add the `jhudsl-robot` as a collaborator on your repository with write permissions.
 
-In your repository, go to your `Settings` > `Collaborators & Teams` and click on `Add people`. 
-In the pop up window, search for and add `jhudsl-robot`. 
+In your repository, go to your `Settings` > `Collaborators & Teams` and click on `Add people`.
+In the pop up window, search for and add `jhudsl-robot`.
 
 <img src="https://github.com/jhudsl/OTTR_Template/raw/main/resources/screenshots/add-jhudsl-robot.png" width = 400>
 
-Choose the `write` option then click `Add jhudsl-robot to this repository`. 
+Choose the `write` option then click `Add jhudsl-robot to this repository`.
 
 ## Set up your Github Personal access token
 
-The OTTR robots need permissions to run some of the actions. You only need to do this once as an organization (if this course is under `jhudsl` you don't need to do this step). 
+The OTTR robots need permissions to run some of the actions. You only need to do this once as an organization (if this course is under `jhudsl` you don't need to do this step).
 
-To give them permission for all the actions, you need to set a GitHub secret. Go to `Settings` > `Secrets` and scroll down to `organization secrets` or you can set this for each repository by creating a repository secret. 
+To give them permission for all the actions, you need to set a GitHub secret. Go to `Settings` > `Secrets` and scroll down to `organization secrets` or you can set this for each repository by creating a repository secret.
 
-- Click `New repository secret` button. 
-- Under name you must use `GH_PAT`. 
+- Click `New repository secret` button.
+- Under name you must use `GH_PAT`.
 - For `value`: Create a personal access token [following these instructions](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token#creating-a-token). Underneath `Select scopes`, check both `repo` and `workflow`.
-Then copy the PAT and save as the value. Your Github actions should all be able to run smoothly now. 
+Then copy the PAT and save as the value. Your Github actions should all be able to run smoothly now.
 
 ## Recommended repository settings
 
@@ -79,7 +91,7 @@ These checks will do important things like:
 * Create previews of the rendered versions of the course
 * Check the formatting of any quizzes
 
-Note that these Github actions checks all assume that you are creating pull requests and print out their assessments on the pull request you opened. 
+Note that these Github actions checks all assume that you are creating pull requests and print out their assessments on the pull request you opened.
 
 See the [Github Actions page](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) for more details on these.
 

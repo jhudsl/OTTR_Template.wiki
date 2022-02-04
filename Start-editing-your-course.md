@@ -1,3 +1,21 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [File changes to be made](#file-changes-to-be-made)
+  - [Files that need edited upon creating a new course.](#files-that-need-edited-upon-creating-a-new-course)
+  - [Files that need to be edited upon adding each new chapter (including upon creating a new course):](#files-that-need-to-be-edited-upon-adding-each-new-chapter-including-upon-creating-a-new-course)
+  - [Files that need to be edited upon adding new packages that the book's code uses:](#files-that-need-to-be-edited-upon-adding-new-packages-that-the-books-code-uses)
+  - [Picking a style](#picking-a-style)
+    - [Using a style set](#using-a-style-set)
+- [Getting started with the Github workflow](#getting-started-with-the-github-workflow)
+  - [git clone](#git-clone)
+  - [Create a branch](#create-a-branch)
+  - [Checks on the pull requests](#checks-on-the-pull-requests)
+  - [More resources for learning GitHub](#more-resources-for-learning-github)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Now you have a course repository on GitHub and you're ready to start editing files.
 
 For any set of file changes, its recommended you file a pull request (which [the section below](#getting-started-with-the-github-workflow) will guide you on if you are unfamiliar). Filing a pull request initiates a series of checks done automatically by GitHub actions which will help you as you add content to your course (If you commit directly to the `main` branch, you will not reap the full benefit of these automatic checks). 

@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Borrowing from a local file](#borrowing-from-a-local-file)
+- [Borrowing from a private repository](#borrowing-from-a-private-repository)
+- [Removing an h1 header](#removing-an-h1-header)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 If you have two courses that the content and topics overlap, you may want to share written material between the two.
 

@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Themes for non-ITCR projects (JHU users):](#themes-for-non-itcr-projects-jhu-users)
+- [Themes for ITCR project (nonJHU users and JHU users):](#themes-for-itcr-project-nonjhu-users-and-jhu-users)
+- [Accessibility](#accessibility)
+- [Adding images and graphics in text](#adding-images-and-graphics-in-text)
+- [Adding videos in text](#adding-videos-in-text)
+- [Adding embedded files to text](#adding-embedded-files-to-text)
+- [Learning Objectives Formatting](#learning-objectives-formatting)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 To maintain style and attributions for graphics and images, as well as to enable easy updates in the future, please start a new Google Slide document for your course.
 This also allows you to make videos of your slides that can be added to your course.

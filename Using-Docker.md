@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Using the jhudsl/course_template Docker image](#using-the-jhudslcourse_template-docker-image)
+    - [Optionally run RStudio from the Docker container](#optionally-run-rstudio-from-the-docker-container)
+- [Starting a new Docker image](#starting-a-new-docker-image)
+  - [Set Dockerhub related secrets](#set-dockerhub-related-secrets)
+  - [Updating workflows for new Docker image](#updating-workflows-for-new-docker-image)
+  - [Modifying the Dockerfile for a new image](#modifying-the-dockerfile-for-a-new-image)
+    - [Template commands for adding packages to the Dockerfile](#template-commands-for-adding-packages-to-the-dockerfile)
+      - [CRAN Packages:](#cran-packages)
+      - [Bioconductor Packages:](#bioconductor-packages)
+      - [Python Packages:](#python-packages)
+  - [Testing a modified Docker image](#testing-a-modified-docker-image)
+    - [Pushing the Docker image](#pushing-the-docker-image)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 Particularly for courses that involve running example code, it's highly recommended that you use a Docker image for development to maintain software version consistency across course developers.
 

@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Reviewing existing content](#reviewing-existing-content)
+- [There are open pull requests](#there-are-open-pull-requests)
+- [There are NO open pull requests](#there-are-no-open-pull-requests)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 ## Reviewing existing content
 

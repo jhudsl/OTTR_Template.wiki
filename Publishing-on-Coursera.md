@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Setting up your Coursera course](#setting-up-your-coursera-course)
+- [Converting your files for upload to Coursera](#converting-your-files-for-upload-to-coursera)
+- [Navigating to your course on Coursera](#navigating-to-your-course-on-coursera)
+  - [Adding new chapters to Coursera](#adding-new-chapters-to-coursera)
+  - [Adding new quizzes to Coursera](#adding-new-quizzes-to-coursera)
+- [Add programmed messages](#add-programmed-messages)
+    - [Welcome template message:](#welcome-template-message)
+    - [Completion template message:](#completion-template-message)
+- [Grading formula](#grading-formula)
+- [Content Schedule](#content-schedule)
+- [Module Descriptions](#module-descriptions)
+- [Landing Page](#landing-page)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 Once your content has been largely developed you may want to add your course to Coursera.
 

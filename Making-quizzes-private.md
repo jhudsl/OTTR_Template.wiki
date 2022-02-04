@@ -1,6 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [How to use these repositories:](#how-to-use-these-repositories)
+- [Setting up your OTTR_Quizzes Github repository](#setting-up-your-ottr_quizzes-github-repository)
+      - [Set up branches](#set-up-branches)
+- [Linking to your `OTTR_Template` course Github repository](#linking-to-your-ottr_template-course-github-repository)
 
-If you prefer that your quizzes and the answers remain hidden, you can use a companion [OTTR_Quizzes](https://github.com/jhudsl/OTTR_Quizzes) repository to store them. 
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+If you prefer that your quizzes and the answers remain hidden, you can use a companion [OTTR_Quizzes](https://github.com/jhudsl/OTTR_Quizzes) repository to store them.
 
 <img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=geb00d6af62_0_0" width="500" height="500"/>
 
@@ -49,7 +58,7 @@ In order to link your _Quizzes and OTTR_Template course repositories (so you onl
 
 The GitHub actions that are responsible for content transfer is in the `.gihub/workflows/` folder and called [`transfer-rendered-files.yml`](https://github.com/jhudsl/OTTR_Template/blob/main/.github/workflows/transfer-rendered-files.yml)
 
-Once `build-all` is run, the `docs/` folder where the rendered files are place are copied over to the Leanpub repository and filed as a pull request. When you are sure that you want the changes from your main `OTTR_Template` repository, you can merge that pull request. 
+Once `build-all` is run, the `docs/` folder where the rendered files are place are copied over to the Leanpub repository and filed as a pull request. When you are sure that you want the changes from your main `OTTR_Template` repository, you can merge that pull request.
 
 Note if you haven't set a [GH_PAT git secret](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets) and you are not a part of `jhudsl` organization, you will need to set that by following [these instructions](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets).
 
