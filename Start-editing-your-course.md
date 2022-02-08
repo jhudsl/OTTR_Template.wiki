@@ -45,8 +45,7 @@ These are a list of changes you'll want to make to get you started. This same li
 
 ### Files that need to be edited upon adding new packages that the book's code uses:
 
-- `docker/Dockerfile` needs to have the new package added so it will be installed. See [instructions](https://github.com/jhudsl/OTTR_Template/wiki/Using-Docker#starting-a-new-docker-image).
-- The code chunk in `index.Rmd` should be edited to add the new package.
+- If your course will require additional packages, `docker/Dockerfile` needs to have the new package added so it will be installed. See [instructions](https://github.com/jhudsl/OTTR_Template/wiki/Using-Docker#starting-a-new-docker-image) for more on this.
 
 ### Picking a style
 
