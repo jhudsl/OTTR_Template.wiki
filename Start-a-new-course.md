@@ -76,6 +76,8 @@ Go to `Settings` > `Pages`.
 
 ![Enforce HTTPS](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/change_https.png)
 
+\* Note that if you go to your pages url right now (before you've pushed any file changes) you might see a 404 error because nothing has been triggered to be rendered. You can check your url pages after you file your first pull request (which we will guide you through [in the next section](https://github.com/jhudsl/OTTR_Template/wiki/Start-editing-your-course)). 
+
 ### 8. Set up branch rules
 
 \* Don't set these settings right away! Wait a few minutes after starting your repository.
