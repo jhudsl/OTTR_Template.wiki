@@ -17,8 +17,8 @@
 ## Platform specific set up
 - [Choosing between platforms](https://github.com/jhudsl/OTTR_Template/wiki/Choosing-publishing-platforms)
 - [Publishing with Bookdown](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-with-Bookdown)
-- [Publishing on Leanpub](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-on-Leanpub)
 - [Publishing on Coursera](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-on-Coursera)
+- [Publishing on Leanpub](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-on-Leanpub)
 - [Making quizzes private (Leanpub and Coursera)](https://github.com/jhudsl/OTTR_Template/wiki/Making-quizzes-private)
 
 ## Automation info and set up
