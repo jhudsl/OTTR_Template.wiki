@@ -198,6 +198,8 @@ docker build -f Dockerfile . -t jhudsl/<TAG_FOR_COURSE>
 
 #### Pushing the Docker image
 
+For any changes you make to your Docker image to take effect in your repository's github actions and workflows, you must push your updated docker image to Dockerhub. There are two different ways you can push your Docker image. 
+
 Locally, you can push your updated image to Dockerhub using (make sure that the tag does not have upper case characters):
 
 ```
@@ -206,7 +208,7 @@ docker push jhudsl/<TAG_FOR_COURSE>
 
 OR 
 
-If you prefer to have this done online, you can go to your course's GitHub repository, go to `Actions` and then to `Test build of Dockerfile`. 
+You can use GitHub actions to do this by going to your course's GitHub repository, go to `Actions` and then to `Test build of Dockerfile`. 
 
 Click on `run workflow` type in `true` underneath `Push to Dockerhub?`. 
 
