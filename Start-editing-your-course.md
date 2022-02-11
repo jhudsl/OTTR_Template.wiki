@@ -23,11 +23,13 @@ Now you have a course repository on GitHub and you're ready to start editing fil
 For any set of file changes, its recommended you file a pull request (which [the section below](#getting-started-with-the-github-workflow) will guide you on if you are unfamiliar). Filing a pull request initiates a series of checks done automatically by GitHub actions which will help you as you add content to your course (If you commit directly to the `main` branch, you will not reap the full benefit of these automatic checks). 
 
 These checks will do important things like:
-* Check that the all the urls actually take learners somewhere
-* Check that the code is styled using the `styler` package
-* Check that the spelling is correct using the `spelling` package
-* Create previews of the rendered versions of the course
-* Check the formatting of any quizzes
+* Check that the all the urls actually take learners somewhere (`check-urls`)
+* Check that the code is styled using the `styler` package (`style-and-sp-check`)
+* Check that the spelling is correct using the `spelling` package (`style-and-sp-check`)
+* Create previews of the rendered versions of the course (`render-preview`)
+* Check the formatting of any quizzes (`check-quizzes`)
+
+You can adjust what checks are run by editing the `config_automation.yml` file. This is further discussed in this section about [the GitHub Actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots). 
 
 ## File changes to be made
 
@@ -138,6 +140,12 @@ Congrats! You've just opened a pull request!
 
 With your pull request open, the series of OTTR GitHub actions checks will commence! They will print out reports in comments on your pull request. 
 
+![](https://github.com/jhudsl/OTTR_Template/tree/main/resources/screenshots/gha-checks.png)
+
+Read those comments to begin addressing the problems with more commits to your branch. 
+
+You can adjust what checks are run by editing the `config_automation.yml` file. This is further discussed in this section about [the GitHub Actions](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots). 
+ 
 If you need more information on failed GitHub actions you can scroll to the bottom of your pull request where the status of the checks are shown and click on `Details` for more information. If you are unsure what the error message means and have trouble addressing it, please [file an issue on the OTTR_Template repository to get help](https://github.com/jhudsl/OTTR_Template/issues/new?assignees=cansavvy&labels=bug&template=course-template-problem-report.md).
 
 For more on [what to put in this pull request's description you can read this chapter](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/engaging-in-code-review---as-an-author.html)
