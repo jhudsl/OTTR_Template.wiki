@@ -13,8 +13,7 @@ Depending on your preference, you may find it easier to spell check manually on 
 
 It will fail if there are more than 3 spelling errors and you'll need to resolve those before being able to merge your pull request.
 
-Click on the GitHub comment that has the download link to spelling errors.
-This will download a zip file with a TSV. Open up this zip and look at the TSV to see all the spelling errors that need to be resolved. 
+Click on the GitHub comment that has the download link to spelling errors that need to be resolved. 
 
 Some of these errors may be things that the spell check doesn't recognize for example: `ITCR` or `DaSL`.
 If it's a 'word' the spell check should recognize, you'll need to add this to the dictionary.
