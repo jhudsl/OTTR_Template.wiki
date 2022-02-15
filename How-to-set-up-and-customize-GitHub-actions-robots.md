@@ -67,6 +67,7 @@ This is only relevant if you have [your own Docker image you are managing for yo
 ## Rendering actions
 
 Upon merging changes to any `Rmd` or `assets/` folder to `main`, the course material will be automatically re-rendered. 
+By default, all rendering steps will be run. But depending on the needs of your course, you can turn these on and off by going to the `config_automation.yml` file and switching options to `yes` or `no`. 
 
 ```
 render-bookdown: yes
