@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Online Tools for Training Resources - OTTR](#online-tools-for-training-resources---ottr)
+  - [Getting started](#getting-started)
+  - [The tools in this template](#the-tools-in-this-template)
+  - [Platform specific set up](#platform-specific-set-up)
+  - [Automation info and set up](#automation-info-and-set-up)
+  - [Finishing touches](#finishing-touches)
+  - [Release Notes](#release-notes)
+  - [Help](#help)
+  - [How to contribute to ITN courses](#how-to-contribute-to-itn-courses)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Online Tools for Training Resources - OTTR
 ## Getting started
 - [Getting started](https://github.com/jhudsl/OTTR_Template/wiki/Getting-started)
