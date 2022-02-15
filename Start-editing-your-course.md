@@ -140,7 +140,7 @@ Congrats! You've just opened a pull request!
 
 With your pull request open, the series of OTTR GitHub actions checks will commence! They will print out reports in comments on your pull request. 
 
-![](https://github.com/jhudsl/OTTR_Template/tree/main/resources/screenshots/gha-checks.png)
+![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/gha-checks.png)
 
 Read those comments to begin addressing the problems with more commits to your branch. 
 
