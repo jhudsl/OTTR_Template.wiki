@@ -120,6 +120,10 @@ For publishing to Leanpub, make sure that the render Leanpub option is set to ye
 
 For publishing to Coursera, make sure render Coursera option is set to yes: `render-coursera: yes`. [See more details about publishing to Coursera, here](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-on-Coursera). 
 
+## Manually running rendering or checks 
+
+From time to time, it may be useful to manually re-trigger a particular GitHub action. Most of the GitHub Actions, particularly the rendering ones, can be re-run manually. See this article about [how to manually re-run a GitHub Action](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow#running-a-workflow). 
+
 ## Fixing broken GitHub Actions
 
 GitHub action rendering or other GitHub actions may fail sometimes if the input is unexpected or for a number of other reasons. 
