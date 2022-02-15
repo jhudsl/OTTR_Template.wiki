@@ -11,6 +11,7 @@
     - [Style code](#style-code)
     - [Docker testing](#docker-testing)
   - [Rendering actions](#rendering-actions)
+  - [Fixing broken GitHub actions](#fixing-broken-github-actions)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
