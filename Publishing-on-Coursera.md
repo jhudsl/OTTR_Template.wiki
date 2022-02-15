@@ -32,7 +32,7 @@ You will need to set up your own educator profile and course shell through your 
 
 ## Converting your files for upload to Coursera
 
-The Github actions set up in the [render-coursera.yml](https://github.com/jhudsl/OTTR_Template/blob/main/.github/workflows/render-coursera.yml) render your course material in a format suitable for linking to Coursera. It depends on the successful completion of the [render-bookdown.yml](https://github.com/jhudsl/OTTR_Template/blob/main/.github/workflows/render-bookdown.yml).
+The Github actions set up in the render-all.yml render your course material in a format suitable for linking to Coursera.
 This Coursera version is identical except that the table of contents bar on the left side has been dropped so as to not confuse Coursera users about navigating the course.
 These files can be previewed in the `docs/coursera/` folder and a link to the Coursera version is printed out in a GitHub comment in your pull request by `render-preview.yml`. 
 
