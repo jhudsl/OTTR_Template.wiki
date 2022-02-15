@@ -4,7 +4,7 @@
 
 - [Customizing Automation](#customizing-automation)
   - [Pull request checks:](#pull-request-checks)
-    - [Check Quiz formatting](#check-quiz-formatting)
+    - [Check quiz formatting](#check-quiz-formatting)
     - [Check for broken URLs](#check-for-broken-urls)
     - [Preview rendering](#preview-rendering)
     - [Spell checking](#spell-checking)
@@ -39,7 +39,7 @@ There are two main sets of automation steps and checks run:
 
 These actions are triggered upon a pull request being opened. It's set up is in the file: `.github/workflows/pull-request.yml`/.
 
-### Check Quiz formatting
+### Check quiz formatting
 In the `config_automation.yml` file it is set by:
 ```
 check-quizzes: no
