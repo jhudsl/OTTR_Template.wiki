@@ -15,20 +15,35 @@
 
 By default, all automation steps and checks will run. But depending on the needs of your course, you can turn these on and off by going to the `config_automation.yml` file and switching options to `yes` or `no`. 
 
-There are two main sets of automation steps and checks run. One set which is run upon opening a pull request `.github/workflows/pull-request.yml` and another that is run upon changes being merged to the `main` branch `.github/workflows/render-all.yml`. 
+The `config_automation.yml` file looks like this:
+
+```
+# Formatting Checks (run at pull request)
+check-quizzes: yes
+url-checker: yes
+render-preview: yes
+style-and-sp-check: yes
+...
+```
+
+There are two main sets of automation steps and checks run:
+- `.github/workflows/pull-request.yml` : run upon opening a pull request
+- `.github/workflows/render-all.yml`: run upon changes being merged to the `main` branch 
 
 ## Pull request checks: 
 
 These actions are triggered upon a pull request being opened. It's set up is in the file: `.github/workflows/pull-request.yml`/.
 
-
-### check-quizzes
+### Check Quiz formatting
+In the `config_automation.yml` file it is set by:
 ```
-check-quizzes: yes
+check-quizzes: no
 ```
+By default, it is set to `no`. But if you wish to [create quizzes on Leanpub](https://github.com/jhudsl/OTTR_Template/wiki/Publishing-on-Leanpub), you should set this to `yes`. This is not necessary if you only want quizzes for Coursera. 
 Leanpub needs a particular format for it to upload correctly. This action will look for quizzes in a `quizzes` directory and check for these items. The outcome of these quiz checks will be printed to a GitHub comment on your pull request. 
 
-### url-checker
+### Check for broken URLs
+In the `config_automation.yml` file it is set by:
 ```
 url-checker: yes
 ```
@@ -39,13 +54,17 @@ Click on `check_urls` and the specific step of `Check URLs` to see a print out o
 
 If the URL checker is failing on something that isn't really a URL or doesn't need to be checked, open up the `pull-request.yml`, scroll down to the `url-check` step add the imposter URL on to the `exclude-urls:` argument with a comma in between.
 
-### render-preview
+### Preview rendering
+In the `config_automation.yml` file it is set by:
 ```
 render-preview: yes
 ```
-After you open a pull request, a preview of the renders as they will appear after the pull request is accepted is run and linked to in a comment on the pull request. Upon each commit these previews will re-render and edit the comment with the latest render. These Github Actions are located in `render-preview` section of the `pull-request.yml`.
+After you open a pull request, a preview of the renders will be linked in a automatic comment on the pull request. Upon each commit these previews will re-render and edit the comment with the latest render. These Github Actions are located in `render-preview` section of the `pull-request.yml`.
 These previews do NOT incorporate any changes influenced by any changes to the Docker image if the Dockerfile is also updated in the same pull request.
 
+
+### Spell checking
+In the `config_automation.yml` file it is set by:
 ```
 spell-check: yes
 ```
@@ -66,15 +85,20 @@ Go to the `resources/dictionary.txt` file.
 Open the file and add the new 'word' to its appropriate place (the words are in alphabetical order).
 Then commit the changes to `resources/dictionary.txt` to your branch and this should make the spell check status check pass.
 
+### Style code 
+In the config_automation.yml file it is set by:
 ```
 style-code: yes
 ```
 The `styler` package to all style R in all Rmds.
 Style changes will automatically be committed back to your branch.
 
+### Docker testing
+In the config_automation.yml file it looks like:
 ```
 docker-test: no
 ```
+By default it is set to `no` which means it won't run automatically unless you change this to `yes`. 
 This is only relevant if you have [your own Docker image you are managing for your course](https://github.com/jhudsl/OTTR_Template/wiki/Using-Docker#starting-a-new-docker-image). If changes are made to Docker-relevant files: `Dockerfile`, `install_github.R`, or `github_package_list.tsv`, this will test re-build the Docker image. If it is successfully built, then it makes sense to merge it to `main` but the docker image will not be pushed to `Dockerhub` automatically. [Follow these instructions to push your Docker image to Dockerhub](https://github.com/jhudsl/OTTR_Template/wiki/Using-Docker#pushing-the-docker-image). 
 
 ## Rendering actions
