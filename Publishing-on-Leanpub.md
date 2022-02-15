@@ -31,12 +31,11 @@ Github actions in this repository will attempt to do the Bookdown to Leanpub con
 
 ### Setting up Leanpub-related GitHub actions
 
-\* Note that if you decide to [make your quizzes private](https://github.com/jhudsl/OTTR_Template/wiki/Making-quizzes-private) and use the `OTTR_Quizzes` repo for quiz storage, this step is not relevant to you.
-
 When you are ready to begin publishing to Leanpub, you will want to turn on a few Github Actions that are included in the template but by default, turned off. 
 
-- [ ] Uncomment the trigger noted in your `.github/workflows/render-leanpub.yml` file
-- [ ] Uncomment the trigger noted in your `.github/workflows/check-quizzes.yml` file
+In your [config_automation.yml file](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots), you will need to turn on two actions in particular: 
+- `render-leanpub: yes`
+- `check-quizzes:yes`. 
 
 File a pull request with these changes and merge these to main. 
 When you file a pull request, the quiz formatting will be checked automatically and reported on in a link on a comment in your pull request. 
