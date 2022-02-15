@@ -38,7 +38,8 @@ These files can be previewed in the `docs/coursera/` folder and a link to the Co
 
 If you have written your quizzes in Leanpub format first, `render-all.yml` github action will convert those quizzes so they are ready for upload to Coursera. 
 
-Or alternatively if you do not wish to have a Leanpub version of your course, you can either manually enter your Coursera quizzes or manually write a Coursera yaml file following the format of our [Coursera template quiz](https://github.com/jhudsl/OTTR_Template/blob/main/coursera_quizzes/quiz_ch1.md.yml).
+Or alternatively if you do not wish to have a Leanpub version of your course, you can write your quizzes directly on Coursera's website. 
+You can download the quiz you write on their website as a yaml and store it on your repository as well. 
 
 ## Navigating to your course on Coursera
 
