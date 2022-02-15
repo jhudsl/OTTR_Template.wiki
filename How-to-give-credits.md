@@ -2,8 +2,9 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Adding the Credits table to Coursera](#adding-the-credits-table-to-coursera)
-- [Adding the Credits table to Leanpub](#adding-the-credits-table-to-leanpub)
+- [Adding Credits](#adding-credits)
+  - [Adding the Credits table to Coursera](#adding-the-credits-table-to-coursera)
+  - [Adding the Credits table to Leanpub](#adding-the-credits-table-to-leanpub)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

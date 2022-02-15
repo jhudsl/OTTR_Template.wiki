@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Customizing Automation](#customizing-automation)
+  - [Pull request checks:](#pull-request-checks)
+    - [check-quizzes](#check-quizzes)
+    - [url-checker](#url-checker)
+    - [render-preview](#render-preview)
+  - [Rendering actions](#rendering-actions)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Customizing Automation
 
 By default, all automation steps and checks will run. But depending on the needs of your course, you can turn these on and off by going to the `config_automation.yml` file and switching options to `yes` or `no`. 

@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Recommended reading:](#recommended-reading)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 Everybody benefits from code and content review: The reviewer, the reviewee and whoever comes to look at the reviewed code and content later!
 

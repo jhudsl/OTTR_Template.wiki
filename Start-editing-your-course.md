@@ -13,8 +13,8 @@ For any OTTR Questions we suggest joining the [OTTR Google Group](https://github
 - [Getting started with the Github workflow](#getting-started-with-the-github-workflow)
   - [git clone](#git-clone)
   - [Create a branch](#create-a-branch)
-- [Checks on the pull requests](#checks-on-the-pull-requests)
-- [More resources for learning GitHub](#more-resources-for-learning-github)
+  - [Checks on the pull requests](#checks-on-the-pull-requests)
+  - [More resources for learning GitHub](#more-resources-for-learning-github)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

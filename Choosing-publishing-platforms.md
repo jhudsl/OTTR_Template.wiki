@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Choosing publishing platforms](#choosing-publishing-platforms)
+- [Links to the guides for each platform:](#links-to-the-guides-for-each-platform)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 ## Choosing publishing platforms
 
