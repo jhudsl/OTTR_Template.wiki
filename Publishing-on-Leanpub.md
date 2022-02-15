@@ -35,7 +35,7 @@ When you are ready to begin publishing to Leanpub, you will want to turn on a fe
 
 In your [config_automation.yml file](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots), you will need to turn on two actions in particular: 
 - `render-leanpub: yes`
-- `check-quizzes:yes`. 
+- `check-quizzes:yes`
 
 File a pull request with these changes and merge these to main. 
 When you file a pull request, the quiz formatting will be checked automatically and reported on in a link on a comment in your pull request. 
