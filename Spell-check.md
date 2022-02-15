@@ -8,7 +8,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 
-Github actions will automatically [run a spell check on all Rmds](https://github.com/jhudsl/OTTR_Template/blob/main/.github/workflows/style-and-sp-check.yml) whenever a pull request to the `main` branch is filed.
+Github actions will automatically run a spell check on all Rmds whenever a pull request to the `main` branch is filed. [See this section about how to customize what checks are run](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots). 
 Depending on your preference, you may find it easier to spell check manually on your local computer before pushing to Github.
 
 It will fail if there are more than 3 spelling errors and you'll need to resolve those before being able to merge your pull request.
