@@ -94,7 +94,7 @@ See an [example quiz here](https://github.com/jhudsl/OTTR_Quizzes/blob/main/quiz
 ### Leanpub quizzes 
 
 Leanpub is specific about how quizzes should be formatted and it won't create a preview if any question or quiz doesn't follow these rules. 
-Our GitHub action for checking quizzes (In file, `.github/workflows/check-quizzes.yml`) will print out a list of errors for you which you can retrieve from a pull request comment that is automatically printed. This check is only run when changes are made to the `quizzes/`. 
+Our [GitHub action for checking quizzes](#setting-up-leanpub-related-github-actions) (In file, `.github/workflows/pull-request.yml` underneath `check-quizzes` section) will print out a list of errors for you which you can retrieve from a pull request comment that is automatically printed. This check is only run when changes are made to the `quizzes/`. 
 At this time, two types of questions are supported. (Short answers are not yet supported by our checks but will be added in the future).
 
 ##### Standard multiple choice: 
@@ -158,7 +158,7 @@ Additionally, the [`ottr`](https://github.com/jhudsl/ottr) package has a `ottr::
 
 ## Setting up the _Quizzes repository checklist:
 
-- [ ] A [`GH_PAT` has been set in the `_Quizzes` repository's GithHub secrets](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets). 
+- [ ] A [`GH_PAT` has been set in the main Template and the `_Quizzes` repository if you are using a separate `_Quizzes` repository](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-GitHub-secrets). 
 
 - [ ] [Your Leanpub course as been created on Leanpub](#hosting-your-course-on-leanpub) 
   - [ ] Writing mode in this course is set to `GitHub` and your main OTTR_Template repository is linked. 
