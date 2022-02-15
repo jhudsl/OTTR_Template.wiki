@@ -4,9 +4,12 @@
 
 - [Customizing Automation](#customizing-automation)
   - [Pull request checks:](#pull-request-checks)
-    - [check-quizzes](#check-quizzes)
-    - [url-checker](#url-checker)
-    - [render-preview](#render-preview)
+    - [Check Quiz formatting](#check-quiz-formatting)
+    - [Check for broken URLs](#check-for-broken-urls)
+    - [Preview rendering](#preview-rendering)
+    - [Spell checking](#spell-checking)
+    - [Style code](#style-code)
+    - [Docker testing](#docker-testing)
   - [Rendering actions](#rendering-actions)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
