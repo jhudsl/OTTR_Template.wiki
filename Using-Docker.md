@@ -115,9 +115,7 @@ You can create this by following [these instructions](https://docs.docker.com/do
 
 ### Updating workflows for new Docker image
 
-We need to change the name of the docker image to reflect the image tag we just created, so that our new docker image is used in our automations instead of the template docker image to render the previews of our course, to render the bookdown version of the course, and for testing new builds of the docker image. 
-
-Update `render-all.yml` and `pull-request.yml` and `docker-build.yml` by search and replace `jhudsl/course_template:main` with your docker image tag.
+To make sure that your new Docker image is being used for rendering in the GitHub actions, you need to change the `rendering-docker-image:` from the default of `jhudsl/course_template:main` and replace it with your docker image tag.
 
 Then start a new branch so that you can submit a new pull request with your changes.
 
