@@ -57,7 +57,7 @@ GitHub actions runs a check on all the URLs upon creating a pull request to the 
 If it fails, you'll need to go the `Actions` tab of this repository, then find the GitHub `check_urls` job for the last commit you just pushed.
 Click on `check_urls` and the specific step of `Check URLs` to see a print out of the URLs tested.
 
-If the URL checker is failing on something that isn't really a URL or doesn't need to be checked, open up the `pull-request.yml`, scroll down to the `url-check` step add the imposter URL on to the `exclude-urls:` argument with a comma in between.
+If the URL checker is failing on something that isn't really a URL or doesn't need to be checked, open up the `pull-request.yml`, scroll down to the `url-check` step and add the imposter URL on to the `exclude-urls:` argument with a comma in between.
 
 ### Preview rendering
 In the `config_automation.yml` file it is set by:
