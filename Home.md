@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Open-source Tools for Training Resources - OTTR](#open-source-tools-for-training-resources---ottrpal)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 # Open-source Tools for Training Resources - OTTR
 
@@ -10,7 +18,7 @@ _This template and guide helps you_:
   - [Bookdown](https://bookdown.org/)
   - [Coursera](https://www.coursera.org/)
 - Have [Github action robots](https://github.com/jhudsl/OTTR_Template/wiki/How-to-set-up-and-customize-GitHub-actions-robots) do your repetitive tasks like spell check and re-rendering.
-- Use [automagic conversion](https://github.com/jhudsl/ottrpalsidekick) to ease the lift of prepping the material for different platforms' formats.
+- Use [automagic conversion](https://github.com/jhudsl/ottrpal) to ease the lift of prepping the material for different platforms' formats.
 - Use [our Docker image](https://hub.docker.com/repository/docker/jhudsl/course_template) for consistency across authors as well as to help you [avoid dependency hell](https://en.wikipedia.org/wiki/Dependency_hell).
 
 Go to [Getting Started](https://github.com/jhudsl/OTTR_Template/wiki/Getting-started) to get started! 😀
