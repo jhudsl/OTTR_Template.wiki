@@ -78,3 +78,10 @@ cow::borrow_chapter(
 Some new words after the borrowed chapter content.
 
 ````
+
+## Linking between chapters
+
+If you don't want the material from another chapter completely copied over, you might instead just want to put a link to the bookdown chapter. You can just use the full url. A link would look something like this:
+```
+![](https://jhudatascience.org/OTTR_Template/a-new-chapter.html)
+```
