@@ -83,5 +83,7 @@ If possible find people in your target audience demographic to give you feedback
 
 ### Example courses
 Beyond our template, check out these courses we have made using this template for additional examples of how we approached content creation:
-1) [Documentation and Usability](https://jhudatascience.org/Documentation_and_Usability/)
-2) [Leadership for Cancer Informatics Research](https://jhudatascience.org/Informatics_Research_Leadership/)
+1) [Documentation and Usability](https://github.com/jhudsl/Documentation_and_Usability/)
+2) [Leadership for Cancer Informatics Research](https://github.com/jhudsl/Informatics_Research_Leadership/)
+3) [Reproducibility in Cancer Informatics](https://github.com/jhudsl/Reproducibility_in_Cancer_Informatics)
+4) [Advanced Reproducibility in Cancer Informatics](https://github.com/jhudsl/Adv_Reproducibility_in_Cancer_Informatics)
