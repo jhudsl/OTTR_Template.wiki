@@ -34,7 +34,7 @@ You will need to set up your own educator profile and course shell through your 
 
 The Github actions set up in the render-all.yml render your course material in a format suitable for linking to Coursera.
 This Coursera version is identical except that the table of contents bar on the left side has been dropped so as to not confuse Coursera users about navigating the course.
-These files can be previewed in the `docs/coursera/` folder and a link to the Coursera version is printed out in a GitHub comment in your pull request by `render-preview.yml`. 
+These files can be previewed in the `docs/no_toc` folder and a link to the Coursera version is printed out in a GitHub comment in your pull request by `render-preview.yml`. 
 
 If you have written your quizzes in Leanpub format first, `render-all.yml` github action will convert those quizzes so they are ready for upload to Coursera. 
 
@@ -77,18 +77,18 @@ Now you are ready to add a chapter!
 
 You'll need to link out each chapters in Coursera by providing a url built from your Github pages.
 
-You can see a preview of these chapters you will link to in Coursera by going to your [Github pages](https://guides.github.com/features/pages/), but adding `/coursera` at the end of your url before the chapter file name.
+You can see a preview of these chapters you will link to in Coursera by going to your [Github pages](https://guides.github.com/features/pages/), but adding `/no_toc` at the end of your url before the chapter file name.
 
 So the urls for each of your chapters which you will supply to Coursera in the next steps will look like this:
 ```
-<main-github-pages-url>/coursera/<html_filename>
+<main-github-pages-url>/no_toc/<html_filename>
 ```
 If you are unsure what the main url for your Github pages is, in your github repository, go to `Settings` > `Pages` and you'll see `Your site is published at:`
 
 So for example, the introduction chapter of this template would be linked by using this url:
 
 ```
-https://jhudatascience.org/OTTR_Template/coursera/introduction.html
+https://jhudatascience.org/OTTR_Template/no_toc/introduction.html
 ```
 
 To add this URL to Coursera, add a new lesson, click `+ More` and choose `Ungraded Plugin`.
@@ -123,7 +123,7 @@ If the url you provided was correct, you should see a preview of your chapter:
 
 You may want to edit the title at the top of this page to indicate the material being linked.
 
-Now click `Publish` in the left upper corner (don't worry it's not actually publishing publicly, its just saving your changes).
+Now click `Publish` in the left upper corner (don't worry it's not actually publishing publicly, it is just saving your changes).
 And it will ask you again to really scare you, but yes, click `Publish`.
 
 ![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/coursera_screenshots/add-chapter-9.png)
