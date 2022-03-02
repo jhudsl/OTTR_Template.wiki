@@ -75,9 +75,9 @@ Now you are ready to add a chapter!
 
 ### Adding new chapters to Coursera
 
-You'll need to link out each chapters in Coursera by providing a url built from your Github pages.
+You'll need to link out each chapters in Coursera by providing a url built from your Github pages for your course.
 
-You can see a preview of these chapters you will link to in Coursera by going to your [Github pages](https://guides.github.com/features/pages/), but adding `/no_toc` at the end of your url before the chapter file name.
+You can see a preview of these chapters you will link to in Coursera by going to the [Github pages](https://guides.github.com/features/pages/) for your course, but adding `/no_toc` at the end of your url before the chapter file name.
 
 So the urls for each of your chapters which you will supply to Coursera in the next steps will look like this:
 ```
