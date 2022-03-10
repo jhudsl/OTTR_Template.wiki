@@ -29,7 +29,8 @@ In the upper right of the [landing page for this repository](https://github.com/
 
 ![Creating new course repository](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/creating_new_course_repo.png)
 
-### 3. Your course must be set to `public` for Github actions to work. 
+### 3. Your course must be set to `public` for all Github actions to work. 
+In particular, the rendered preview on pull requests won't work, but you can alternatively preview the content by re-rendering locally, we will cover this later. 
 
 ### 4. Set up a Git client
 
