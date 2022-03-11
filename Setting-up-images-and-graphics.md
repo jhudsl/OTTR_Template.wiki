@@ -14,6 +14,9 @@
 
 
 To maintain style and attributions for graphics and images, as well as to enable easy updates in the future, please start a new Google Slide document for your course.
+
+**Important:** :warning: Your Google Slide document must be set to `Anyone with a link`. See [this article for more details.](https://support.wix.com/en/article/setting-permissions-for-google-drive-files-and-folders#:~:text=Settings%20Permissions%20for%20a%20Google,edit%20and%20comment%20as%20well.) The renders will fail if this is not set!
+
 This also allows you to make videos of your slides that can be added to your course.
 
 Each Rmd with images that is a part of your Bookdown needs to have this chunk at the beginning so that images are stored properly for Leanpub conversion.
@@ -21,7 +24,7 @@ Each Rmd with images that is a part of your Bookdown needs to have this chunk at
 If you are unfamiliar with [how R Markdown code chunks work, read this](https://rmarkdown.rstudio.com/lesson-3.html).
 
 ````markdown
-`r ''````{r, include=FALSE}
+```{r, include=FALSE}
 ottrpal::set_knitr_image_path()
 ````
 
