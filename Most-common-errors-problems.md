@@ -9,7 +9,7 @@ When you open a pull request, you should see a report like this:
 
 ![](resources/images/gha-actions-error.png)
 
-When you see a red `x`, click on the `Details` button to see the error message. We'll discuss the most common error messages here. 
+When you see an ❌ , click on the `Details` button to see the error message. We'll discuss the most common error messages here. 
 
 ## Google slides permissions fail:
 
