@@ -32,6 +32,23 @@ Your Google Slides presentation you have tried to retrieve a slide from with `ot
 
 ## Spell check/url check/quiz format fail:
 
+Underneath a section that says something like: `**Check spelling/url/quiz errors - fail if too many of them**` you may see something like: 
+```
+Run exit 1
+  exit 1
+  shell: sh -e {0}
+Error: Process completed with exit code 1.
+```
+
+This is failing on purpose -- it means that checker has found errors. Return to your pull request page and look for a comment that says something like: 
+```
+⚠️ There are <spelling/quiz/url> errors that need to be addressed. Read this guide for more info.
+Download the errors here.
+Comment updated at <some_date> with changes from <commit>
+```
+
+Click on the `Download the errors here` to see the list of errors and which files they were found in. For help in addressing these errors, click on the `Read this guide for more info` button. 
+
 ## Merge conflict fail:
 ```
 CONFLICT (modify/delete): <file_name> deleted in <branch_name> and modified in HEAD. Version HEAD of <file_name> left in tree.
