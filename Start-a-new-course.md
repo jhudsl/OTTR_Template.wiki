@@ -125,7 +125,7 @@ When updates are made to files that aren't specific to the course content but in
 - Click `Create Pull Request`
 - Request `@cansavvy` as a reviewer.
 
-If the your new course doesn't need some of the functionality of these files or you find the automatic bothersome, you can feel free to use [this guide](https://github.com/marketplace/actions/repo-file-sync-action#sync-the-same-files-to-multiple-repositories) to tailor which files you want updates for.
+If your new course doesn't need some of the functionality of these files or you find the automatic updates bothersome, you can feel free to use [this guide](https://github.com/marketplace/actions/repo-file-sync-action#sync-the-same-files-to-multiple-repositories) to tailor which files you want updates for.
 _If you have any questions about the implications of any of these updates or files, please tag `@cansavvy`._
 
 
