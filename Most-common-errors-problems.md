@@ -1,6 +1,3 @@
-
-🚧 This is under construction! 🚧 
-
 This guide will describe the most common OTTR errors and pitfalls and how to address them. 
 
 ### Finding info about errors: 
