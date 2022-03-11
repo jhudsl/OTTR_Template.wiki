@@ -7,7 +7,7 @@ This guide will describe the most common OTTR errors and pitfalls and how to add
 
 When you open a pull request, you should see a report like this: 
 
-![](resources/images/gha-actions-error.png)
+![](https://github.com/jhudsl/OTTR_Template/raw/main/resources/screenshots/gha-actions-error.png)
 
 When you see an ❌ , click on the `Details` button to see the error message. We'll discuss the most common error messages here. 
 
