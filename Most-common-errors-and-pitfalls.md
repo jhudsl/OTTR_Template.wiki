@@ -1,6 +1,6 @@
 This guide will describe the most common OTTR errors and pitfalls and how to address them. 
 
-### Finding info about errors: 
+# Finding info about errors: 
 
 When you open a pull request, you should see a report like this: 
 
