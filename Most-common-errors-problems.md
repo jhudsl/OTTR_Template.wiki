@@ -50,6 +50,15 @@ Comment updated at <some_date> with changes from <commit>
 Click on the `Download the errors here` to see the list of errors and which files they were found in. For help in addressing these errors, click on the `Read this guide for more info` button. 
 
 ## Merge conflict fail:
+
+_Error example:_
 ```
 CONFLICT (modify/delete): <file_name> deleted in <branch_name> and modified in HEAD. Version HEAD of <file_name> left in tree.
 ```
+
+This will often happen when render-preview's git handling doesn't know which changes you are looking to preview. easiest way to fix this problem is to create a separate pull request that completely deletes the files lists. To do this, follow these steps: 
+
+1) Take note of your pull request's number. Go to the pull request page and see what `#number` is posted there. 
+2) On your GitHub repository, go to `Code` and click on `Branches`.
+3) Your pull request's preview is made on a branch named `preview-<number of your pull request> `. Find this branch and click the trash can icon. This will delete the preview branch and hopefully get rid of this error. [Read this](https://www.git-tower.com/learn/git/faq/github-delete-branch) for more info on how to delete a branch. 
+4) Re-trigger your GitHub actions run and it should pass. 
