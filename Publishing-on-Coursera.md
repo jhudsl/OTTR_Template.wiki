@@ -117,6 +117,8 @@ Then click on `Save Configuration`:
 
 ![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/coursera_screenshots/new-add-chapter-7.png)
 
+Also be sure to modify the time estimate to be something that you think is appropriate for your content - err on the side of giving students extra time.
+
 If the url you provided was correct, you should see a preview of your chapter:
 
 ![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/coursera_screenshots/add-chapter-8.png)
