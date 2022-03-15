@@ -19,3 +19,6 @@ Go to [Getting Started](https://github.com/jhudsl/OTTR_Template/wiki/Getting-sta
 Or you can go through the [Intro to OTTR course here](https://jhudatascience.org/Intro_to_OTTR/)
 
 <img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=gf4fcf6569c_2_29" width="300"/>
+
+
+<img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=gf39e320027_0_134 width="300"/>
