@@ -13,8 +13,9 @@ _This template and guide helps you_:
 - Use [automagic conversion](https://github.com/jhudsl/ottrpal) to ease the lift of prepping the material for different platforms' formats.
 - Use [our Docker image](https://hub.docker.com/repository/docker/jhudsl/course_template) for consistency across authors as well as to help you [avoid dependency hell](https://en.wikipedia.org/wiki/Dependency_hell).
 
-Go to [Getting Started](https://github.com/jhudsl/OTTR_Template/wiki/Getting-started) to get started! 😀
+\* [See the OTTR pre-print here!](https://arxiv.org/abs/2203.07083)
 
+Go to [Getting Started](https://github.com/jhudsl/OTTR_Template/wiki/Getting-started) to get started! 😀
 Or you can go through the [Intro to OTTR course here](https://jhudatascience.org/Intro_to_OTTR/)
 
 <img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=gf4fcf6569c_2_29" width="500"/>
