@@ -53,7 +53,7 @@ _Error example:_
 CONFLICT (modify/delete): <file_name> deleted in <branch_name> and modified in HEAD. Version HEAD of <file_name> left in tree.
 ```
 
-This will often happen when render-preview's git handling doesn't know which changes you are looking to preview. easiest way to fix this problem is to create a separate pull request that completely deletes the files lists. To do this, follow these steps: 
+This will often happen when render-preview's git handling doesn't know which changes you are looking to preview. The easiest way to fix this problem is to create a separate pull request that completely deletes the files lists. To do this, follow these steps: 
 
 1) Take note of your pull request's number. Go to the pull request page and see what `#number` is posted there. 
 2) On your GitHub repository, go to `Code` and click on `Branches`.
