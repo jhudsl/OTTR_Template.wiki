@@ -1,5 +1,5 @@
 
-# Open-source Tools for Training Resources - OTTR
+# Open-source Tools for Training Resources - OTTR :otter:
 
 The purpose of this course template and associated tools is to make course publishing maintenance across multiple different platforms _less painful_.
 
