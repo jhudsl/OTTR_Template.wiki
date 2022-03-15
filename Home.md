@@ -5,7 +5,7 @@ The purpose of this course template and associated tools is to make course publi
 
 _This template and guide helps you_:   
 
-- Edit and write a course in [RMarkdown files](https://rmarkdown.rstudio.com/) and have it published to multiple different platforms:
+- Edit and write a course in [R Markdown files](https://rmarkdown.rstudio.com/) and have it published to multiple different platforms:
   - [Leanpub](https://leanpub.com/bookstore?type=course)
   - [Bookdown](https://bookdown.org/)
   - [Coursera](https://www.coursera.org/)
@@ -13,7 +13,7 @@ _This template and guide helps you_:
 - Use [automagic conversion](https://github.com/jhudsl/ottrpal) to ease the lift of prepping the material for different platforms' formats.
 - Use [our Docker image](https://hub.docker.com/repository/docker/jhudsl/course_template) for consistency across authors as well as to help you [avoid dependency hell](https://en.wikipedia.org/wiki/Dependency_hell).
 
-\* [See the OTTR pre-print here!](https://arxiv.org/abs/2203.07083)
+\*  📝 [See the OTTR pre-print here!](https://arxiv.org/abs/2203.07083)
 
 Go to [Getting Started](https://github.com/jhudsl/OTTR_Template/wiki/Getting-started) to get started! 😀
 Or you can go through the [Intro to OTTR course here](https://jhudatascience.org/Intro_to_OTTR/)
