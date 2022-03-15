@@ -165,7 +165,7 @@ But if the quiz uploads without issue, then click `Continue`.
 
 By default quizzes are set to `Practice Quiz` but you will need at least some of your quizzes to be used for Grading.
 On the left side of quiz editing page, there's a drop down menu to select `Graded Quiz`.
-Also in this location you can edit the estimated time it should take to complete the quiz (by default it is set to 15 minutes).
+Also in this location you can edit the estimated time it should take to complete the quiz (by default it is set to a certain number of minutes).
 
 ![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/coursera_screenshots/quiz-settings.png)
 
