@@ -18,6 +18,4 @@ _This template and guide helps you_:
 Go to [Getting Started](https://github.com/jhudsl/OTTR_Template/wiki/Getting-started) to get started! 😀
 Or you can go through the [Intro to OTTR course here](https://jhudatascience.org/Intro_to_OTTR/)
 
-[ottr summary image](https://docs.google.com/presentation/d/e/2PACX-1vQ59qhMnWgOHPES5Z4BUkSfC0elTL-tp6cvfGZKOwOfutopNbBYqPUVovsVzvGlz3Ps-zPMuAxCuMMj/embed?start=false&loop=false&delayms=3000)
-
-<img src="https://docs.google.com/presentation/d/18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU/export/png?id=18k_QN7l6zqZQXoiRfKWzcYFXNXJJEo6j4daYGoc3UcU&pageid=gf4fcf6569c_2_29" width="500"/>
+![](https://github.com/jhudsl/OTTR_Template/raw/main/resources/screenshots/OTTR_Robot_Image.png)
