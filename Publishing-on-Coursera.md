@@ -259,3 +259,24 @@ Add an image for your course and consider adding the following to polish your co
 * Skills
 * Recommended background
 * Items students will learn
+
+## Reading about multiple reading formats
+
+Since we are publishing on Coursera using plug-ins and because there are concerns about accessibility with plug-ins, we encourage you to point out that the course material is available elsewhere in a reading at the very beginning of your course so that students can find it right away. To create a reading, you can click the add reading button which is located to the add quiz button. If you need to, you can rearrange elements of the first module and move this reading to the top of the course by clicking and dragging the three horizontal line icon on the far left of the reading section.
+
+Title the reading as:
+
+```
+Multiple Lesson Formats
+```
+
+Modify the following based on your course and publishing plans and paste into the reading:
+
+```
+Like many of our other courses, the content of this course is available in multiple formats.
+You can also find the lessons for this course at [insert Bookdown link here]. This format might be most appropriate for you if you rely on screen-reader technology. 
+Our courses are open source, so you can also find all the source material on GitHub  by visiting [insert GitHub link here].
+These resources are used throughout this Coursera course in the form of ungraded plug-ins. You are welcome to use those plug-ins here on Coursera or connect to the content in other formats through the links above. Please select the format that most suits your needs.
+Note about links in the plug-ins: The plug-ins used throughout the course feature links to other resources. To follow these links, right-click on them and open in a new tab or window.
+Regardless of the format you choose for the instructional content, you must take and pass the quizzes here on Coursera if you want to earn a Coursera certificate. 
+```
