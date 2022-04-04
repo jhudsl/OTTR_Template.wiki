@@ -10,6 +10,7 @@
 - [About citations](https://github.com/jhudsl/OTTR_Template/wiki/Citations)
 - [About Docker](https://github.com/jhudsl/OTTR_Template/wiki/Using-Docker)
 - [Spell check](https://github.com/jhudsl/OTTR_Template/wiki/Spell-check)
+- [URL check](https://github.com/jhudsl/OTTR_Template/wiki/URL-check)
 - [Generate docx output](https://github.com/jhudsl/OTTR_Template/wiki/Generate-docx-output)
 - [Borrowing chapters between courses](https://github.com/jhudsl/OTTR_Template/wiki/Borrowing-chapters-between-courses)
 - [Most common errors](https://github.com/jhudsl/OTTR_Template/wiki/Most-common-errors-and-pitfalls)
