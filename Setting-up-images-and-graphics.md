@@ -130,7 +130,7 @@ All images should be included in your Google Slides with the captions we discuss
 To add images in the text in your Rmd, use the following function within an [R code chunk](https://bookdown.org/yihui/rmarkdown/r-code.html).
 
 ````markdown
-`r ''````{r, fig.alt="Alternative text", echo = FALSE, outwidth = "100%"}
+```{r, fig.alt="Alternative text", echo = FALSE, outwidth = "100%"}
 ottrpal::include_slide(<google_slide_url>)
 ```
 ````
@@ -147,7 +147,7 @@ _You must define `fig.alt` in the code chunk options/parameters to pass to `knit
 You can adjust the size(fig.hight, fig.width, out.width, out.height), alignment (fig.align), or caption (fig.cap) of the image you can use these arguments in the code chunk tag:  
 
 ````markdown
-`r ''````{r, fig.alt="Alternative text", fig.height=4, fig.align='center', fig.cap='...'}
+```{r, fig.alt="Alternative text", fig.height=4, fig.align='center', fig.cap='...'}
 `````
 
 
@@ -160,7 +160,7 @@ See [Chapter 2](https://github.com/jhudsl/OTTR_Template/blob/main/02-chapter_of_
 To add a youtube video to your Rmd files use the following:
 
 ````markdown
-`r ''````{r, fig.align="center", fig.alt = "video", echo=FALSE, out.width="100%"}
+```{r, fig.align="center", fig.alt = "video", echo=FALSE, out.width="100%"}
 knitr::include_url("https://www.youtube.com/embed/yiZQaE0q9BY")
 ````
 
@@ -180,7 +180,7 @@ Sometimes it is useful to include an embedded version of a website or file on a 
 To include such a file or website do the following:
 
 ````markdown
-`r ''````{r, fig.align="center", echo=FALSE}
+```{r, fig.align="center", echo=FALSE}
 knitr::include_url("https://www.messiah.edu/download/downloads/id/921/Microaggressions_in_the_Classroom.pdf", height = "800px")
 ````
 
@@ -190,7 +190,7 @@ If you want to include a file that is not hosted online, consider hosting it on 
 
 Then you would do the following, where the url is that of your hosted file:
 ````markdown
-`r ''````{r, fig.align="center", echo=FALSE}
+```{r, fig.align="center", echo=FALSE}
 knitr::include_url("https://carriewright11.github.io/stringr_RLadies/index.html", height = "800px")
 ````
 
