@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Finding info about errors:](#finding-info-about-errors)
+  - [Google slides permissions fail:](#google-slides-permissions-fail)
+  - [Spell check/url check/quiz format fail:](#spell-checkurl-checkquiz-format-fail)
+  - [Merge conflict fail:](#merge-conflict-fail)
+  - [_bookdown.yml parse error](#_bookdownyml-parse-error)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 This guide will describe the most common OTTR errors and pitfalls and how to address them. 
 
 # Finding info about errors: 
