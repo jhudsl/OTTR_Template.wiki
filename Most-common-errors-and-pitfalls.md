@@ -59,3 +59,29 @@ This will often happen when render-preview's git handling doesn't know which cha
 2) On your GitHub repository, go to `Code` and click on `Branches`.
 3) Your pull request's preview is made on a branch named `preview-<number of your pull request> `. Find this branch and click the trash can icon. This will delete the preview branch and hopefully get rid of this error. [Read this](https://www.git-tower.com/learn/git/faq/github-delete-branch) for more info on how to delete a branch. 
 4) Re-trigger your GitHub actions run and it should pass. 
+
+## _bookdown.yml parse error
+
+If you see an error like this: 
+```
+Run Rscript -e "bookdown::render_book('index.Rmd', output_format = 'all')"
+Error in yaml::yaml.load(..., eval.expr = TRUE) : 
+  Parser error: while parsing a flow sequence at line 4, column 12 did not find expected ',' or ']' at line 11, column 13
+Calls: <Anonymous> ... <Anonymous> -> resolve -> <Anonymous> -> yaml_load -> <Anonymous>
+Execution halted
+Error: Process completed with exit code 1.
+```
+
+It means that the formatting in your `_bookdown.yml` is off. If you forget a comma, or quote, or a `]` this message will appear in the github actions preview run. 
+
+Take a careful look at the `_bookdown.yml`. Keep in mind that _bookdown.yml rmd_files spec should look like this (indents, quotes, and commas included in this pattern): 
+
+```
+rmd_files: ["index.Rmd",
+            "01-intro.Rmd",
+            "02-chapter_of_course.Rmd",
+            "new_file.Rmd", 
+            "About.Rmd",
+            "References.Rmd"]
+```
+Commit the changes to your `_bookdown.yml` and see if the preview GitHub action runs appropriately. 
