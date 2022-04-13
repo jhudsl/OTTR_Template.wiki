@@ -20,7 +20,7 @@ When you open a pull request, you should see a report like this:
 
 When you see an ❌ , click on the `Details` button to see the error message. We'll discuss the most common error messages here. 
 
-## Google slides permissions fail:
+## `file is not in PNG format`: Google slides permissions fail
 
 _Error example:_
 ```
@@ -39,7 +39,7 @@ _What does this mean?:_
 
 Your Google Slides presentation you have tried to retrieve a slide from with `ottrpal::include_slide()` is not public. Your Google Slide document must be set to `Anyone with a link`. See [this article for more details.](https://support.wix.com/en/article/setting-permissions-for-google-drive-files-and-folders#:~:text=Settings%20Permissions%20for%20a%20Google,edit%20and%20comment%20as%20well.) The renders will fail if this is not set! See the [setting up images and graphics section](https://github.com/jhudsl/OTTR_Template/wiki/Setting-up-images-and-graphics) for more details. 
 
-## Spell check/url check/quiz format fail:
+## `Process completed with exit code 1.`: Spell check/url check/quiz format fail:
 
 Underneath a section that says something like: `**Check spelling/url/quiz errors - fail if too many of them**` you may see something like: 
 ```
@@ -58,7 +58,7 @@ Comment updated at <some_date> with changes from <commit>
 
 Click on the `Download the errors here` to see the list of errors and which files they were found in. For help in addressing these errors, click on the `Read this guide for more info` button. 
 
-## Merge conflict fail:
+## `CONFLICT (modify/delete)`: Merge conflict fail:
 
 _Error example:_
 ```
@@ -72,7 +72,7 @@ This will often happen when render-preview's git handling doesn't know which cha
 3) Your pull request's preview is made on a branch named `preview-<number of your pull request> `. Find this branch and click the trash can icon. This will delete the preview branch and hopefully get rid of this error. [Read this](https://www.git-tower.com/learn/git/faq/github-delete-branch) for more info on how to delete a branch. 
 4) Re-trigger your GitHub actions run and it should pass. 
 
-## _bookdown.yml parse error
+## `Parser error: while parsing a flow sequence`: _bookdown.yml parse error
 
 If you see an error like this: 
 ```
