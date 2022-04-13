@@ -3,10 +3,10 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Finding info about errors:](#finding-info-about-errors)
-  - [Google slides permissions fail:](#google-slides-permissions-fail)
-  - [Spell check/url check/quiz format fail:](#spell-checkurl-checkquiz-format-fail)
-  - [Merge conflict fail:](#merge-conflict-fail)
-  - [_bookdown.yml parse error](#_bookdownyml-parse-error)
+  - [`file is not in PNG format`: Google slides permissions fail](#file-is-not-in-png-format-google-slides-permissions-fail)
+  - [`Process completed with exit code 1.`: Spell check/url check/quiz format fail:](#process-completed-with-exit-code-1-spell-checkurl-checkquiz-format-fail)
+  - [`CONFLICT (modify/delete)`: Merge conflict fail:](#conflict-modifydelete-merge-conflict-fail)
+  - [`Parser error: while parsing a flow sequence`: _bookdown.yml parse error](#parser-error-while-parsing-a-flow-sequence-_bookdownyml-parse-error)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
