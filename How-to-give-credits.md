@@ -11,6 +11,8 @@
 ## Adding Credits
 
 Since so many individuals contribute to our courses in so many ways.  Thus, we decided to make a table of credits to make it clear who did what.
+This credit system is analogous to a film credit system where one individual may have had multiple roles, and roles are shown in an order of highest to lowest level of involvement. 
+We also gained inspiration from the [CRediT](https://casrai.org/credit/) system.
 
 Here is an example:  
 
